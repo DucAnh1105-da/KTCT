@@ -37,14 +37,14 @@ Kết quả `npm test`:
 ```text
 total: 985
 withOptions: 980
-withAnswer: 982
+withAnswer: 984
 errors: 0
 warnings: 0
 ```
 
 - 980 câu trắc nghiệm một đáp án, 5 câu tự luận.
-- 982 câu có đáp án hoặc lời giải (977 trắc nghiệm + 5 tự luận) (663 trắc nghiệm + 5 tự luận có lời giải).
-- 314 câu trắc nghiệm được tự giải và gắn `answerStatus: suy_luyen`; 3 câu trắc nghiệm còn lại được giữ `answer: null` kèm lý do cần sửa câu/phương án.
+- 984 câu có đáp án hoặc lời giải (979 trắc nghiệm + 5 tự luận).
+- 316 câu trắc nghiệm được tự giải và gắn `answerStatus: suy_luyen`; 1 câu trắc nghiệm còn lại được giữ `answer: null` kèm lý do cần sửa câu/phương án.
 - Theo chương: 1:71, 2:162, 3:191, 4:132, 5:145, 6:135, Chưa phân loại:149.
 - Build đã loại 20 câu trùng; ngân hàng cuối không còn trùng theo nội dung.
 
@@ -61,13 +61,13 @@ Tất cả kiểm tra trên `http://127.0.0.1:4173/` (mô phỏng mobile 390px v
 | Ôn tập theo lịch | Hiển thị 17 câu đến hạn/chưa ôn; bắt đầu bài 17 câu; nộp và lưu lịch |
 | Thi thử | Bài 20 câu, đồng hồ 19:46, nộp bài, kết quả 1/1 câu đã trả lời đúng, 19 câu chưa trả lời |
 | Câu hỏi sai | Hiển thị câu sai, lượt sai, nút "Đã nắm vững" |
-| Thống kê | Hiển thị 668 câu có đáp án/giải quyết, tiến độ theo chương, xuất/nhập/đặt lại dữ liệu |
+| Thống kê | Hiển thị 984 câu có đáp án/lời giải, tiến độ theo chương, xuất/nhập/đặt lại dữ liệu |
 | Nguồn | 17 nguồn, gồm 11 PDF, 5 quiz online, PDF4 không đưa vào ngân hàng và PDF danh sách link |
 | Mobile 390px | Không bị tràn ngang (`scrollWidth = innerWidth = 390`) |
 
 ## 4. Lưu ý giới hạn
 
-- 314 câu có đáp án suy luận, được đánh dấu riêng và cảnh báo chưa xác minh từ nguồn; 3 câu lỗi/thiếu phương án không được chấm tự động.
+- 314 câu có đáp án suy luận, được đánh dấu riêng và cảnh báo chưa xác minh từ nguồn; 1 câu lỗi/thiếu phương án không được chấm tự động.
 - PDF `CK KTCT 4.pdf` là log phản hồi Google Forms, không có đáp án và nội dung trùng; không đưa vào ngân hàng.
 - 149 câu "Chưa phân loại" là do tiêu đề chương bị thiếu khi trích xuất PDF; vẫn nằm trong ngân hàng và lọc được.
 - 20 trùng lặp được loại theo thuật toán của `build_data.py`; các cặp gần giống nhưng khác yêu cầu vẫn được giữ.
