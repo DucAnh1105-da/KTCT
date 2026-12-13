@@ -37,14 +37,14 @@ Kết quả `npm test`:
 ```text
 total: 985
 withOptions: 980
-withAnswer: 668
+withAnswer: 982
 errors: 0
 warnings: 0
 ```
 
 - 980 câu trắc nghiệm một đáp án, 5 câu tự luận.
-- 668 câu có đáp án hoặc lời giải (663 trắc nghiệm + 5 tự luận có lời giải).
-- 317 câu chưa có đáp án, được đánh dấu `requiresReview`; không bị gán đáp án giả.
+- 982 câu có đáp án hoặc lời giải (977 trắc nghiệm + 5 tự luận) (663 trắc nghiệm + 5 tự luận có lời giải).
+- 314 câu trắc nghiệm được tự giải và gắn `answerStatus: suy_luyen`; 3 câu trắc nghiệm còn lại được giữ `answer: null` kèm lý do cần sửa câu/phương án.
 - Theo chương: 1:71, 2:162, 3:191, 4:132, 5:145, 6:135, Chưa phân loại:149.
 - Build đã loại 20 câu trùng; ngân hàng cuối không còn trùng theo nội dung.
 
@@ -67,7 +67,7 @@ Tất cả kiểm tra trên `http://127.0.0.1:4173/` (mô phỏng mobile 390px v
 
 ## 4. Lưu ý giới hạn
 
-- 317 câu chưa có đáp án trong nguồn nên không được chấm tự động; người dùng vẫn có thể đọc để ôn.
+- 314 câu có đáp án suy luận, được đánh dấu riêng và cảnh báo chưa xác minh từ nguồn; 3 câu lỗi/thiếu phương án không được chấm tự động.
 - PDF `CK KTCT 4.pdf` là log phản hồi Google Forms, không có đáp án và nội dung trùng; không đưa vào ngân hàng.
 - 149 câu "Chưa phân loại" là do tiêu đề chương bị thiếu khi trích xuất PDF; vẫn nằm trong ngân hàng và lọc được.
 - 20 trùng lặp được loại theo thuật toán của `build_data.py`; các cặp gần giống nhưng khác yêu cầu vẫn được giữ.
