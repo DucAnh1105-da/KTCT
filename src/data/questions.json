@@ -21772,7 +21772,7 @@
         "Không có quan hệ sản xuất tư bản chủ nghĩa"
       ],
       "answer": null,
-      "explanation": "Câu hỏi không có phương án đúng rõ ràng: trả đúng giá trị sức lao động vẫn tạo ra giá trị thặng dư vì giá trị sử dụng của sức lao động tạo ra giá trị mới lớn hơn giá trị của nó. Cần sửa phương án.",
+      "explanation": "Không có phương án đúng: ngay cả khi trả đúng giá trị sức lao động, nhà tư bản vẫn thu được giá trị thặng dư vì sức lao động tạo ra giá trị mới lớn hơn giá trị của nó.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21912,7 +21912,7 @@
         "Trình độ công nghệ của doanh nghiệp"
       ],
       "answer": null,
-      "explanation": "Không có đủ dữ kiện để chọn một đáp án duy nhất; quy mô tích lũy phụ thuộc nhiều nhân tố lý luận không được liệt kê đầy đủ trong các phương án.",
+      "explanation": "Câu hỏi thiếu các nhân tố lý luận đầy đủ để chọn một đáp án duy nhất; quy mô tích lũy còn phụ thuộc khối lượng giá trị thặng dư, tỷ lệ tích lũy, năng suất và quy mô tư bản ứng trước.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22275,8 +22275,8 @@
         "Là điều kiện để tăng năng suất lao động",
         "Là bộ phận chủ yếu của tư bản bất biến"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản lưu động chuyển toàn bộ giá trị vào sản phẩm, nhưng gồm cả tư bản khả biến và phần tư bản bất biến lưu động; không thể gọi toàn bộ là bộ phận chủ yếu của tư bản bất biến.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22285,7 +22285,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22303,8 +22303,8 @@
         "Điện, nước dùng trong sản xuất",
         "Kết cấu hạ tầng sản xuất"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Chi phí quản lý, nghiệp vụ không phải tư liệu lao động bền vững chuyển giá trị từng phần như tư bản cố định.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22313,7 +22313,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22331,8 +22331,8 @@
         "Tiền lương, tiền thưởng của công nhân sản xuất",
         "Chi phí quản lý, nghiệp vụ"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Đất đai và mặt bằng không phải tư bản lưu động; nguyên liệu, tiền công và chi phí vận hành được chuyển hết trong một chu kỳ.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22341,7 +22341,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22359,8 +22359,8 @@
         "Sự hao mòn do bảo dưỡng máy móc thiết bị không tốt",
         "Sự hao mòn do sử dụng trong sản xuất kinh doanh"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Hao mòn hữu hình là hao mòn vật chất, làm giảm giá trị sử dụng và giá trị của tư bản cố định.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22369,7 +22369,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22387,8 +22387,8 @@
         "Sự hao mòn do xuất hiện những máy móc thiết bị mới có hiệu quả cao hơn",
         "Sự hao mòn do xuất hiện những máy móc thiết bị mới có giá thành thấp hơn"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Hao mòn vô hình là mất giá trị do tiến bộ kỹ thuật, máy mới hiệu quả hơn khiến máy cũ mất giá.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22397,7 +22397,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22416,7 +22416,7 @@
         "Giảm thiểu chi phí mua sắm máy móc thiết bị"
       ],
       "answer": null,
-      "explanation": "",
+      "explanation": "Không có một biện pháp đơn lẻ nào tránh được cả hao mòn hữu hình và vô hình: bảo dưỡng giảm hao mòn hữu hình, khấu hao nhanh bù đắp hao mòn vô hình.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22443,8 +22443,8 @@
         "Chi phí tạo ra giá trị hàng hoá",
         "Chi phí ngang bằng với giá thành sản phẩm"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Chi phí thực tế phản ánh toàn bộ lao động sống và lao động quá khứ đã hao phí để sản xuất hàng hóa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22452,8 +22452,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22471,8 +22471,8 @@
         "Chi phí tạo ra giá trị hàng hoá",
         "Chi phí ngang bằng với giá thành sản phẩm"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Chi phí sản xuất tư bản chủ nghĩa là chi phí tư bản đã ứng ra: c + v.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22480,8 +22480,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22499,8 +22499,8 @@
         "Kết quả lao động sống của người công nhân",
         "Kết quả của quá trình sản xuất kinh doanh"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Xét về thực chất, lợi nhuận là hình thái chuyển hóa của giá trị thặng dư do lao động sống của công nhân tạo ra.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22508,8 +22508,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22527,8 +22527,8 @@
         "Lợi nhuận là hình thái chuyể n hóa của giá trị thặng dư, luôn ngang bằng với giá",
         "Giá trị thặng dư được tạo ra trong sản xuất còn lợi nhuận hình thành từ lưu thông"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Lợi nhuận không hình thành riêng trong lưu thông; giá trị thặng dư được sản xuất trong quá trình sản xuất, còn lưu thông thực hiện nó.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22537,7 +22537,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22555,8 +22555,8 @@
         "Năng lực sản xuất của công nhân",
         "Hiệu quả của việc đầu tư tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tỷ suất lợi nhuận p' phản ánh mức doanh lợi/hiệu quả tương đối của tư bản ứng trước.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22564,8 +22564,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22583,8 +22583,8 @@
         "Tỷ suất lợi nhuận phản ánh tỷ suất bóc lột của nhà tư bản",
         "Tỷ suất lợi nhuận là động lực thúc đẩy hoạt động của các nhà tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tỷ suất lợi nhuận không luôn bằng tỷ suất giá trị thặng dư: p' = m/(c+v), còn m' = m/v.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22592,8 +22592,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22611,8 +22611,8 @@
         "Vốn tự có ban đầu và vốn đi vay của nhà tư bản",
         "Tỷ suất bóc lột của nhà tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tỷ lệ c/v tăng làm tỷ suất lợi nhuận có xu hướng giảm, nếu các yếu tố khác không đổi.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22620,8 +22620,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22639,8 +22639,8 @@
         "Cấu tạo hữu cơ của tư bản có xu hướng tăng",
         "Quy mô tư bản ứng trước có xu hướng tăng"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Xu hướng giảm của tỷ suất lợi nhuận gắn với sự tăng lên của cấu tạo hữu cơ tư bản.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22648,8 +22648,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22667,8 +22667,8 @@
         "Phương thức",
         "Kết quả"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Cạnh tranh nội bộ ngành hình thành giá trị thị trường; cạnh tranh giữa các ngành hình thành tỷ suất lợi nhuận bình quân và giá cả sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22677,7 +22677,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22695,8 +22695,8 @@
         "Tỷ suất giá trị thặng dư",
         "Khối lượng giá trị thặng dư"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản di chuyển giữa ngành có tỷ suất lợi nhuận khác nhau; chênh lệch này gắn với cấu tạo tư bản và điều kiện sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22705,7 +22705,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22723,8 +22723,8 @@
         "Tỷ suất giá trị thặng dư của mỗi ngành",
         "Cấu tạo hữu cơ của tư bản ở mỗi ngành"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Sự di chuyển tư bản làm bình quân hóa tỷ suất lợi nhuận, thay đổi tỷ suất lợi nhuận vốn có của các ngành.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22732,8 +22732,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22751,8 +22751,8 @@
         "Tổng giá trị thặng dư trong toàn xã hội",
         "Cấu tạo hữu cơ của tư bản ở từng ngành"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tỷ suất lợi nhuận bình quân bằng tổng giá trị thặng dư chia tổng tư bản ứng trước trong toàn xã hội.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22760,8 +22760,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22779,8 +22779,8 @@
         "k + m",
         "k + p"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Giá cả sản xuất = chi phí sản xuất tư bản chủ nghĩa (k) + lợi nhuận bình quân (p).",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22788,8 +22788,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22807,8 +22807,8 @@
         "Qui luật cạnh trạnh",
         "Qui luật cung - cầu"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Giá cả sản xuất là hình thức biểu hiện của quy luật giá trị khi lợi nhuận được bình quân hóa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22816,8 +22816,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22835,8 +22835,8 @@
         "Lợi nhuận có được là do trao đổi không ngang giá",
         "Lợi nhuận có được chủ yếu không phải do trao đổi không ngang giá"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tư bản thương nghiệp không tạo ra giá trị thặng dư; lợi nhuận của nó là phần giá trị thặng dư được phân chia, không chủ yếu do trao đổi không ngang giá.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22845,7 +22845,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22863,8 +22863,8 @@
         "Tiết kiệm chi phí lưu thông",
         "Bóc lột nhân viên thương nghiệp"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản thương nghiệp mua hàng hóa từ tư bản công nghiệp theo giá bán buôn thấp hơn giá bán cuối cùng để nhận phần lợi nhuận thương nghiệp; không tự tạo lợi nhuận bằng mua rẻ bán đắt.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22873,7 +22873,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22891,8 +22891,8 @@
         "Tỷ suất giá trị thặng dư",
         "Tỷ suất lợi nhuận bình quân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Lợi nhuận công nghiệp và thương nghiệp phân chia theo tỷ suất lợi nhuận bình quân trên tổng tư bản hoạt động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22900,8 +22900,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22919,8 +22919,8 @@
         "Tư bản tiềm thế (không hoạt động)",
         "Tư bản hoạt động (doanh nhân)"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tư bản cho vay là tư bản tiền tệ thuộc quyền sở hữu của người cho vay, được nhường quyền sử dụng tạm thời.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22928,8 +22928,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22947,8 +22947,8 @@
         "Lợi nhuận siêu ngạch",
         "Lợi nhuận ngân hàng"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Lợi tức cho vay là một phần lợi nhuận bình quân mà nhà tư bản đi vay trả cho người cho vay.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22956,8 +22956,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22975,8 +22975,8 @@
         "Tỷ suất lợi nhuận bình quân",
         "Tỷ suất lợi nhuận doanh nghiệp"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tỷ suất lợi tức chịu giới hạn và tác động trực tiếp bởi tỷ suất lợi nhuận.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22984,8 +22984,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23003,8 +23003,8 @@
         "Tỷ suất lợi nhuận doanh nghiệp có xu hướng giảm",
         "Tỷ suất giá trị thặng dư có xu hướng giảm"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tỷ suất lợi tức có xu hướng giảm cùng với xu hướng giảm của tỷ suất lợi nhuận bình quân.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23012,8 +23012,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23031,8 +23031,8 @@
         "Tư bản tiềm thế (không hoạt động)",
         "Tư bản hoạt động (doanh nhân)"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản ngân hàng là tư bản kinh doanh tiền tệ, thực hiện các nghiệp vụ huy động và cho vay.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23040,8 +23040,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23059,8 +23059,8 @@
         "Tỷ suất lợi nhuận bình quân",
         "Tỷ suất giá trị thặng dư"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Lợi nhuận ngân hàng về lâu dài được điều tiết theo tỷ suất lợi nhuận bình quân.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23068,8 +23068,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23087,8 +23087,8 @@
         "Duy trì căn bản kinh tế phong ki ến, bằng cải cách chuyển dần sang phương thức",
         "Xóa bỏ kinh tế địa chủ phong kiến và phát triển kinh tế tư bản chủ nghĩa"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Phát triển tư bản chủ nghĩa trong nông nghiệp thủ tiêu phương thức kinh doanh phong kiến nhưng không xóa bỏ chế độ tư hữu ruộng đất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23097,7 +23097,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23115,8 +23115,8 @@
         "Quan hệ bóc lột của tư bản với công nhân",
         "Quan hệ bóc lột của tư bản và địa chủ với công nhân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Địa tô tư bản chủ nghĩa phản ánh quan hệ bóc lột của nhà tư bản kinh doanh nông nghiệp và địa chủ đối với công nhân nông nghiệp.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23124,8 +23124,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23143,8 +23143,8 @@
         "Lợi nhuận siêu ngạch",
         "Lợi nhuận độc quyền"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Địa tô tư bản chủ nghĩa có nguồn gốc từ giá trị thặng dư; địa tô là phần lợi nhuận siêu ngạch chuyển cho địa chủ.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23152,8 +23152,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23171,8 +23171,8 @@
         "Giá trị của nông sản và giá cả sản xuất chung của nông sản",
         "Giá cả sản xuất chung của nông sản và giá cả sản xuất cá biệt của nông sản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Địa tô chênh lệch là chênh lệch giữa giá cả sản xuất chung và giá cả sản xuất cá biệt trên ruộng đất thuận lợi hơn.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23180,8 +23180,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23199,8 +23199,8 @@
         "Nằm ngoài giá trị của nông sản",
         "Là kết quả lao động của người công nhân nông nghiệp"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Địa tô chênh lệch là phần giá trị thặng dư chuyển hóa thành địa tô, nằm trong giá trị nông sản chứ không nằm ngoài giá trị.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23209,7 +23209,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23227,8 +23227,8 @@
         "Giá trị của nông sản và giá cả sản xuất chung của nông sản",
         "Giá cả sản xuất chung của nông sản và giá cả sản xuất cá biệt của nông sản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Địa tô tuyệt đối là phần chênh giữa giá trị nông sản và giá cả sản xuất chung, gắn với độc quyền tư hữu ruộng đất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23237,7 +23237,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23255,8 +23255,8 @@
         "Nằm ngoài giá trị của nông sản",
         "Là kết quả lao động của người công nhân nông nghiệp"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Địa tô tuyệt đối không hình thành do điều kiện sản xuất thuận lợi; nó gắn với độc quyền tư hữu ruộng đất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23265,7 +23265,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23283,8 +23283,8 @@
         "Tác động của cách mạng khoa học kỹ thuật",
         "Tác động của xu thế toàn cầu hoá và hợp tác quốc tế"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Sự phát triển mạnh mẽ của lực lượng sản xuất và tích tụ, tập trung sản xuất là nguyên nhân trực tiếp dẫn tới độc quyền.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23293,7 +23293,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23311,8 +23311,8 @@
         "Một giai đoạn phát triển của phương thức sản xuất TBCN",
         "Một hình thức phát triển mới của quan hệ sản xuất TBCN"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Chủ nghĩa tư bản độc quyền là một giai đoạn phát triển của phương thức sản xuất tư bản chủ nghĩa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23320,8 +23320,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23339,8 +23339,8 @@
         "Sự phá sản hàng loạt của các tư bản vừa và nhỏ",
         "Khuynh hướng liên minh, thỏa hiệp của các tư bản lớn"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tập trung sản xuất phát triển đến trình độ cao làm xuất hiện các tổ chức độc quyền.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23348,8 +23348,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23367,8 +23367,8 @@
         "Áp dụng kỹ thuật - công nghệ hiện đại",
         "Thu lợi nhuận độc quyền cao"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Mục đích trực tiếp của tổ chức độc quyền là thu lợi nhuận độc quyền cao.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23376,8 +23376,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23395,8 +23395,8 @@
         "Tạo bước phát triển về chất của quan hệ sản xuất TBCN",
         "Làm cho CNTB có thêm những nội dung mới"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Độc quyền không làm thay đổi bản chất CNTB, nhưng bổ sung nội dung và đặc điểm mới cho giai đoạn phát triển của nó.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23405,7 +23405,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23423,8 +23423,8 @@
         "Cạnh tranh gay gắt giữa tư bản độc quyền ngân hàng và tư bản độc quyền công",
         "Liên kết, xâm nhập lẫn nhau giữa tư bản độc quyền ngân hàng và tư bản độc"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tư bản tài chính hình thành từ sự liên kết, xâm nhập lẫn nhau giữa tư bản độc quyền ngân hàng và tư bản độc quyền công nghiệp.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23432,8 +23432,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -23451,8 +23451,8 @@
         "Xuất khẩu tư bản ra nước ngoài",
         "Nắm cổ phiếu khống chế của các công ty mẹ"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tư bản tài chính thống trị thông qua hệ thống tham dự và nắm cổ phần khống chế để chi phối các công ty.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -23460,8 +23460,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
