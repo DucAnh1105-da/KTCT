@@ -141,7 +141,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
                     <div className="review-head"><Badge tone="bad">Sai</Badge><span>{q.id}</span></div>
                     <div className="review-q">{q.question}</div>
                     <div className="review-ans">Bạn chọn: {it.selectedIndex !== null && q.options[it.selectedIndex] ? q.options[it.selectedIndex] : "chưa trả lời"}</div>
-                    {q.answer !== null && <div className="review-ans correct">Đáp án: {q.options[q.answer]}</div>}
+                    {q.answer !== null && <div className="review-ans correct">{q.answerStatus === "suy_luyen" ? "Đáp án suy luận:" : "Đáp án:"} {q.options[q.answer]}</div>}
                     {q.explanation && <p>{q.explanation}</p>}
                   </div>
                 );
@@ -159,7 +159,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
     const correct = current.selectedIndex === null ? null : current.selectedIndex === current.correctIndex;
     return (
       <div>
-        <PageHeader eyebrow="Luyện tập" title={`Câu ${index + 1}/${session.length}`} subtitle="Chọn đáp án và xem giải thích. Bài sẽ được tự động lưu khi bạn nộp." />
+        <PageHeader eyebrow="Luyện tập" title={`Câu ${index + 1}/${session.length}`} subtitle="Chọn đáp án và xem giải thích. Đáp án suy luận được đánh dấu riêng vì chưa có đáp án gốc xác nhận." />
         <div className="quiz-top">
           <div className="quiz-progress">
             <div className="progress"><div className="progress-bar" style={{ width: `${((index + (answered ? 1 : 0)) / session.length) * 100}%` }} /></div>
@@ -178,7 +178,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
           <div className="quiz-tags">
             <Badge tone="info">{current.question.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
             <Badge>{current.question.topic}</Badge>
-            {current.question.answer === null && <Badge tone="warn">Chưa có đáp án trong nguồn</Badge>}
+            {current.question.answer === null ? <Badge tone="warn">Chưa có đáp án</Badge> : current.question.answerStatus === "suy_luyen" ? <Badge tone="warn">Đáp án suy luận</Badge> : null}
           </div>
           <h2 className="quiz-question">{current.question.question}</h2>
 
@@ -205,8 +205,8 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
 
           {answered && (
             <div className={`feedback ${correct ? "good" : "bad"}`}>
-              <strong>{correct ? "Chính xác" : "Chưa đúng"}</strong>
-              {current.question.answer === null && <span> Câu này chưa có đáp án trong nguồn, nên chưa được chấm tự động.</span>}
+              <strong>{correct ? (current.question.answerStatus === "suy_luyen" ? "Đúng theo đáp án suy luận" : "Chính xác") : (current.question.answerStatus === "suy_luyen" ? "Chưa đúng theo đáp án suy luận" : "Chưa đúng")}</strong>
+              {current.question.answer === null && <span> Câu này chưa có đáp án nên chưa được chấm tự động.</span>}{current.question.answerStatus === "suy_luyen" && <span> Đáp án được tự giải, chưa có đáp án gốc xác nhận.</span>}
               {(current.question.explanation || current.question.solution) && (
                 <p>{current.question.explanation || current.question.solution}</p>
               )}
