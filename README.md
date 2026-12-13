@@ -1,5 +1,9 @@
 # Ôn tập KTCT — web app React + TypeScript + Vite
 
+🌐 **Mở website:** https://ducanh1105-da.github.io/KTCT/
+
+> Nếu link chưa hoạt động sau lần triển khai đầu tiên, vào **Settings → Pages** và chọn **GitHub Actions** tại mục Build and deployment. Sau đó kiểm tra tab **Actions** để xem trạng thái deploy.
+
 Website ôn tập cá nhân cho môn **Kinh tế chính trị Mác – Lênin**, dùng ngân hàng 985 câu trích từ 11 PDF `CK KTCT 1–11` và 5 bộ quiz online (Wayground/Quizizz). Không cần backend: dữ liệu nằm trong JSON, tiến độ lưu trong `localStorage`.
 
 ## Tính năng
@@ -108,9 +112,10 @@ reports/            báo cáo nguồn, kết toán, kiểm thử, dự án
 
 ## Triển khai
 
-- GitHub Pages: đặt `dist` lên branch `gh-pages` hoặc dùng Actions build; vì hash routing, không cần cấu hình rewrite.
-- Netlify/Vercel: build command `npm run build`, publish directory `dist`.
-- IIS: bật MIME cho `.js`, `.css`; hash routing không cần URL rewrite.
+- **GitHub Pages:** workflow `.github/workflows/deploy-pages.yml` tự chạy khi push lên `main` hoặc chạy thủ công từ tab Actions. Website: https://ducanh1105-da.github.io/KTCT/
+- Lần đầu, nếu GitHub yêu cầu cấu hình Pages, vào **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+- **Netlify/Vercel:** build command `npm run build`, publish directory `dist`.
+- **IIS:** bật MIME cho `.js`, `.css`; hash routing không cần URL rewrite.
 
 ## Ghi chú về dữ liệu
 
