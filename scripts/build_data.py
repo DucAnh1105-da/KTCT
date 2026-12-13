@@ -6,8 +6,8 @@ Xây dựng dữ liệu cho website ôn tập KTCT từ:
   - PDF 3 (5 câu hỏi tự luận có lời giải)
 
 Quy tắc:
-  * Không tự tạo đáp án. Chỉ dùng đáp án có trong nguồn (quiz online).
-  * Câu không có đáp án trong nguồn được để answer = null và đánh dấu requiresReview.
+  * Đáp án từ nguồn được ưu tiên; câu tự giải thủ công được giữ riêng với trạng thái suy_luyen.
+  * Câu chưa thể kết luận được để answer = null và đánh dấu requiresReview.
   * Giữ nguyên nội dung gốc, chỉ chuẩn hóa khoảng trắng và tiền tố (C2/16).
 """
 import json
@@ -326,6 +326,35 @@ def main():
             seen[k] = q["id"]
             unique.append(q)
     questions = unique
+
+    # ---------- preserve manually reasoned answers ----------
+    # Keep reviewed-by-reasoning answer keys when rebuilding from unchanged source text.
+    questions_path = os.path.join(DATA, "questions.json")
+    if os.path.exists(questions_path):
+        try:
+            previous = json.load(open(questions_path, encoding="utf-8")).get("questions", [])
+            previous_by_id = {q.get("id"): q for q in previous}
+            preserved = 0
+            for q in questions:
+                old = previous_by_id.get(q.get("id"))
+                if (
+                    old
+                    and q.get("answer") is None
+                    and old.get("answer") is not None
+                    and old.get("answerStatus") == "suy_luyen"
+                    and q.get("question") == old.get("question")
+                    and q.get("options") == old.get("options")
+                ):
+                    q["answer"] = old["answer"]
+                    q["explanation"] = old.get("explanation", "")
+                    q["answerStatus"] = "suy_luyen"
+                    q["verified"] = False
+                    q["requiresReview"] = old.get("requiresReview", False)
+                    preserved += 1
+            if preserved:
+                print(f"Preserved {preserved} manually reasoned answers.")
+        except (OSError, json.JSONDecodeError, AttributeError):
+            print("Warning: could not read previous question bank; inferred answers were not merged.")
 
     # ---------- thống kê ----------
     by_chapter = Counter(q["chapter"] for q in questions)
