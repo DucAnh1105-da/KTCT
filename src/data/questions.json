@@ -25945,8 +25945,8 @@
         "Logic & lịch sử",
         "Mô hình hóa"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Phương pháp chủ yếu là trừu tượng hóa khoa học, nhằm gạt bỏ yếu tố ngẫu nhiên để phát hiện bản chất và quy luật kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -25954,8 +25954,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25972,8 +25972,8 @@
         "Adam Smith",
         "William Petty"
       ],
-      "answer": null,
-      "explanation": ": ❑ William Petty (1623–1687): được coi là người đặt nền móng , mở đầu cho kinh tế chính trị cổ điển Anh. ❑ Adam Smith (1723–1790): phát triển thành hệ thống , với tác phẩm nổi tiếng “Sự giàu có của các quốc gia” (1776). ❑ David Ricardo (1772–1823): tiếp tục kế thừa và hoàn thiện lý thuyết.",
+      "answer": 1,
+      "explanation": "Adam Smith là tác giả tiêu biểu mở đầu kinh tế chính trị cổ điển Anh; William Petty là tiền đề quan trọng trước đó.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -25982,7 +25982,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26000,8 +26000,8 @@
         "Phương pháp luận",
         "Nhận thức"
       ],
-      "answer": null,
-      "explanation": ": ❑ Chức năng Nhận Thức: Cung cấp hệ thống lý luận về các phạm trù và quy luật kinh tế , giúp hiểu bản chất các hiện tượng kinh tế – xã hội. ❑ Chức năng Phương Pháp Luận: Đưa ra cách thức, công cụ để nghiên cứu các môn khoa học khác. ❑ Chức năng Tư Tưởng: Trang bị thế giới quan, niềm tin, lý tưởng. ❑ Chức năng Thực Tiễn: Vận dụng lý luận để cải tạo thực tiễn.",
+      "answer": 3,
+      "explanation": "Cung cấp hệ thống phạm trù và quy luật kinh tế là chức năng nhận thức.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -26009,8 +26009,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26028,8 +26028,8 @@
         "chủ nghĩa trọng thương",
         "kinh tế chính trị cổ điển Anh"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "David Ricardo là đại biểu lớn của kinh tế chính trị cổ điển Anh.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -26037,8 +26037,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26056,8 +26056,8 @@
         "doanh nghiệp",
         "tập đoàn kinh tế"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Chính sách kinh tế là tổng thể biện pháp của Nhà nước nhằm đạt mục tiêu kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -26065,8 +26065,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26084,8 +26084,8 @@
         "A.Montchretien",
         "David Ricardo"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Thuật ngữ kinh tế chính trị xuất hiện trong tác phẩm năm 1615 của Antoine de Montchrestien.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -26093,8 +26093,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26112,8 +26112,8 @@
         "5",
         "4"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Kinh tế chính trị Mác – Lênin có bốn chức năng cơ bản: nhận thức, thực tiễn, tư tưởng và phương pháp luận.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -26122,7 +26122,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26140,8 +26140,8 @@
         "Tư bản",
         "C.Mác và Ph.Ăngghen toàn tập"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Bộ Tư bản (Das Kapital) trình bày tập trung và có hệ thống lý luận kinh tế của C. Mác và Ph. Ăngghen.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -26149,8 +26149,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26168,8 +26168,8 @@
         "Phương tiện cất trữ",
         "Phương tiện lưu thông"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Dùng tiền trực tiếp mua hàng hóa là chức năng phương tiện lưu thông.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26177,8 +26177,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26196,8 +26196,8 @@
         "Phân công lao động cá biệt và chế độ tư hữu về tư liệu sản xuất",
         "Phân công lao động xã hội và chế độ công cộng về tư liệu sản xuất"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Sản xuất hàng hóa ra đời khi có hai điều kiện cơ bản : 1. Phân công lao động xã hội → tức là mỗi người, mỗi nhóm chuyên làm một loại sản phẩm khác nhau (VD: người làm gốm, người trồng lúa, người dệt vải...). 2. Sự tách biệt tương đối về mặt kinh tế giữa các chủ thể sản xuất → nghĩa là mỗi người có quyền sở hữu riêng (thường là tư hữu) về tư liệu sản xuất và tự quyết định sản xuất – trao đổi với người khác.",
+      "answer": 0,
+      "explanation": "Hai điều kiện là phân công lao động xã hội và sự tách biệt tương đối về mặt kinh tế giữa những người sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26205,8 +26205,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26224,8 +26224,8 @@
         "hao phí lao động xã hội",
         "hao phí lao động xã hội cần thiết"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 🎯 Lý thuyết: Quy luật giá trị là quy luật cơ bản của sản xuất hàng hóa, yêu cầu rằng: việc sản xuất và lưu thông hàng hóa phải dựa trên hao phí lao động xã hội cần thiết . 🔍 Giải thích: ❑ Hao phí lao động cá biệt: là lượng công sức mỗi người sản xuất riêng lẻ bỏ ra → có thể cao hoặc thấp hơn mức trung bình. ❑ Hao phí lao động xã hội cần thiết: là mức trung bình trong xã hội để sản xuất ra hàng hóa đó trong điều kiện bình thường về kỹ thuật, tay nghề, cường độ lao động. → Đây mới là chuẩn để định giá trị hàng hóa .",
+      "answer": 3,
+      "explanation": "Quy luật giá trị đòi hỏi sản xuất và lưu thông dựa trên hao phí lao động xã hội cần thiết.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26233,8 +26233,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26252,8 +26252,8 @@
         "tài nguyên thiên nhiên",
         "nguồn lực sản xuất"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Phân công lao động xã hội là sự phân chia lao động xã hội thành các ngành nghề, lĩnh vực sản xuất khác nhau.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26261,8 +26261,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26280,8 +26280,8 @@
         "năng lực của người sản xuất hàng hóa",
         "kết quả của người sản xuất hàng hóa"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 🧠 Theo giáo trình Kinh tế chính trị Mác – Lênin (NXB Chính trị Quốc gia): “ Năng suất lao động là năng lực sản xuất của lao động , được đo bằng số lượng sản phẩm sản xuất ra trong một đơn vị thời gian, hoặc lượng thời gian cần thiết để sản xuất ra một đơn vị sản phẩm.”",
+      "answer": 2,
+      "explanation": "Năng suất lao động là năng lực sản xuất của người lao động, thể hiện lượng sản phẩm tạo ra trong một đơn vị thời gian.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26289,8 +26289,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26308,8 +26308,8 @@
         "xấu nhất",
         "phổ biến"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Lượng giá trị của hàng hóa được xác định bởi thời gian lao động xã hội cần thiết để sản xuất ra nó. → Mà “thời gian lao động xã hội cần thiết” là thời gian được xác định trong những điều kiện sản xuất trung bình của xã hội: ❑ Trình độ kỹ thuật, ❑ Tay nghề của người lao động, ❑ Cường độ lao động bình thường.",
+      "answer": 3,
+      "explanation": "Lượng giá trị hàng hóa được xác định theo điều kiện sản xuất phổ biến, tức điều kiện bình thường của xã hội.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26318,7 +26318,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26336,8 +26336,8 @@
         "Hao phí lao động xã hội của người sản xuất hàng hóa",
         "Công dụng của hàng hoá"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Giá trị hàng hóa do hao phí lao động xã hội của người sản xuất hàng hóa quyết định.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26345,8 +26345,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26364,8 +26364,8 @@
         "công dụng của hàng hóa",
         "động lực của sản xuất"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Mỗi hàng hóa đều có hai thuộc tính : ❑ Giá trị sử dụng → là công dụng của hàng hóa , thỏa mãn nhu cầu của con người. ❑ Giá trị (hay giá trị trao đổi) → do lao động xã hội cần thiết tạo ra .",
+      "answer": 2,
+      "explanation": "Giá trị sử dụng là công dụng của hàng hóa, khả năng thỏa mãn nhu cầu.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26373,8 +26373,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26392,8 +26392,8 @@
         "một loại hàng hóa công cộng",
         "một loại hàng hóa đặc biệt"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) ❑ Theo C. Mác: Tiền tệ ra đời từ quá trình phát triển của trao đổi hàng hóa , và bản chất của tiền tệ là một loại hàng hóa đặc biệt , được dùng làm vật ngang giá chung trong quá trình trao đổi. ❑ Nói cách khác: Tiền vẫn là hàng hóa , nhưng đặc biệt ở chỗ nó có thể đo giá trị của mọi hàng hóa khác.",
+      "answer": 3,
+      "explanation": "Theo Mác, tiền tệ là hàng hóa đặc biệt giữ vai trò vật ngang giá chung.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26401,8 +26401,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26420,8 +26420,8 @@
         "Tiền tệ thế giới",
         "Phương tiện cất trữ"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Nộp thuế là thực hiện nghĩa vụ trả tiền, thuộc chức năng phương tiện thanh toán.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26429,8 +26429,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26448,8 +26448,8 @@
         "Cạnh tranh",
         "Sức mua của đồng tiền"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Theo Kinh tế chính trị Mác – Lênin: Giá cả thị trường là biểu hiện bằng tiền của giá trị hàng hóa , có sự tác động của quan hệ cung – cầu, cạnh tranh và sức mua của đồng tiền . Tuy nhiên, trong số đó: ❑ Giá trị hàng hóa là cơ sở, nền tảng hình thành giá cả . ❑ Các yếu tố khác ( cung – cầu, cạnh tranh, sức mua ) chỉ làm giá cả dao động quanh trục giá trị .",
+      "answer": 1,
+      "explanation": "Giá trị là cơ sở hình thành giá cả; cung cầu và cạnh tranh làm giá cả biến động quanh giá trị.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26458,7 +26458,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26476,8 +26476,8 @@
         "Có ích, khan hiếm và trao đổi mua bán",
         "Sản phẩm của lao động, có ích và khan hiếm"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Theo C. Mác: Hàng hóa là sản phẩm của lao động , dùng để thỏa mãn nhu cầu của con người , và được đem ra trao đổi, mua bán . Tức là, hàng hóa phải có 3 đặc trưng cơ bản : ❑ Là sản phẩm của lao động 👷 ♂ ❑ Có ích (có giá trị sử dụng) 💡 ❑ Được đem ra trao đổi, mua bán 💰",
+      "answer": 0,
+      "explanation": "Hàng hóa là sản phẩm lao động, có ích và được sản xuất để trao đổi, mua bán.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26485,8 +26485,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26504,8 +26504,8 @@
         "Quan hệ sở hữu về tư liệu sản xuất",
         "Quan hệ tổ chức – quản lý"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Hai điều kiện ra đời của sản xuất hàng hóa: ❑ Phân công lao động xã hội . ❑ Sự tách biệt tương đối về mặt kinh tế giữa những người sản xuất do quan hệ sở hữu về tư liệu sản xuất (TLSX) quy định . Bởi vì: ❑ Mỗi người có TLSX riêng → tự chủ trong sản xuất , ❑ Sản phẩm làm ra thuộc về họ , muốn tiêu dùng phải trao đổi với người khác , → từ đó mới hình thành sản xuất hàng hóa .",
+      "answer": 2,
+      "explanation": "Sự tách biệt kinh tế tương đối giữa những người sản xuất bắt nguồn từ các quan hệ sở hữu về tư liệu sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26513,8 +26513,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26532,8 +26532,8 @@
         "5",
         "4"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Theo C. Mác, tiền tệ có 5 chức năng cơ bản , bao gồm: 1. Thước đo giá trị 🧮 → Dùng để đo lường và biểu hiện giá trị hàng hóa . 2. Phương tiện lưu thông 🔄 → Dùng để trao đổi trực tiếp hàng hóa – tiền – hàng . 3. Phương tiện thanh toán 💳 → Dùng để chi trả, trả nợ, nộp thuế, trả lương, mua trước trả sau . 4. Phương tiện cất trữ 💎 → Dùng để dự trữ giá trị trong một thời gian. 5. Tiền tệ thế giới 🌍 → Dùng trong trao đổi quốc tế, vượt ra ngoài biên giới quốc gia .",
+      "answer": 2,
+      "explanation": "Theo C. Mác, tiền tệ có năm chức năng cơ bản.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26541,8 +26541,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26560,8 +26560,8 @@
         "5",
         "3"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – Slide cô Sen) Quy luật giá trị bao gồm ba tác động cơ bản : 1) Tự phát điều tiết sản xuất và lưu thông hàng hóa. ➡ Ý nghĩa: ❑ Quy luật giá trị điều tiết (tức là “dẫn hướng”) hoạt động của các chủ thể sản xuất hàng hóa thông qua biến động giá cả trên thị trường. ❑ Khi giá cả lớn hơn giá trị , tức là hàng đó bán có lãi , → người sản xuất đổ vốn, mở rộng sản xuất. ❑ Khi giá cả nhỏ hơn giá trị , tức là bán lỗ , → người sản xuất giảm hoặc ngừng sản xuất, chuyển sang mặt hàng khác . 📊 Kết quả: ❑ Hàng hóa tự động chảy từ nơi thừa sang nơi thiếu, ❑ Phân bổ lại nguồn lực giữa các ngành, vùng, lĩnh vực. 👉 Gọi là điều tiết sản xuất và lưu thông một cách tự phát (vì không có ai “ra lệnh” cả — thị trường tự vận hành). 2) Tự phát kích thích sự phát triển của lực lượng sản xuất. ➡ Ý nghĩa: Trong cạnh tranh, ai có hao phí lao động cá biệt thấp hơn mức xã hội cần thiết → bán hàng vẫn theo giá trị xã hội của hàng hóa → thu lợi nhuận cao hơn . → Muốn vậy, người sản xuất phải: ❑ Cải tiến kỹ thuật, ❑ Nâng cao tay nghề, ❑ Tổ chức lại sản xuất hợp lý hơn, ❑ Tăng năng suất lao động. 📈 Nhờ đó, lực lượng sản xuất (LLSX) của xã hội được phát triển mạnh mẽ , dù một cách tự phát (không có kế hoạch trung ương). 3) Thực hiện sự lựa chọn tự nhiên giữa những người sản xuất hàng hóa. ➡ Ý nghĩa: ❑ Trong thị trường cạnh tranh, ai sản xuất hiệu quả hơn (hao phí lao động < mức xã hội cần thiết) → giàu lên, mở rộng sản xuất . ❑ Ngược lại, ai kém hiệu quả (hao phí cao hơn) → thua lỗ, phá sản . 💥 Hệ quả: ❑ Xuất hiện sự phân hóa giàu – nghèo giữa những người sản xuất, ❑ Làm nảy sinh quan hệ tư bản – lao động làm thuê về sau. 👉 Gọi là “sự lựa chọn tự nhiên” trong sản xuất hàng hóa.",
+      "answer": 3,
+      "explanation": "Quy luật giá trị có ba tác động cơ bản: điều tiết sản xuất và lưu thông, kích thích cải tiến kỹ thuật/năng suất, phân hóa người sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 7.pdf",
@@ -26570,7 +26570,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26588,8 +26588,8 @@
         "Chi phí sản xuất",
         "Giá trị của hàng hóa sức lao động"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: ❑ Nhà tư bản mua hàng hóa sức lao động của công nhân. ❑ Khi đưa vào sản xuất, giá trị sử dụng của hàng hóa này là khả năng tạo ra giá trị mới lớn hơn chính giá trị của nó → phần chênh lệch đó chính là giá trị thặng dư . 👉 Vì vậy, nguồn gốc tạo ra giá trị thặng dư là giá trị sử dụng của hàng hóa sức lao động .",
+      "answer": 1,
+      "explanation": "Nguồn gốc trực tiếp của giá trị thặng dư là giá trị sử dụng đặc biệt của hàng hóa sức lao động: tạo ra giá trị mới lớn hơn giá trị của nó.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26597,8 +26597,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26616,8 +26616,8 @@
         "tiền",
         "giá trị mang lại giá trị thặng dư"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: ❑ Tư bản không chỉ là tiền hay tài sản , mà là giá trị đem lại giá trị thặng dư . ❑ Tức là, khi giá trị đó vận động trong lưu thông và sản xuất để tạo ra một giá trị lớn hơn chính nó , nó trở thành tư bản .",
+      "answer": 3,
+      "explanation": "Tư bản là giá trị mang lại giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26625,8 +26625,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26644,8 +26644,8 @@
         "phương thức chuyển hóa giá trị vào sản phẩm",
         "thời gian sử dụng của các tài sản trong kinh doanh"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) Câu này nằm trong phần phân loại tư bản theo phương thức chu chuyển . 📘 Theo C. Mác: ❑ Tư bản cố định : giá trị chuyển dần từng phần vào sản phẩm (máy móc, thiết bị…). ❑ Tư bản lưu động : giá trị chuyển hết một lần vào sản phẩm (nguyên liệu, tiền lương…). → Nên tiêu chí để chia là phương thức chuyển hóa giá trị vào sản phẩm .",
+      "answer": 2,
+      "explanation": "Tư bản cố định và lưu động được phân chia theo phương thức chuyển hóa/chu chuyển giá trị vào sản phẩm.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26653,8 +26653,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26672,8 +26672,8 @@
         "Thời gian sản xuất và thời gian lưu thông",
         "Thời gian lao động và thời gian lưu thông"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Thời Gian Chu Chuyển của tư bản = Thời Gian Sản Xuất + Thời Gian Lưu Thông ❑ Thời gian sản xuất: bao gồm cả thời gian lao động trực tiếp, thời gian gián đoạn lao động và thời gian dự trữ sản xuất. ❑ Thời gian lưu thôn g: thời gian tư bản nằm trong quá trình mua – bán hàng hóa.",
+      "answer": 2,
+      "explanation": "Thời gian chu chuyển tư bản gồm thời gian sản xuất và thời gian lưu thông.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26681,8 +26681,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26700,8 +26700,8 @@
         "Thời gian lao động, thời gian gián đoạn lao động, thời gian dự trữ sản xuất",
         "Thời gian lao động cần thiết, thời gian lao động thặng dư, thời gian lưu thông"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Thời Gian Sản Xuất gồm 3 bộ phận chính: ❑ Thời gian lao động – lúc công nhân trực tiếp tạo ra sản phẩm. ❑ Thời gian gián đoạn lao động – lúc sản phẩm vẫn trong quá trình sản xuất nhưng không có lao động trực tiếp (ví dụ: ủ, sấy, lên men…). ❑ Thời gian dự trữ sản xuất – khi nguyên liệu, vật tư… tạm thời nằm chờ trong kho, chưa đưa vào sản xuất.",
+      "answer": 2,
+      "explanation": "Thời gian sản xuất gồm thời gian lao động, thời gian gián đoạn lao động và thời gian dự trữ sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26709,8 +26709,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26728,8 +26728,8 @@
         "máy móc thiết bị hư hỏng hoặc đang bảo trì",
         "đối tượng lao động chịu tác động bởi tự nhiên"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Thời Gian Gián Đoạn Lao Động là khoảng thời gian sản phẩm vẫn đang trong quá trình sản xuất, nhưng lao động trực tiếp tạm ngừng , vì đối tượng lao động chịu tác động của tự nhiên (ví dụ: ủ men, sấy khô, đông cứng, kết tinh…).",
+      "answer": 3,
+      "explanation": "Thời gian gián đoạn lao động bao gồm khoảng thời gian đối tượng lao động chịu tác động của các quá trình tự nhiên mà không cần lao động trực tiếp.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26738,7 +26738,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26756,8 +26756,8 @@
         "Tư bản cố định và tư bản công nghiệp",
         "Tư bản khả biến và tư bản thương nghiệp"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: ❑ Tư bản bất biến (c) : là phần tư bản dùng để mua tư liệu sản xuất → không tạo ra giá trị thặng dư , chỉ chuyển giá trị cũ vào sản phẩm. ❑ Tư bản khả biến (v) : là phần tư bản dùng để mua sức lao động → tạo ra giá trị thặng dư (m) . → Nên khi căn cứ vào vai trò của các bộ phận tư bản trong việc tạo ra giá trị thặng dư , ta chia thành tư bản bất biến và tư bản khả biến .",
+      "answer": 1,
+      "explanation": "Theo vai trò trong việc tạo giá trị thặng dư, tư bản được chia thành tư bản bất biến và tư bản khả biến.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26765,8 +26765,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26784,8 +26784,8 @@
         "Giá trị thị trường",
         "Giá cả sản xuất"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác : Trong giai đoạn chủ nghĩa tư bản tự do cạnh tranh , do cạnh tranh giữa các ngành làm cho tỷ suất lợi nhuận bình quân hình thành , nên giá trị hàng hóa không còn biểu hiện trực tiếp bằng lao động xã hội cần thiết nữa, mà biểu hiện thành giá cả sản xuất , tức là: Giá Cả Sản Xuất = Chi Phí Sản Xuất + Lợi Nhuận Bình Quân",
+      "answer": 2,
+      "explanation": "Trong cạnh tranh tự do, giá trị hàng hóa biểu hiện thành giá trị thị trường.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26793,8 +26793,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26812,8 +26812,8 @@
         "tư liệu tiêu dùng",
         "máy móc, thiết bị"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Chi phí sản xuất (ký hiệu k ) đối với nhà tư bản = c + v , tức là: ❑ c : giá cả tư liệu sản xuất , ❑ v : giá cả sức lao động . 👉 Nên chi phí sản xuất là phần giá trị bù lại giá cả của tư liệu sản xuất và giá cả sức lao động để tạo ra hàng hóa .",
+      "answer": 1,
+      "explanation": "Chi phí sản xuất là phần giá trị bù đắp tư liệu sản xuất và giá cả sức lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26821,8 +26821,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26840,8 +26840,8 @@
         "lợi nhuận thương nghiệp",
         "tiền tiết kiệm"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Tích lũy tư bản chính là biến một phần giá trị thặng dư (m) thành tư bản mới để mở rộng quy mô sản xuất. 👉 Nói cách khác: tư bản hóa giá trị thặng dư",
+      "answer": 0,
+      "explanation": "Tích lũy tư bản là tư bản hóa giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26849,8 +26849,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26868,8 +26868,8 @@
         "3",
         "5"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Có 2 điều kiện cơ bản để sức lao động trở thành hàng hóa : ❑ Người lao động phải được tự do về thân thể , có quyền bán sức lao động của mình. ❑ Người lao động phải bị tước đoạt hết tư liệu sản xuất , buộc phải bán sức lao động để sống và tồn tại. 👉 Hai điều kiện này gắn liền với sự ra đời của chủ nghĩa tư bản .",
+      "answer": 0,
+      "explanation": "Sức lao động trở thành hàng hóa khi người lao động tự do về thân thể và bị tách khỏi tư liệu sản xuất; có hai điều kiện.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26877,8 +26877,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26896,8 +26896,8 @@
         "tiền lương danh nghĩa",
         "tiền lương thực tế"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: ❑ Tiền lương danh nghĩa : là số tiền mà công nhân nhận được (ghi trên hợp đồng, trả bằng tiền mặt). ❑ Tiền lương thực tế : là toàn bộ lượng hàng hóa và dịch vụ mà công nhân mua được bằng số tiền đó. 👉 10 triệu đồng/tháng chỉ là con số bằng tiền , chưa xét sức mua ⇒ đó là tiền lương danh nghĩa .",
+      "answer": 2,
+      "explanation": "Mức 10 triệu đồng/tháng là tiền lương danh nghĩa, tức số tiền nhận được.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26905,8 +26905,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26924,8 +26924,8 @@
         "thời gian gián đoạn lao động",
         "thời gian lao động thặng dư"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Giá trị thặng dư tương đối là phần giá trị thặng dư mà nhà tư bản thu được nhờ tăng năng suất lao động , qua đó rút ngắn thời gian lao động tất yếu (thời gian người công nhân làm ra giá trị tương đương với giá trị sức lao động của mình), trong khi thời gian lao động trong ngày giữ nguyên . → Nhờ vậy, thời gian lao động thặng dư tăng lên , dù tổng thời gian làm việc không đổi.",
+      "answer": 0,
+      "explanation": "Giá trị thặng dư tương đối thu được nhờ rút ngắn thời gian lao động tất yếu, làm tăng phần lao động thặng dư trong ngày.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26933,8 +26933,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26952,8 +26952,8 @@
         "lợi nhuận công nghiệp",
         "lợi nhuận thương nghiệp"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Lợi tức là một phần của lợi nhuận bình quân mà nhà tư bản đi vay phải trả cho nhà tư bản cho vay để được quyền sử dụng tư bản trong một thời gian nhất định. → Nói cách khác, lợi tức là giá cả của quyền sử dụng tư bản tiền tệ trong chủ nghĩa tư bản.",
+      "answer": 0,
+      "explanation": "Lợi tức là một phần lợi nhuận bình quân mà nhà tư bản đi vay phải trả cho nhà tư bản cho vay.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26961,8 +26961,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -26980,8 +26980,8 @@
         "Thời gian dự trữ tư liệu sản xuất",
         "Thời gian hàng hóa tồn trong kho"
       ],
-      "answer": null,
-      "explanation": ": (Nguồn – ChatGPT) 📘 Theo C. Mác: Thời gian dự trữ sản xuất là khoảng thời gian mà tư bản sản xuất ở trong dạng dự trữ để đảm bảo quá trình sản xuất diễn ra liên tục. Nó bao gồm hai phần chính : ❑ Thời gian dự trữ đầu vào → thời gian tư bản nằm trong nguyên liệu, vật liệu, nhiên liệu... chờ đưa vào sản xuất. ❑ Thời gian dự trữ đầu ra → thời gian hàng hóa thành phẩm chờ tiêu thụ (chưa được bán ra). 👉 Do đó, thời gian dự trữ sản xuất bao gồm cả đầu vào và đầu ra , nên đáp án (B) là chính xác nhất.",
+      "answer": 0,
+      "explanation": "Thời gian dự trữ sản xuất bao gồm thời gian dự trữ nguyên liệu, nhiên liệu, vật liệu và các yếu tố đầu vào chờ sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 8.pdf",
@@ -26989,8 +26989,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27008,8 +27008,8 @@
         "kinh tế và chính trị",
         "thị trường và nhà nước"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Chủ nghĩa tư bản độc quyền nhà nước ra đời khi các tổ chức độc quyền tư nhân phát triển mạnh và nhà nước tư sản can thiệp ngày càng sâu vào kinh tế. Hai lực lượng này kết hợp với nhau để cùng phục vụ lợi ích của giai cấp tư sản độc quyền , tạo nên một hình thức thống trị mới – chủ nghĩa tư bản độc quyền nhà nước .",
+      "answer": 0,
+      "explanation": "CNTB độc quyền nhà nước là sự kết hợp sức mạnh của các tổ chức độc quyền với sức mạnh của nhà nước tư sản.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27017,8 +27017,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27036,8 +27036,8 @@
         "độc quyền tư nhân, kế hoạch",
         "thị trường, độc quyền tư nhân"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Trong chủ nghĩa tư bản độc quyền nhà nước, cơ chế điều tiết kinh tế là sự dung hợp giữa: ❑ Cơ chế thị trường (vận động tự phát theo quy luật giá trị, cung – cầu), ❑ Cơ chế điều tiết của các tổ chức độc quyền tư nhân , và sự điều tiết của nhà nước tư sản để phục vụ lợi ích của tư bản độc quyền.",
+      "answer": 3,
+      "explanation": "Cơ chế điều tiết kết hợp ba yếu tố: thị trường, độc quyền tư nhân và sự điều tiết của nhà nước tư sản.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27045,8 +27045,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27064,8 +27064,8 @@
         "Đầu tư gián tiếp nước ngoài",
         "Đầu tư trực tiếp nước ngoài"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): ❑ Theo C. Mác, xuất khẩu tư bản là việc đưa tư bản ra nước ngoài để thu giá trị thặng dư . ❑ Ngày nay, trong kinh tế hiện đại, hình thức này được gọi chung là đầu tư quốc tế — bao gồm cả đầu tư trực tiếp (FDI) và đầu tư gián tiếp (FII/ODA) .",
+      "answer": 1,
+      "explanation": "Xuất khẩu tư bản hiện nay được hiểu rộng là đầu tư quốc tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27073,8 +27073,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27092,8 +27092,8 @@
         "3",
         "5"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Cụ thể, có 4 nguyên nhân chính trực tiếp dẫn đến tập trung sản xuất , gồm: 1. ✅ Sự phát triển của lực lượng sản xuất (LLSX) → làm tăng quy mô sản xuất, mở rộng đầu tư, hình thành các xí nghiệp lớn. 2. ✅ Hậu quả của cạnh tranh tự do → doanh nghiệp yếu bị thôn tính hoặc phá sản, doanh nghiệp mạnh mở rộng → dẫn tới tập trung tư bản và sản xuất. 3. ✅ Tác động của các quy luật kinh tế trong CNTB (như quy luật giá trị, giá trị thặng dư, tích lũy tư bản…) → thúc đẩy tư bản nhỏ dồn vào tay tư bản lớn. 4. ✅ Sự phát triển của tín dụng tư bản chủ nghĩa (TBCN) → tạo điều kiện tài chính cho tư bản lớn mở rộng quy mô, mua lại hoặc sáp nhập tư bản nhỏ. Chỉ có nguyên nhân “Nhu cầu khắc phục khủng hoảng kinh tế” là gián tiếp , vì nó làm tăng tốc quá trình tập trung, chứ không phải nguyên nhân gốc . 👉 Tóm lại: 4/5 nguyên nhân hình thành chủ nghĩa tư bản độc quyền có liên quan trực tiếp đến tập trung sản xuất .",
+      "answer": 2,
+      "explanation": "Giáo trình thường khái quát ba nguyên nhân chủ yếu thúc đẩy tập trung sản xuất và hình thành độc quyền: cạnh tranh, khủng hoảng và tiến bộ khoa học kỹ thuật/tích tụ.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27102,7 +27102,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27120,8 +27120,8 @@
         "công nghiệp",
         "thương mại"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Theo V.I. Lênin, tư bản tài chính là sự hợp nhất giữa tư bản độc quyền ngân hàng và tư bản độc quyền công nghiệp , tạo thành “tư bản tài chính” và hình thành “bọn đầu sỏ tài chính” – lực lượng thống trị trong giai đoạn chủ nghĩa tư bản độc quyền .",
+      "answer": 2,
+      "explanation": "Tư bản tài chính là kết quả hợp nhất giữa tư bản độc quyền ngân hàng và tư bản độc quyền công nghiệp.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27129,8 +27129,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27148,8 +27148,8 @@
         "5",
         "3"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – Slide Cô Sen):",
+      "answer": 1,
+      "explanation": "CNTB phát triển qua hai giai đoạn cơ bản: tự do cạnh tranh và độc quyền.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27157,8 +27157,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27176,8 +27176,8 @@
         "Độc quyền sở hữu trí tuệ",
         "Độc quyền do chính phủ"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – Slide Cô Sen): Theo chủ nghĩa Mác – Lênin, tổ chức độc quyền ra đời trên cơ sở tập trung sản xuất và tư bản , khi một số ít xí nghiệp lớn liên minh với nhau để khống chế thị trường, ấn định giá cả và thu lợi nhuận độc quyền. Vì vậy, nền tảng hình thành của các tổ chức độc quyền chính là liên minh giữa các xí nghiệp lớn .",
+      "answer": 1,
+      "explanation": "Tổ chức độc quyền hình thành trên cơ sở liên minh giữa các xí nghiệp lớn, sau quá trình tích tụ và tập trung sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 9.pdf",
@@ -27185,8 +27185,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27204,8 +27204,8 @@
         "Sản xuất cái gì?, sản xuất ở đâu?, cho ai?",
         "Sản xuất cái gì?, sản xuất bao nhiêu?, sản xuất ở đâu?"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Mọi nền kinh tế — dù là tư bản chủ nghĩa hay xã hội chủ nghĩa — đều phải giải quyết ba vấn đề kinh tế cơ bản : 1. Sản xuất cái gì? → xác định loại hàng hóa, dịch vụ cần sản xuất. 2. Sản xuất như thế nào? → lựa chọn phương pháp, công nghệ, tổ chức sản xuất. 3. Sản xuất cho ai? → quyết định phân phối sản phẩm, ai được hưởng kết quả sản xuất.",
+      "answer": 0,
+      "explanation": "Ba vấn đề kinh tế cơ bản: sản xuất cái gì, sản xuất như thế nào và sản xuất cho ai.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27213,8 +27213,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27232,8 +27232,8 @@
         "những quy định",
         "những kế ước"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Theo lý luận kinh tế học, thể chế kinh tế là những quy tắc do con người đặt ra (bao gồm luật pháp, chuẩn mực, tập quán…) nhằm điều chỉnh hành vi của các chủ thể kinh tế và điều tiết các quan hệ kinh tế trong xã hội .",
+      "answer": 1,
+      "explanation": "Thể chế kinh tế là hệ thống quy tắc, luật lệ, bộ máy và cơ chế vận hành điều chỉnh hành vi chủ thể và quan hệ kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27241,8 +27241,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27260,8 +27260,8 @@
         "4",
         "6"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Theo Nghị quyết Đại hội Đảng toàn quốc lần thứ XII, Việt Nam có 4 thành phần kinh tế : kinh tế nhà nước (vai trò chủ đạo) , kinh tế tư nhân (vai trò động lực) , kinh tế tập thể và kinh tế có vốn đầu tư nước ngoài (FDI) .",
+      "answer": 2,
+      "explanation": "Theo cách phân loại được sử dụng trong tài liệu Đại hội XII, nền kinh tế Việt Nam có bốn thành phần kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27270,7 +27270,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27288,8 +27288,8 @@
         "nguồn nhân lực",
         "tài nguyên thiên nhiên"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Kinh tế thị trường được xem là phương thức phân bổ nguồn lực hiệu quả nhất mà loài người từng đạt được, vì nó dựa trên tín hiệu giá cả, cạnh tranh và cung – cầu để quyết định việc sử dụng lao động, vốn, đất đai và tài nguyên một cách tối ưu .",
+      "answer": 0,
+      "explanation": "Kinh tế thị trường là phương thức phân bổ nguồn lực hiệu quả mà nhân loại đã phát triển.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27297,8 +27297,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27316,8 +27316,8 @@
         "Hồ Chí Minh",
         "Ph.Ăngnghen"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Câu nói “Ở đâu không có lợi ích chung thì ở đó không thể có sự thống nhất về mục đích và cũng không thể có sự thống nhất về hành động” là của Ph. Ăngghen . Ông dùng câu này để nhấn mạnh rằng lợi ích chung là nền tảng cho sự đoàn kết xã hội , và mâu thuẫn lợi ích sẽ tất yếu dẫn tới chia rẽ và xung đột .",
+      "answer": 0,
+      "explanation": "Câu nói về lợi ích chung và sự thống nhất mục đích, hành động được dẫn từ C. Mác.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27325,8 +27325,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27344,8 +27344,8 @@
         "động lực và phương hướng",
         "mục đích và động cơ"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Xét về bản chất , lợi ích kinh tế phản ánh mục đích và động cơ của các quan hệ kinh tế — tức là: ❑ Mục đích : điều mà các chủ thể kinh tế hướng tới khi tham gia sản xuất, trao đổi, phân phối. ❑ Động cơ : nguyên nhân thúc đẩy họ hành động để đạt mục đích đó. 👉 Vì vậy, lợi ích kinh tế vừa là cái đích hướng đến , vừa là động lực thúc đẩy hoạt động kinh tế của con người.",
+      "answer": 3,
+      "explanation": "Lợi ích kinh tế phản ánh mục đích và động cơ của các chủ thể trong quan hệ kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27353,8 +27353,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27372,8 +27372,8 @@
         "Dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh",
         "Dân giàu, nước mạnh, xã hội dân chủ, văn minh"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Theo Nghị quyết Đại hội Đảng toàn quốc lần thứ X (năm 2006) , mục tiêu của việc phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là: Thực hiện mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh . 👉 Đây là định hướng xuyên suốt cho mọi giai đoạn phát triển kinh tế – xã hội của nước ta đến nay.",
+      "answer": 2,
+      "explanation": "Đại hội X xác định mục tiêu: dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh.",
       "solution": null,
       "source": {
         "name": "CK KTCT 10.pdf",
@@ -27382,7 +27382,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27400,8 +27400,8 @@
         "thập niên 1960",
         "thập niên 1970"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Ta cần phân biệt như sau: ❑ Thập niên 1960 → là thời điểm Internet ra đời về mặt kỹ thuật , với mạng ARPANET (1969) – tiền thân của Internet, do Bộ Quốc phòng Mỹ phát triển. ❑ Thập niên 1990 → là thời điểm Internet bắt đầu phổ biến rộng rãi toàn cầu , khi World Wide Web (WWW) ra đời (1991) và mọi người bắt đầu “lên mạng” như cách ta hiểu ngày nay. ➡ Nên nếu câu hỏi hỏi “ Internet ra đời ” (theo nghĩa bắt đầu hình thành ), thì đáp án đúng phải là đáp án C. thập niên 1960 . ➡ Còn nếu hỏi “ Internet phổ biến và phát triển mạnh mẽ ” thì mới là đáp án A. thập niên 1990 . Câu hỏi trong đề dùng từ “ra đời” → theo cách hiểu trong giáo trình Kinh tế chính trị & Lịch sử kinh tế, đáp án chuẩn là c. thập niên 1960 ✅ . Tuy nhiên, đáp án trên LMS lại là câu A nên mong là đề thi sẽ không có câu này ha, không là mệt nghỉ :))))",
+      "answer": 2,
+      "explanation": "Internet bắt nguồn từ ARPANET vào cuối thập niên 1960; trong các lựa chọn là thập niên 1960.",
       "solution": null,
       "source": {
         "name": "CK KTCT 11.pdf",
@@ -27409,8 +27409,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27428,8 +27428,8 @@
         "sự sáng tạo, phổ cập và sử dụng tri thức",
         "sự phổ cập, sử dụng và sáng tạo tri thức"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Theo định nghĩa của OECD (Organisation for Economic Co-operation and Development), nền kinh tế tri thức là nền kinh tế trong đó việc sản sinh, phổ cập và sử dụng tri thức đóng vai trò quyết định nhất đối với sự phát triển kinh tế, tạo ra của cải và nâng cao chất lượng cuộc sống. Cụm này xuất phát từ tài liệu gốc của OECD: “The knowledge-based economy is one in which the production, distribution and use of knowledge is the main driver of growth, wealth creation and employment across all industries.”",
+      "answer": 1,
+      "explanation": "OECD mô tả nền kinh tế tri thức là nền kinh tế trong đó sự sản sinh, phổ cập và sử dụng tri thức đóng vai trò quyết định.",
       "solution": null,
       "source": {
         "name": "CK KTCT 11.pdf",
@@ -27437,8 +27437,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27456,8 +27456,8 @@
         "thị trường",
         "lợi nhuận"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Hội nhập kinh tế quốc tế không chỉ là mở cửa thị trường hay chia sẻ nguồn lực , mà là quá trình gắn kết nền kinh tế quốc gia với kinh tế thế giới trên cơ sở cùng chia sẻ lợi ích và tuân thủ các chuẩn mực quốc tế chung .",
+      "answer": 1,
+      "explanation": "Hội nhập kinh tế quốc tế gắn kết nền kinh tế quốc gia với thế giới trên cơ sở chia sẻ lợi ích và tuân thủ chuẩn mực chung.",
       "solution": null,
       "source": {
         "name": "CK KTCT 11.pdf",
@@ -27465,8 +27465,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27484,8 +27484,8 @@
         "chính phủ xanh",
         "chính phủ điện tử"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): ❑ Cuộc Cách mạng công nghiệp (đặc biệt là CMCN 4.0) với sự phát triển của công nghệ thông tin, Internet và dữ liệu số đã tác động mạnh mẽ đến mô hình quản trị nhà nước . ❑ Nhà nước chuyển sang mô hình chính phủ điện tử (E-Government) — tức là ứng dụng công nghệ thông tin trong quản lý, cung cấp dịch vụ công và tương tác với người dân, doanh nghiệp . ➡ Sau này, “ chính phủ số ” được xem là bước phát triển tiếp theo của chính phủ điện tử, nhưng nếu câu hỏi nói chung về tác động của cuộc cách mạng công nghiệp , thì đúng nhất là chính phủ điện tử .",
+      "answer": 0,
+      "explanation": "Cách mạng công nghiệp hiện nay thúc đẩy mô hình chính phủ số, ứng dụng dữ liệu và công nghệ số trong quản trị.",
       "solution": null,
       "source": {
         "name": "CK KTCT 11.pdf",
@@ -27494,7 +27494,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27512,8 +27512,8 @@
         "1",
         "4"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Giải thích: ❑ Frederick Winslow Taylor (1856–1915) được xem là cha đẻ của thuyết quản lý khoa học (Scientific Management). ❑ Ông phát triển học thuyết này vào cuối thế kỷ XIX – đầu thế kỷ XX, trùng với thời kỳ diễn ra cuộc Cách mạng công nghiệp lần thứ hai (khoảng 1870–1914). 📘 Đặc điểm thời kỳ này: ❑ Sự phát triển mạnh mẽ của công nghiệp cơ khí, điện, thép, hóa học . ❑ Đòi hỏi nâng cao năng suất, tiêu chuẩn hóa và kiểm soát quy trình lao động — chính là điều Taylor hướng đến qua việc “khoa học hóa” quản lý.",
+      "answer": 0,
+      "explanation": "Taylor công bố các nguyên lý quản lý khoa học đầu thế kỷ XX, gắn với cách mạng công nghiệp lần thứ hai.",
       "solution": null,
       "source": {
         "name": "CK KTCT 11.pdf",
@@ -27522,7 +27522,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -27540,8 +27540,8 @@
         "V.I.Lênin",
         "Ph.Ăngnghen"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Giải thích: ❑ Câu trích dẫn này xuất phát từ tư tưởng của Các Mác (Karl Marx) trong tác phẩm “Bản thảo kinh tế - triết học” và được phát triển rõ hơn trong “Bản thảo Kinh tế chính trị học (Grundrisse)” . ❑ Ông dự báo rằng khi đại công nghiệp phát triển , khoa học và công nghệ sẽ trở thành lực lượng sản xuất trực tiếp , làm cho lao động thủ công và thời gian lao động không còn là yếu tố quyết định giá trị sản phẩm nữa. 📘 Ý nghĩa: Mác nhìn thấy trước xu hướng của nền kinh tế tri thức — nơi mà tri thức, khoa học và công nghệ trở thành yếu tố then chốt của tăng trưởng kinh tế.",
+      "answer": 1,
+      "explanation": "Nhận định này của C. Mác trong phân tích về sự phát triển của đại công nghiệp và vai trò tri thức/khoa học trong sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 11.pdf",
@@ -27550,7 +27550,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     }
   ],
