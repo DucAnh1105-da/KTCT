@@ -1,0 +1,30 @@
+{
+  "name": "quiz-study-platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/lib/scoring.test.ts src/lib/spaced.test.ts src/lib/session.test.ts",
+    "validate": "node scripts/validate_data.mjs",
+    "check": "npm run typecheck && npm run test && npm run validate && npm run build",
+    "data": "python scripts/build_data.py"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

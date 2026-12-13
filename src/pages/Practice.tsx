@@ -1,0 +1,302 @@
+import { useMemo, useRef, useState } from "react";
+import { Card, PageHeader, Badge, EmptyState } from "../components/ui";
+import { useStore } from "../context";
+import { buildSession, type BuildOptions } from "../lib/session";
+import { dueCards } from "../lib/spaced";
+import { attemptFromItems, summarizeAttempt } from "../lib/scoring";
+import { hasAnswer } from "../lib/stats";
+import { recordAttempt } from "../lib/storage";
+import { formatDateTime, formatDuration } from "../lib/format";
+import type { Attempt, Question, SessionItem } from "../types";
+
+const ALL = "all";
+
+export default function Practice() {
+  const { state, setState, questions } = useStore();
+  const [chapters, setChapters] = useState<string[]>([]);
+  const [types, setTypes] = useState<string[]>([]);
+  const [difficulties, setDifficulties] = useState<string[]>([]);
+  const [count, setCount] = useState(20);
+  const [shuffleQuestions, setShuffleQuestions] = useState(true);
+  const [shuffleOptions, setShuffleOptions] = useState(true);
+  const [immediate, setImmediate] = useState(true);
+
+  const [phase, setPhase] = useState<"setup" | "quiz" | "result">("setup");
+  const [session, setSession] = useState<SessionItem[]>([]);
+  const [index, setIndex] = useState(0);
+  const [attempt, setAttempt] = useState<Attempt | null>(null);
+  const startedAt = useRef(Date.now());
+  const [config, setConfig] = useState<BuildOptions | null>(null);
+
+  const pool = useMemo(() => {
+    const filtered = questions.filter((q) => {
+      if (chapters.length > 0 && !chapters.includes(q.chapter)) return false;
+      if (types.length > 0 && !types.includes(q.type)) return false;
+      if (difficulties.length > 0 && !difficulties.includes(q.difficulty)) return false;
+      return true;
+    });
+    return filtered;
+  }, [questions, chapters, types, difficulties]);
+
+  const toggle = (arr: string[], set: (v: string[]) => void, value: string) => {
+    set(arr.includes(value) ? arr.filter((x) => x !== value) : [...arr, value]);
+  };
+
+  const start = () => {
+    if (pool.length === 0) return;
+    const opts: BuildOptions = {
+      chapters, types, difficulties,
+      answeredOnly: false,
+      count: count > 0 ? Math.min(count, pool.length) : 0,
+      shuffleQuestions, shuffleOptions,
+    };
+    const items = buildSession(questions, opts);
+    if (items.length === 0) return;
+    setConfig(opts);
+    setSession(items);
+    setIndex(0);
+    setAttempt(null);
+    startedAt.current = Date.now();
+    setPhase("quiz");
+  };
+
+  const startReview = () => {
+    if (dueQuestions.length === 0) return;
+    const opts: BuildOptions = {
+      chapters: [], types: [], difficulties: [],
+      answeredOnly: false,
+      count: Math.min(20, dueQuestions.length),
+      shuffleQuestions: true,
+      shuffleOptions,
+    };
+    const items = buildSession(dueQuestions, opts);
+    if (items.length === 0) return;
+    setConfig(opts);
+    setSession(items);
+    setIndex(0);
+    setAttempt(null);
+    startedAt.current = Date.now();
+    setPhase("quiz");
+  };
+
+  const updateSelected = (i: number, selectedIndex: number) => {
+    setSession((prev) => prev.map((it, idx) => (idx === i ? { ...it, selectedIndex } : it)));
+  };
+
+  const submit = () => {
+    if (session.length === 0) return;
+    const finishedAt = Date.now();
+    const a = attemptFromItems("practice", session, startedAt.current, finishedAt, {
+      chapters: config?.chapters ?? [],
+      types: config?.types ?? [],
+      count: session.length,
+      timeSec: Math.round((finishedAt - startedAt.current) / 1000),
+      shuffleOptions: !!config?.shuffleOptions,
+    });
+    setState((prev) => recordAttempt(prev, a));
+    setAttempt(a);
+    setPhase("result");
+  };
+
+const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]);
+  const dueQuestions = useMemo(
+    () => dueCards(state.cards)
+      .map((id) => qmap.get(id))
+      .filter((q): q is Question => Boolean(q) && q!.type === "single" && hasAnswer(q!)),
+    [state.cards, qmap],
+  );
+  const current = session[index];
+  const score = attempt ? summarizeAttempt(attempt) : null;
+
+  if (phase === "result" && attempt) {
+    return (
+      <div>
+        <PageHeader eyebrow="Kết quả" title="Bài luyện tập hoàn thành" subtitle={`${formatDateTime(attempt.finishedAt)} · ${formatDuration(attempt.meta.timeSec)}`} />
+        <div className="result-grid">
+          <Card className="result-main">
+            <div className="result-score">
+              <span>{score?.percent ?? "—"}</span>
+              <small>{score?.correct ?? 0}/{score?.answered ?? 0} câu đã trả lời đúng</small>
+            </div>
+            <div className="result-stats">
+              <div><b>{score?.total ?? 0}</b><span>tổng câu</span></div>
+              <div><b>{score?.answered ?? 0}</b><span>đã trả lời</span></div>
+              <div><b>{score?.correct ?? 0}</b><span>đúng</span></div>
+              <div><b>{Math.max(0, (score?.total ?? 0) - (score?.answered ?? 0))}</b><span>chưa trả lời</span></div>
+            </div>
+            <div className="result-actions">
+              <button className="primary-btn" onClick={() => { setPhase("setup"); setAttempt(null); }}>Làm lại</button>
+              <a className="ghost-btn" href="#/wrong">Xem câu sai</a>
+              <a className="ghost-btn" href="#/bank">Xem ngân hàng</a>
+            </div>
+          </Card>
+          <Card>
+            <div className="card-head"><h2>Những câu cần xem lại</h2></div>
+            <div className="review-list">
+              {attempt.items.filter((i) => i.correct === false).slice(0, 20).map((it) => {
+                const q = qmap.get(it.questionId);
+                if (!q) return null;
+                return (
+                  <div key={it.questionId} className="review-item">
+                    <div className="review-head"><Badge tone="bad">Sai</Badge><span>{q.id}</span></div>
+                    <div className="review-q">{q.question}</div>
+                    <div className="review-ans">Bạn chọn: {it.selectedIndex !== null && q.options[it.selectedIndex] ? q.options[it.selectedIndex] : "chưa trả lời"}</div>
+                    {q.answer !== null && <div className="review-ans correct">Đáp án: {q.options[q.answer]}</div>}
+                    {q.explanation && <p>{q.explanation}</p>}
+                  </div>
+                );
+              })}
+              {attempt.items.filter((i) => i.correct === false).length === 0 && <p className="muted-note">Chưa có câu nào sai. Chúc mừng!</p>}
+            </div>
+          </Card>
+        </div>
+      </div>
+    );
+  }
+
+  if (phase === "quiz" && current) {
+    const answered = current.selectedIndex !== null;
+    const correct = current.selectedIndex === null ? null : current.selectedIndex === current.correctIndex;
+    return (
+      <div>
+        <PageHeader eyebrow="Luyện tập" title={`Câu ${index + 1}/${session.length}`} subtitle="Chọn đáp án và xem giải thích. Bài sẽ được tự động lưu khi bạn nộp." />
+        <div className="quiz-top">
+          <div className="quiz-progress">
+            <div className="progress"><div className="progress-bar" style={{ width: `${((index + (answered ? 1 : 0)) / session.length) * 100}%` }} /></div>
+            <span>{index + 1}/{session.length}</span>
+          </div>
+          <div className="quiz-top-right">
+            <Badge>{current.question.chapterLabel}</Badge>
+            <Badge>{current.question.difficulty}</Badge>
+            <button className={`ghost-btn small ${current.flagged ? "flagged" : ""}`} onClick={() => setSession((p) => p.map((it, i) => i === index ? { ...it, flagged: !it.flagged } : it))}>
+              {current.flagged ? "Đã đánh dấu" : "Đánh dấu"}
+            </button>
+          </div>
+        </div>
+
+        <Card className="quiz-card">
+          <div className="quiz-tags">
+            <Badge tone="info">{current.question.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
+            <Badge>{current.question.topic}</Badge>
+            {current.question.answer === null && <Badge tone="warn">Chưa có đáp án trong nguồn</Badge>}
+          </div>
+          <h2 className="quiz-question">{current.question.question}</h2>
+
+          <div className="quiz-options">
+            {current.options.map((opt, i) => {
+              const isCorrect = i === current.correctIndex;
+              const isSelected = current.selectedIndex === i;
+              const show = answered && (immediate || isSelected || isCorrect);
+              return (
+                <button
+                  key={i}
+                  className={`quiz-option ${show ? (isCorrect ? "correct" : isSelected ? "wrong" : "") : ""}`}
+                  onClick={() => { if (!answered || !immediate) updateSelected(index, i); }}
+                  disabled={answered && immediate}
+                >
+                  <span className="option-letter">{String.fromCharCode(65 + i)}</span>
+                  <span>{opt}</span>
+                  {show && isCorrect && <span className="option-mark">✓</span>}
+                  {show && isSelected && !isCorrect && <span className="option-mark">✕</span>}
+                </button>
+              );
+            })}
+          </div>
+
+          {answered && (
+            <div className={`feedback ${correct ? "good" : "bad"}`}>
+              <strong>{correct ? "Chính xác" : "Chưa đúng"}</strong>
+              {current.question.answer === null && <span> Câu này chưa có đáp án trong nguồn, nên chưa được chấm tự động.</span>}
+              {(current.question.explanation || current.question.solution) && (
+                <p>{current.question.explanation || current.question.solution}</p>
+              )}
+            </div>
+          )}
+          {!answered && (
+            <div className="muted-note">Chọn một phương án để xem phản hồi. Câu chưa có đáp án vẫn có thể được chọn để đọc giải thích.</div>
+          )}
+        </Card>
+
+        <div className="quiz-footer">
+          <button className="ghost-btn" disabled={index === 0} onClick={() => setIndex((i) => Math.max(0, i - 1))}>← Trước</button>
+          <span className="quiz-position">Câu {index + 1}/{session.length}</span>
+          {index < session.length - 1 ? (
+            <button className="primary-btn" onClick={() => setIndex((i) => i + 1)}>Sau →</button>
+          ) : (
+            <button className="primary-btn" onClick={submit}>Nộp bài</button>
+          )}
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div>
+      <PageHeader
+        eyebrow="Luyện tập"
+        title="Tạo bài luyện tập"
+        subtitle={`${pool.length.toLocaleString("vi-VN")} câu phù hợp với bộ lọc. Chọn chương, dạng câu hỏi, mức độ và số lượng; hệ thống sẽ trộn thứ tự và (tuỳ chọn) phương án.`}
+      />
+      <Card>
+        <div className="setup-grid">
+          <div className="setup-section">
+            <h3>Chương</h3>
+            <div className="chip-row">
+              {["1", "2", "3", "4", "5", "6", "Chưa phân loại"].map((c) => (
+                <button key={c} className={`chip ${chapters.includes(c) ? "on" : ""}`} onClick={() => toggle(chapters, setChapters, c)}>
+                  {c === "Chưa phân loại" ? "Chưa phân loại" : `Chương ${c}`}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="setup-section">
+            <h3>Dạng câu hỏi</h3>
+            <div className="chip-row">
+              <button className={`chip ${types.includes("single") ? "on" : ""}`} onClick={() => toggle(types, setTypes, "single")}>Trắc nghiệm</button>
+              <button className={`chip ${types.includes("essay") ? "on" : ""}`} onClick={() => toggle(types, setTypes, "essay")}>Tự luận</button>
+            </div>
+          </div>
+          <div className="setup-section">
+            <h3>Mức độ</h3>
+            <div className="chip-row">
+              {["nhận biết", "thông hiểu", "vận dụng"].map((d) => (
+                <button key={d} className={`chip ${difficulties.includes(d) ? "on" : ""}`} onClick={() => toggle(difficulties, setDifficulties, d)}>{d}</button>
+              ))}
+            </div>
+          </div>
+          <div className="setup-section">
+            <h3>Số câu</h3>
+            <select className="input-select" value={count} onChange={(e) => setCount(Number(e.target.value))}>
+              <option value={10}>10 câu</option>
+              <option value={20}>20 câu</option>
+              <option value={30}>30 câu</option>
+              <option value={50}>50 câu</option>
+              <option value={0}>Tất cả</option>
+            </select>
+          </div>
+        </div>
+
+        <div className="setup-options">
+          <label className="check"><input type="checkbox" checked={shuffleQuestions} onChange={(e) => setShuffleQuestions(e.target.checked)} /> Trộn thứ tự câu hỏi</label>
+          <label className="check"><input type="checkbox" checked={shuffleOptions} onChange={(e) => setShuffleOptions(e.target.checked)} /> Trộn phương án trả lời</label>
+          <label className="check"><input type="checkbox" checked={immediate} onChange={(e) => setImmediate(e.target.checked)} /> Xem giải thích ngay sau khi trả lời</label>
+        </div>
+
+        {dueQuestions.length > 0 && (
+          <div className="setup-review">
+            <div>
+              <b>Ôn tập theo lịch</b>
+              <div className="muted-note">{dueQuestions.length} câu đã đến hạn hoặc chưa từng ôn. Bài ôn tập giới hạn 20 câu và sẽ cập nhật lịch sau mỗi câu.</div>
+            </div>
+            <button className="ghost-btn" onClick={startReview}>Bắt đầu ôn tập</button>
+          </div>
+        )}
+
+        <div className="setup-start">
+          <span className="muted-note">{pool.length} câu khả dụng · {questions.filter(hasAnswer).length} câu có đáp án/giải quyết</span>
+          <button className="primary-btn big" disabled={pool.length === 0} onClick={start}>Bắt đầu luyện tập</button>
+        </div>
+      </Card>
+    </div>
+  );
+}

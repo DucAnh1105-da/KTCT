@@ -1,0 +1,189 @@
+[
+ {
+  "id": "SRC-Q2",
+  "name": "KTCT - Chương 2 (Wayground)",
+  "type": "Quiz online",
+  "path": "https://wayground.com/quiz/6816ffda324109c993f94a0b",
+  "pages": null,
+  "questions": 140,
+  "status": "Đã trích xuất",
+  "notes": "Công khai, không cần đăng nhập; có đáp án, phần lớn chưa có giải thích.",
+  "url": "https://wayground.com/quiz/6816ffda324109c993f94a0b"
+ },
+ {
+  "id": "SRC-Q3",
+  "name": "KTCT - Chương 3 (Quizizz)",
+  "type": "Quiz online",
+  "path": "https://quizizz.com/quiz/681704119872c97be7b7dcaf",
+  "pages": null,
+  "questions": 177,
+  "status": "Đã trích xuất",
+  "notes": "Công khai, không cần đăng nhập; có đáp án, phần lớn chưa có giải thích.",
+  "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
+ },
+ {
+  "id": "SRC-Q4",
+  "name": "KTCT - Chương 4 (Quizizz)",
+  "type": "Quiz online",
+  "path": "https://quizizz.com/quiz/681704823b372a4b68f800f2",
+  "pages": null,
+  "questions": 116,
+  "status": "Đã trích xuất",
+  "notes": "Công khai, không cần đăng nhập; có đáp án, phần lớn chưa có giải thích.",
+  "url": "https://quizizz.com/quiz/681704823b372a4b68f800f2"
+ },
+ {
+  "id": "SRC-Q5",
+  "name": "KTCT - Chương 5 (Quizizz)",
+  "type": "Quiz online",
+  "path": "https://quizizz.com/quiz/681704e84671b89916156599",
+  "pages": null,
+  "questions": 129,
+  "status": "Đã trích xuất",
+  "notes": "Công khai, không cần đăng nhập; có đáp án, phần lớn chưa có giải thích.",
+  "url": "https://quizizz.com/quiz/681704e84671b89916156599"
+ },
+ {
+  "id": "SRC-Q6",
+  "name": "KTCT - Chương 6 (Quizizz)",
+  "type": "Quiz online",
+  "path": "https://quizizz.com/quiz/68170534254a3a1b54a64a17",
+  "pages": null,
+  "questions": 118,
+  "status": "Đã trích xuất",
+  "notes": "Công khai, không cần đăng nhập; có đáp án, phần lớn chưa có giải thích.",
+  "url": "https://quizizz.com/quiz/68170534254a3a1b54a64a17"
+ },
+ {
+  "id": "SRC-PDF1",
+  "name": "CK KTCT 1.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 1.pdf",
+  "pages": 13,
+  "questions": 60,
+  "status": "Đã trích xuất",
+  "notes": "60 câu, các chương 1-6; chưa có đáp án/giải thích.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF2",
+  "name": "CK KTCT 2.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 2.pdf",
+  "pages": 27,
+  "questions": 150,
+  "status": "Đã trích xuất",
+  "notes": "150 câu về sản xuất hàng hóa, giá trị, giá trị thặng dư, tiền tệ; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF3",
+  "name": "CK KTCT 3.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 3.pdf",
+  "pages": 24,
+  "questions": 5,
+  "status": "Đã trích xuất",
+  "notes": "5 câu hỏi tự luận/ôn tập có lời giải chi tiết.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF5",
+  "name": "CK KTCT 5.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 5.pdf",
+  "pages": 18,
+  "questions": 50,
+  "status": "Đã trích xuất",
+  "notes": "50 câu bài tập nhỏ; 12 câu có giải thích; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF6",
+  "name": "CK KTCT 6.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 6.pdf",
+  "pages": 4,
+  "questions": 10,
+  "status": "Đã trích xuất",
+  "notes": "10 câu bài tập Chương 1; có giải thích 'Mở Rộng' ở phần lớn câu; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF7",
+  "name": "CK KTCT 7.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 7.pdf",
+  "pages": 9,
+  "questions": 15,
+  "status": "Đã trích xuất",
+  "notes": "15 câu bài tập Chương 2; có giải thích 'Mở Rộng' ở phần lớn câu; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF8",
+  "name": "CK KTCT 8.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 8.pdf",
+  "pages": 8,
+  "questions": 15,
+  "status": "Đã trích xuất",
+  "notes": "15 câu bài tập Chương 3; có giải thích 'Mở Rộng' ở phần lớn câu; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF9",
+  "name": "CK KTCT 9.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 9.pdf",
+  "pages": 5,
+  "questions": 7,
+  "status": "Đã trích xuất",
+  "notes": "7 câu bài tập Chương 4; có giải thích 'Mở Rộng' ở phần lớn câu; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF10",
+  "name": "CK KTCT 10.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 10.pdf",
+  "pages": 4,
+  "questions": 7,
+  "status": "Đã trích xuất",
+  "notes": "7 câu bài tập Chương 5; có giải thích 'Mở Rộng' ở phần lớn câu; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF11",
+  "name": "CK KTCT 11.pdf",
+  "type": "PDF",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 11.pdf",
+  "pages": 5,
+  "questions": 6,
+  "status": "Đã trích xuất",
+  "notes": "6 câu bài tập Chương 6; có giải thích 'Mở Rộng' ở phần lớn câu; chưa có đáp án.",
+  "url": null
+ },
+ {
+  "id": "SRC-PDF4",
+  "name": "CK KTCT 4.pdf",
+  "type": "PDF (bản xuất Google Forms)",
+  "path": "C:\\Users\\admin\\Downloads\\CK KTCT 4.pdf",
+  "pages": 19,
+  "questions": 0,
+  "status": "Không đưa vào ngân hàng",
+  "notes": "Khảo sát: là log phản hồi form (19 bản ghi), có câu hỏi/phương án nhưng không có đáp án và nội dung trùng với bộ câu hỏi khác; không nhập để tránh trùng lặp.",
+  "url": null
+ },
+ {
+  "id": "SRC-LINK",
+  "name": "Quiz ôn tập KTCT Cuối kì.pdf",
+  "type": "PDF (danh sách link)",
+  "path": "C:\\Users\\admin\\Downloads\\Quiz ôn tập KTCT Cuối kì.pdf",
+  "pages": 1,
+  "questions": 0,
+  "status": "Đã khảo sát",
+  "notes": "Chứa 5 link quiz Chương 2-6; đã truy cập và tải dữ liệu qua từng link.",
+  "url": null
+ }
+]
