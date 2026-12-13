@@ -343,8 +343,9 @@ def main():
                     and old.get("answer") is not None
                     and old.get("answerStatus") == "suy_luyen"
                     and q.get("question") == old.get("question")
-                    and q.get("options") == old.get("options")
                 ):
+                    # Preserve manually corrected options together with the inferred answer.
+                    q["options"] = old.get("options", q.get("options", []))
                     q["answer"] = old["answer"]
                     q["explanation"] = old.get("explanation", "")
                     q["answerStatus"] = "suy_luyen"
