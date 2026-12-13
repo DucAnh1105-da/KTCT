@@ -21015,8 +21015,8 @@
         "Sự tước đoạt những người sản xuất nhỏ trong nước",
         "Việc khai thác, bóc lột các nước thuộc địa"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tước đoạt người sản xuất nhỏ, tức quá trình tích lũy nguyên thủy tư bản, trực tiếp tạo ra tư bản và người lao động làm thuê.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21024,8 +21024,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21043,8 +21043,8 @@
         "Được tích lũy với khối lượng lớn trong tay một số người",
         "Được dùng làm phương tiện đầu tư sinh lợi"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tiền chỉ trở thành tư bản khi được ứng ra trong vận động nhằm thu về giá trị tăng thêm.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21052,8 +21052,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21071,8 +21071,8 @@
         "Khi có một khối lượng đủ lớn thì tiền tệ sẽ biến thành tư bản",
         "Tiền tệ thông thường khác với tiền tệ - tư bản trước hết là ở công thức vận động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tiền không tự động biến thành tư bản chỉ vì đạt một khối lượng đủ lớn; phải có điều kiện xã hội và quan hệ thuê mướn lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21080,8 +21080,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21099,8 +21099,8 @@
         "Động cơ và mục đích của sự vận động",
         "Tính chất của quan hệ mua bán, mua rẻ bán đắt"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "H–T–H nhằm thỏa mãn nhu cầu tiêu dùng; T–H–T’ lấy giá trị tăng thêm làm mục đích. Khác biệt căn bản là động cơ và mục đích.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21108,8 +21108,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21127,8 +21127,8 @@
         "Có thị trường mua bán sức lao động",
         "Có quá trình tích lũy nguyên thuỷ của chủ nghĩa tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Sức lao động trở thành hàng hóa khi hình thành thị trường mua bán sức lao động; dưới CNTB điều đó gắn với người lao động tự do về thân thể nhưng không có tư liệu sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21137,7 +21137,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21155,8 +21155,8 @@
         "Người lao động muốn được giàu có",
         "Người lao động có quyền sở hữu năng lực lao động của mình"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Người lao động phải có quyền định đoạt sức lao động của mình; đồng thời bị tách khỏi tư liệu sản xuất. Đây là một nửa của điều kiện hai mặt.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21165,7 +21165,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21183,8 +21183,8 @@
         "Không chịu tác động của năng suất lao động xã hội",
         "Không phải là một đại lượng xác định"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Giá trị sức lao động được quyết định bởi các yếu tố lịch sử và tinh thần, nên không phải đại lượng bất biến; vẫn được quy định bởi lao động xã hội cần thiết.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21193,7 +21193,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21211,8 +21211,8 @@
         "Chi phí đào tạo nghề của công nhân",
         "Chi phí tổ chức quản lý trong quá trình lao động của công  nhân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Giá trị sức lao động trước hết gồm giá trị tư liệu sinh hoạt cần thiết để tái sản xuất sức lao động; chi phí đào tạo và yếu tố lịch sử–tinh thần cũng có thể được tính vào.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21221,7 +21221,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21239,8 +21239,8 @@
         "Sự thoả mãn nhu cầu của nhà tư bản",
         "Quá trình lao động của người công nhân làm thuê"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Giá trị sử dụng đặc biệt của sức lao động được hiện thực hóa trong quá trình người công nhân lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21248,8 +21248,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21267,8 +21267,8 @@
         "Giá trị không do hao phí lao động quyết định",
         "Giá trị sử dụng không có khả năng tạo ra giá trị mới"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Sức lao động là hàng hóa đặc biệt vì nó gắn liền với con người sống; giá trị sử dụng của nó có khả năng tạo ra giá trị mới lớn hơn giá trị bản thân.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21276,8 +21276,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21295,8 +21295,8 @@
         "Quá trình lao động và quá trình sản xuất ra các giá trị sử dụng",
         "Quá trình lao động và quá trình sản xuất ra giá trị thặng dư"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Sản xuất tư bản chủ nghĩa thống nhất quá trình lao động với quá trình làm tăng giá trị (sản xuất giá trị thặng dư).",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21304,8 +21304,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21323,8 +21323,8 @@
         "Quá trình sản xuất ra giá trị vượt quá thời gian lao động cần thiết của công nhân",
         "Quá trình tiêu dùng sức lao động của người công nhân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Giá trị thặng dư phát sinh khi công nhân làm việc vượt quá thời gian lao động cần thiết tái tạo giá trị sức lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21332,8 +21332,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21351,8 +21351,8 @@
         "Phần giá trị mới do người công nhân làm thuê tạo ra bị nhà tư bản chiếm đoạt",
         "Lượng giá trị tự tăng lên của tư bản đầu tư"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Giá trị thặng dư là phần giá trị mới do công nhân làm thuê tạo ra vượt quá giá trị sức lao động và bị nhà tư bản chiếm đoạt.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21360,8 +21360,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21379,8 +21379,8 @@
         "Một giá trị đem lại giá trị tăng thêm",
         "Một phương thức chiếm đoạt lao động của người công nhân làm thuê"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tư bản không phải vật hay tiền đơn thuần mà là quan hệ xã hội sản xuất, trong đó giá trị đem lại giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21388,8 +21388,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21407,8 +21407,8 @@
         "Giá trị không tăng thêm trong quá trình sản xuất",
         "Giá trị được chuyển toàn bộ sang sản phẩm sau một chu kỳ sản xuất kinh doanh"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tư bản bất biến không làm tăng lượng giá trị trong quá trình sản xuất; nó chuyển/bảo tồn giá trị cũ vào sản phẩm.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21416,8 +21416,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21435,8 +21435,8 @@
         "Có sự gia tăng về lượng thông qua lao động của người công nhân",
         "Có sự chuyển dịch giá trị sang sản phẩm"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tư bản khả biến tăng thêm về lượng nhờ lao động sống của công nhân, tạo ra giá trị mới và giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21444,8 +21444,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21463,8 +21463,8 @@
         "Tư bản hàng hoá",
         "Tư bản lưu thông"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản bất biến và khả biến là hai bộ phận của tư bản sản xuất, được phân chia theo vai trò trong quá trình tạo giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21472,8 +21472,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21491,8 +21491,8 @@
         "Phương thức chu chuyển giá trị của từng bộ phận tư bản",
         "Phương thức bóc lột của nhà tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Phân chia c/v nhằm chỉ ra nguồn gốc giá trị thặng dư: chỉ tư bản khả biến mới tạo ra giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21500,8 +21500,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21519,8 +21519,8 @@
         "Mức thu nhập của công nhân",
         "Mức doanh thu của nhà tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tỷ suất giá trị thặng dư là tỷ lệ m/v, phản ánh trình độ bóc lột sức lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21528,8 +21528,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21547,8 +21547,8 @@
         "Tăng số lượng công nhân làm thuê",
         "Giảm chi phí quản lý"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Khối lượng giá trị thặng dư tăng khi tăng số công nhân được bóc lột; về tổng quát còn phụ thuộc tỷ suất m’ và quy mô tư bản khả biến.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21557,7 +21557,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21575,8 +21575,8 @@
         "Cải tiến kỹ thuật - công nghệ",
         "Tăng mức độ khẩn trương trong lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Sản xuất giá trị thặng dư tuyệt đối chủ yếu bằng cách kéo dài ngày lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21584,8 +21584,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21603,8 +21603,8 @@
         "Độ dài của ngày lao động",
         "Thời gian lao động thặng dư"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Trong phương pháp tuyệt đối, thời gian lao động cần thiết (và giá trị sức lao động) được giả định không đổi; ngày lao động được kéo dài.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21613,7 +21613,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21631,8 +21631,8 @@
         "Vượt quá thời gian tái tạo ra giá trị sức lao động của công  nhân",
         "Đạt tới giới hạn về thể chất và tinh thần của người lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Ngày lao động bị giới hạn bởi giới hạn thể chất và tinh thần của người lao động; đấu tranh giai cấp quyết định giới hạn thực tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21641,7 +21641,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21659,8 +21659,8 @@
         "Tiết kiệm chi phí quản lý",
         "Hạ thấp tiền lương công nhân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Giá trị thặng dư tương đối được tạo ra bằng cách tăng năng suất lao động xã hội, làm giảm giá trị sức lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21668,8 +21668,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21687,8 +21687,8 @@
         "Trực tiếp phản ánh quan hệ bóc lột giữa giai cấp tư sản và giai cấp vô s ản làm",
         "Là động lực trực tiếp thúc đẩy các nhà tư bản nâng cao năng suất lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Giá trị thặng dư siêu ngạch chỉ thu được ở doanh nghiệp có năng suất cá biệt cao hơn mức xã hội, làm giá trị cá biệt thấp hơn giá trị xã hội.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21696,8 +21696,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21715,8 +21715,8 @@
         "Làm giảm giá trị sức lao động của công nhân",
         "Làm tăng lợi nhuận cho nhà tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Cả hai phương pháp đều làm tăng tỷ suất giá trị thặng dư, tức tăng tỷ suất bóc lột.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21724,8 +21724,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21743,8 +21743,8 @@
         "Giá trị các sản phẩm cần thiết để tái tạo sức lao động của công nhân",
         "Giá cả trả cho việc bán sức lao động của công nhân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tiền công là hình thức biểu hiện bằng tiền của giá cả sức lao động, khiến nó có vẻ như giá cả của lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21752,8 +21752,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21772,7 +21772,7 @@
         "Không có quan hệ sản xuất tư bản chủ nghĩa"
       ],
       "answer": null,
-      "explanation": "",
+      "explanation": "Câu hỏi không có phương án đúng rõ ràng: trả đúng giá trị sức lao động vẫn tạo ra giá trị thặng dư vì giá trị sử dụng của sức lao động tạo ra giá trị mới lớn hơn giá trị của nó. Cần sửa phương án.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21799,8 +21799,8 @@
         "Tạo ra ngày càng nhiều giá trị thặng dư",
         "Tăng cường sự lệ thuộc giữa lao động và tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Mục đích trực tiếp của sản xuất tư bản chủ nghĩa là sản xuất ngày càng nhiều giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21808,8 +21808,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21827,8 +21827,8 @@
         "Thủ đoạn bóc lột rất tinh vi",
         "Tiền đề của sự bóc lột dựa trên sự cưỡng bức s iêu kinh tế"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Bóc lột giá trị thặng dư có tham vọng mở rộng không giới hạn; nó dựa trên sự cưỡng bức kinh tế chứ không phải cưỡng bức siêu kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21837,7 +21837,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21855,8 +21855,8 @@
         "Là động lực phát triển của chủ nghĩa tư bản",
         "Là nguyên nhân làm cho các mâu thuẫn cơ bản của chủ nghĩa tư bản thêm sâu sắc"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Quy luật giá trị thặng dư quy định mục đích tối cao và phương tiện cơ bản của sản xuất tư bản chủ nghĩa: sản xuất và chiếm đoạt giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21864,8 +21864,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21883,8 +21883,8 @@
         "Lợi nhuận kinh doanh của nhà tư bản",
         "Khoản tiết kiệm của nhà tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Nguồn gốc của tư bản tích lũy là giá trị thặng dư được tư bản hóa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21892,8 +21892,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21912,7 +21912,7 @@
         "Trình độ công nghệ của doanh nghiệp"
       ],
       "answer": null,
-      "explanation": "",
+      "explanation": "Không có đủ dữ kiện để chọn một đáp án duy nhất; quy mô tích lũy phụ thuộc nhiều nhân tố lý luận không được liệt kê đầy đủ trong các phương án.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21939,8 +21939,8 @@
         "Tăng qui mô của tư bản xã hội",
         "Tăng mức việc làm của nền kinh tế"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tích lũy tư bản trực tiếp làm tăng quy mô tư bản cá biệt bằng cách biến một phần giá trị thặng dư thành tư bản.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21948,8 +21948,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21967,8 +21967,8 @@
         "Đều phản ánh mối quan hệ giữa tư bản và công nhân",
         "Đều là phương thức phát triển của chủ nghĩa tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tích tụ và tập trung tư bản đều làm tăng quy mô tư bản cá biệt, là hai con đường phát triển quy mô tư bản.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21977,7 +21977,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21995,8 +21995,8 @@
         "Tương quan giữa tư bản bất biến và tư bản khả biến",
         "Tương quan giữa tư liệu sản xuất và sức lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Cấu tạo hữu cơ của tư bản là cấu tạo giá trị do cấu tạo kỹ thuật quyết định, biểu hiện bằng tỷ lệ c/v.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22004,8 +22004,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22023,8 +22023,8 @@
         "Sự gia tăng tuyệt đối của tư bản bất biến và tư liệu sản xuất",
         "Sự giảm sút tuyệt đối của tư bản khả biến và sức lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tiến bộ lực lượng sản xuất làm tăng cấu tạo kỹ thuật và thường kéo theo tăng cấu tạo hữu cơ c/v.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22032,8 +22032,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22051,8 +22051,8 @@
         "Nhu cầu về sức lao động của một đơn vị tư bản đầu tư ngày càng giảm",
         "Số lượng công nhân ngày càng đông"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Cấu tạo hữu cơ tăng làm nhu cầu tương đối về lao động giảm, hình thành nhân khẩu thừa tương đối.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22060,8 +22060,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22079,8 +22079,8 @@
         "Quá trình thực hiện các chức năng của tư bản",
         "Quá trình sản xuất ra giá trị và giá trị thặng dư"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tuần hoàn tư bản là sự vận động qua các giai đoạn, lần lượt mang các hình thái tư bản tiền tệ, sản xuất và hàng hóa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22088,8 +22088,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22107,8 +22107,8 @@
         "Các chức năng của tư bản được thực hiện liên tục",
         "Các khâu của quá trình tái sản xuất được liên tục chuyển hóa"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tuần hoàn bình thường đòi hỏi tư bản đồng thời tồn tại ở các hình thái và trải qua các giai đoạn tương ứng liên tục.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22116,8 +22116,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22135,8 +22135,8 @@
         "Sự vận động theo chu kỳ của tư bản",
         "Sự vận động của tư bản xét về mặt lượng"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Chu chuyển là tuần hoàn tư bản được xét như quá trình định kỳ, lặp đi lặp lại.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22144,8 +22144,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22163,8 +22163,8 @@
         "Thời gian lao động và thời gian dự trữ sản xuất",
         "Thời gian lao động và thời gian gián đoạn lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Thời gian chu chuyển gồm thời gian sản xuất và thời gian lưu thông.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22172,8 +22172,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22191,8 +22191,8 @@
         "Số vòng chu chuyển của tư bản trong một năm",
         "Tổng giá trị của tư bản ứng trước"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tốc độ chu chuyển được đo bằng số vòng chu chuyển trong một đơn vị thời gian, thường là một năm.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22200,8 +22200,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22219,8 +22219,8 @@
         "Vai trò trong quá trình sản xuất giá trị thặng dư",
         "Sự thay đổi về lượng trong quá trình sản xuất kinh doanh"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản cố định và tư bản lưu động được phân biệt theo phương thức chu chuyển giá trị vào sản phẩm.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22228,8 +22228,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -22247,8 +22247,8 @@
         "Là điều kiện để tăng năng suất lao động",
         "Là bộ phận chủ yếu của tư bản bất biến"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tư bản cố định không tạo ra giá trị thặng dư; chỉ lao động sống tạo giá trị mới và giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -22256,8 +22256,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
