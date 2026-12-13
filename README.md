@@ -63,7 +63,7 @@ Chi tiết kết quả: `reports/test_report.md`.
 - Script dựng dữ liệu: `python3 scripts/build_data.py`.
 - Script đọc 5 JSON quiz và text PDF đã trích xuất, phân tích câu/phương án/đáp án, loại trùng, ghi `src/data/questions.json`, `theory.json`, `sources.json` và báo cáo.
 - Trước mỗi lần ghi `questions.json`, script sao lưu bản cũ vào `data/backups/questions-YYYYMMDD-HHMMSS.json`.
-- Câu không có đáp án trong nguồn được để `answer: null` và `requiresReview: true`; **không bịa đáp án**.
+- Các câu thiếu đáp án nguồn đã được tự giải và gắn `answerStatus: suy_luyen`, `verified: false`; giao diện phân biệt rõ đáp án suy luận với đáp án gốc. Ba câu trắc nghiệm còn lại có lỗi/thiếu phương án nên được giữ `answer: null`, `requiresReview: true`; **không ép chọn đáp án sai**.
 - Muốn thêm nguồn mới: thêm file/text vào `_extracted`, cập nhật `sources` trong `build_data.py` (hoặc bổ sung nguồn), chạy lại `python3 scripts/build_data.py`, rồi `npm run check`.
 - Muốn xem báo cáo: `reports/source_inventory.md`, `reports/question_audit.md`, `reports/test_report.md`, `reports/project_report.md`.
 
@@ -105,8 +105,8 @@ reports/            báo cáo nguồn, kết toán, kiểm thử, dự án
 - React 18 + TypeScript + Vite, hash routing tự viết (không cần react-router), `base: "./"` để chạy static.
 - `node:test` + `tsx` cho unit test, không cần jsdom/vitest.
 - Dữ liệu JSON build sẵn; app không gọi API.
-- Đáp án chỉ lấy từ nguồn có đáp án (quiz online, lời giải PDF 3). PDF 4 (log Google Forms) không đưa vào ngân hàng vì không có đáp án và trùng nội dung.
-- 317 câu chưa có đáp án vẫn có trong ngân hàng, đánh dấu "Chưa có đáp án trong nguồn"; câu này không được chấm tự động.
+- 663 câu trắc nghiệm có đáp án nguồn và 5 câu tự luận có lời giải; 314 câu trắc nghiệm thiếu đáp án đã được tự giải, gắn `answerStatus: suy_luyen` và chưa xác minh bằng đáp án gốc. PDF 4 (log Google Forms) không đưa vào ngân hàng vì không có đáp án và trùng nội dung.
+- 977/980 câu trắc nghiệm hiện có đáp án để luyện tập (663 đáp án nguồn + 314 đáp án suy luận); 3 câu còn thiếu đáp án được đánh dấu cần rà soát. 5 câu tự luận có lời giải tham khảo.
 - 149 câu "Chưa phân loại" do tiêu đề chương bị thiếu khi trích xuất; vẫn lọc/filter được.
 - 20 trùng lặp được loại tự động; các cặp gần giống nhưng khác yêu cầu vẫn được giữ.
 
@@ -119,7 +119,7 @@ reports/            báo cáo nguồn, kết toán, kiểm thử, dự án
 
 ## Ghi chú về dữ liệu
 
-- Tổng: 985 câu; 980 trắc nghiệm, 5 tự luận; 668 có đáp án/giải quyết; 317 cần kiểm tra.
+- Tổng: 985 câu; 980 trắc nghiệm, 5 tự luận; 977 câu trắc nghiệm có đáp án (663 từ nguồn + 314 tự giải), 5 tự luận có lời giải; 3 câu trắc nghiệm chưa thể kết luận.
 - Theo chương: 1:71, 2:162, 3:191, 4:132, 5:145, 6:135, Chưa phân loại:149.
 - Build đã loại 20 trùng lặp; ngân hàng cuối không còn trùng theo nội dung.
 - PDF 4 không đưa vào ngân hàng: là log phản hồi Google Forms, không có đáp án, nội dung trùng.
