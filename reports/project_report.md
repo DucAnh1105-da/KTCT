@@ -132,7 +132,7 @@ Chi tiết: `reports/test_report.md`.
 
 ## 7. Hạn chế / việc cần người dùng xem xét
 
-- 314 câu trắc nghiệm đã được tự giải, có giải thích và gắn `answerStatus: suy_luyen`, `verified: false`; 3 câu còn lại có phương án sai/thiếu nên để trống đáp án và nêu lý do trong `question_audit.md`.
+- 316 câu trắc nghiệm đã được tự giải, có giải thích và gắn `answerStatus: suy_luyen`, `verified: false`; 1 câu còn lại có phương án chưa đủ nên để trống đáp án và nêu lý do trong `question_audit.md`.
 - PDF 4 không đưa vào ngân hàng vì là log phản hồi form, không có đáp án và trùng nội dung.
 - 149 câu "Chưa phân loại" do tiêu đề chương bị thiếu khi trích xuất; nên rà soát thủ công nếu cần gán chương chính xác.
 - 20 trùng lặp được loại tự động; các cặp gần giống nhưng khác yêu cầu vẫn được giữ. Rà soát thủ công nên được thực hiện nếu cần độ chính xác tuyệt đối.
