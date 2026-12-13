@@ -149,7 +149,7 @@ function QuestionRow({ q, expanded, onToggle }: { q: Question; expanded: boolean
             <Badge tone="info">{q.chapterLabel}</Badge>
             <Badge>{q.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
             <Badge>{q.difficulty}</Badge>
-            {q.answer === null ? <Badge tone="warn">Chưa có đáp án</Badge> : <Badge tone="good">Có đáp án</Badge>}
+            {q.answer === null ? <Badge tone="warn">Chưa có đáp án</Badge> : q.answerStatus === "suy_luyen" ? <Badge tone="warn">Đáp án suy luận</Badge> : <Badge tone="good">Có đáp án gốc</Badge>}
           </div>
           <div className="bank-question">{q.question}</div>
           <div className="bank-source">{q.source.name}{q.source.page ? ` · tr. ${q.source.page}` : ""}</div>
@@ -172,7 +172,7 @@ function QuestionRow({ q, expanded, onToggle }: { q: Question; expanded: boolean
                     <div key={i} className={`option-row ${isAnswer ? "correct" : ""}`}>
                       <span className="option-letter">${String.fromCharCode(65 + i)}</span>
                       <span>{o}</span>
-                      {isAnswer && <Badge tone="good">Đáp án</Badge>}
+                      {isAnswer && <Badge tone={q.answerStatus === "suy_luyen" ? "warn" : "good"}>{q.answerStatus === "suy_luyen" ? "Đáp án suy luận" : "Đáp án gốc"}</Badge>}
                     </div>
                   );
                 })}
@@ -185,6 +185,9 @@ function QuestionRow({ q, expanded, onToggle }: { q: Question; expanded: boolean
               )}
               {!q.explanation && q.answer !== null && (
                 <div className="muted-note">Nguồn chưa cung cấp giải thích cho câu này.</div>
+              )}
+              {q.answerStatus === "suy_luyen" && (
+                <div className="warning-box">Đáp án được tự giải từ kiến thức môn học, chưa có đáp án gốc xác nhận. Hãy đối chiếu giáo trình trước khi dùng làm đáp án ôn thi.</div>
               )}
               {q.answer === null && (
                 <div className="warning-box">
