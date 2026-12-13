@@ -112,7 +112,7 @@ npm run check
 - `npm run check`: pass đầy đủ.
 - TypeScript: 0 lỗi.
 - Unit test: 10/10 pass (scoring 3, session 3, spaced 4).
-- Validator: 985 câu, 980 có phương án, 668 có đáp án/giải quyết, 0 lỗi, 0 cảnh báo.
+- Validator: 985 câu, 980 có phương án, 982 câu có đáp án hoặc lời giải (977 trắc nghiệm + 5 tự luận), 0 lỗi dữ liệu theo validator.
 - Build: `dist/assets/app.js` ~1.2 MB, `app.css` ~16.4 KB.
 - Thử nghiệm giao diện: Dashboard, Ngân hàng (tìm 44 kết quả với "tiền", lọc Chương 2 ra 19), Lý thuyết, Luyện tập 20 câu, Ôn tập lịch 17 câu, Thi thử 20 câu có đồng hồ, Câu hỏi sai, Thống kê, Nguồn, mobile 390px không tràn ngang.
 
@@ -132,7 +132,7 @@ Chi tiết: `reports/test_report.md`.
 
 ## 7. Hạn chế / việc cần người dùng xem xét
 
-- 317 câu chưa có đáp án trong nguồn: vẫn có trong ngân hàng và có thể đọc, nhưng không được chấm tự động. Nếu có đáp án gốc, bổ sung vào script hoặc JSON sau đó sẽ được cập nhật.
+- 314 câu trắc nghiệm đã được tự giải, có giải thích và gắn `answerStatus: suy_luyen`, `verified: false`; 3 câu còn lại có phương án sai/thiếu nên để trống đáp án và nêu lý do trong `question_audit.md`.
 - PDF 4 không đưa vào ngân hàng vì là log phản hồi form, không có đáp án và trùng nội dung.
 - 149 câu "Chưa phân loại" do tiêu đề chương bị thiếu khi trích xuất; nên rà soát thủ công nếu cần gán chương chính xác.
 - 20 trùng lặp được loại tự động; các cặp gần giống nhưng khác yêu cầu vẫn được giữ. Rà soát thủ công nên được thực hiện nếu cần độ chính xác tuyệt đối.
