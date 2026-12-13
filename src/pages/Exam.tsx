@@ -120,7 +120,7 @@ export default function Exam() {
                     </div>
                     <div className="review-q">{q.question}</div>
                     <div className="review-ans">Bạn chọn: {it.selectedIndex !== null && q.options[it.selectedIndex] ? q.options[it.selectedIndex] : "chưa trả lời"}</div>
-                    {q.answer !== null && <div className="review-ans correct">Đáp án: {q.options[q.answer]}</div>}
+                    {q.answer !== null && <div className="review-ans correct">{q.answerStatus === "suy_luyen" ? "Đáp án suy luận:" : "Đáp án:"} {q.options[q.answer]}</div>}
                     {q.explanation && <p>{q.explanation}</p>}
                   </div>
                 );
@@ -154,7 +154,7 @@ export default function Exam() {
         <Card className="quiz-card">
           <div className="quiz-tags">
             <Badge tone="info">{current.question.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
-            <Badge>{current.question.topic}</Badge>
+            <Badge>{current.question.topic}</Badge>\n            {current.question.answerStatus === "suy_luyen" && <Badge tone="warn">Đáp án suy luận</Badge>}
           </div>
           <h2 className="quiz-question">{current.question.question}</h2>
           <div className="quiz-options">
@@ -192,7 +192,7 @@ export default function Exam() {
       <PageHeader
         eyebrow="Thi thử"
         title="Tạo đề thi thử"
-        subtitle="Chỉ lấy câu có đáp án để chấm tự động. Mặc định 20 câu, 20 phút; đồng hồ đếm ngược sẽ tự nộp bài khi hết giờ."
+        subtitle="Chỉ lấy câu có đáp án để chấm tự động; một phần là đáp án suy luận, chưa có đáp án gốc xác nhận. Mặc định 20 câu, 20 phút."
       />
       <Card>
         <div className="setup-grid">
@@ -214,7 +214,7 @@ export default function Exam() {
           </div>
         </div>
         <div className="setup-start">
-          <span className="muted-note">{answeredPool.length} câu có đáp án trong ngân hàng</span>
+          <span className="muted-note">{answeredPool.length} câu có đáp án trong ngân hàng · gồm {answeredPool.filter((q) => q.answerStatus === "suy_luyen").length} đáp án suy luận</span>
           <button className="primary-btn big" disabled={answeredPool.length === 0} onClick={start}>Bắt đầu thi</button>
         </div>
       </Card>
