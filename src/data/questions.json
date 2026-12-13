@@ -21766,13 +21766,13 @@
       "difficulty": "nhận biết",
       "question": "Nếu nhà tư bản trả công theo đúng giá trị sức lao động của công nhân thì:",
       "options": [
-        "Không có giá trị thặng dư",
+        "Vẫn có giá trị thặng dư và vẫn có sự bóc lột.",
         "Không có sự bóc lột",
         "Không có lợi nhuận",
         "Không có quan hệ sản xuất tư bản chủ nghĩa"
       ],
-      "answer": null,
-      "explanation": "Không có phương án đúng: ngay cả khi trả đúng giá trị sức lao động, nhà tư bản vẫn thu được giá trị thặng dư vì sức lao động tạo ra giá trị mới lớn hơn giá trị của nó.",
+      "answer": 0,
+      "explanation": "Ngay cả khi nhà tư bản trả đúng giá trị sức lao động, người công nhân vẫn tạo ra giá trị mới lớn hơn giá trị sức lao động. Phần chênh lệch là giá trị thặng dư; vì vậy quan hệ bóc lột vẫn tồn tại. Phương án A được chỉnh lại để khắc phục lỗi phương án gốc.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21781,7 +21781,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -21911,8 +21911,8 @@
         "Giá cả của tư liệu tiêu dùng",
         "Trình độ công nghệ của doanh nghiệp"
       ],
-      "answer": null,
-      "explanation": "Câu hỏi thiếu các nhân tố lý luận đầy đủ để chọn một đáp án duy nhất; quy mô tích lũy còn phụ thuộc khối lượng giá trị thặng dư, tỷ lệ tích lũy, năng suất và quy mô tư bản ứng trước.",
+      "answer": 1,
+      "explanation": "Trong các lựa chọn, quy mô doanh nghiệp là phương án gần nhất với quy mô tư bản ứng trước. Tuy nhiên, theo lý luận đầy đủ, quy mô tích lũy còn phụ thuộc khối lượng giá trị thặng dư, tỷ lệ tích lũy, trình độ năng suất và các nhân tố khác.",
       "solution": null,
       "source": {
         "name": "CK KTCT 2.pdf",
@@ -21921,7 +21921,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
