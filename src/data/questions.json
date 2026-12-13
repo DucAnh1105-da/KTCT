@@ -24770,8 +24770,8 @@
         "Sự đấu tranh giữa các chủ thể kinh tế, nhằm giành thị phần tối đa cho mình.",
         "Sự đấu tranh giữa các chủ thể kinh tế."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Cạnh tranh kinh tế là sự đấu tranh giữa các chủ thể kinh tế nhằm giành lợi ích tối đa cho mình.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24779,8 +24779,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24798,8 +24798,8 @@
         "Hai loại lao động khác nhau.",
         "Hai loại công việc khác nhau."
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Lao động Giản đơn Lao động Phức tạp ❑ Là lao động không cần hoặc cần rất ít đào tạo ❑ Người lao động phổ thông đều có thể thực hiện ❑ Hao phí lao động ở mức trung bình xã hội ❑ Được dùng làm đơn vị chuẩn để đo giá trị ❑ Là lao động đòi hỏi trình độ, tay nghề, đào tạo chuyên môn ❑ Tạo ra giá trị lớn hơn trong cùng một đơn vị thời gian ❑ Trong trao đổi, được quy về lao động giản đơn nhân lên nhiều lần",
+      "answer": 2,
+      "explanation": "Lao động giản đơn và lao động phức tạp là hai loại lao động khác nhau; lao động phức tạp có thể quy về bội số lao động giản đơn.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24807,8 +24807,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24826,8 +24826,8 @@
         "giá trị xã hội (giá trị thị trường)",
         "giá trị sử dụng"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Quy luật giá trị yêu cầu giá trị cá biệt không vượt quá giá trị xã hội; người sản xuất có giá trị cá biệt thấp hơn giá trị xã hội có lợi thế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24836,7 +24836,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24854,8 +24854,8 @@
         "3",
         "2"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): 🔹 Hai phương pháp sản xuất giá trị thặng dư: 1 . Sản xuất giá trị thặng dư tuyệt đối ❑ Nội dung: Kéo dài thời gian lao động (tăng ca, làm ngoài giờ) trong khi thời gian lao động cần thiết không đổi. ❑ Cách thực hiện: \u0000 Tăng giờ làm \u0000 Tăng ngày công 👉 Giá trị thặng dư tăng lên do thời gian lao động thặng dư tăng. 2. Sản xuất giá trị thặng dư tương đối ❑ Nội dung: Rút ngắn thời gian lao động cần thiết bằng cách nâng cao năng suất lao động (đổi mới kỹ thuật, tổ chức sản xuất). ❑ Cách thực hiện: \u0000 Áp dụng công nghệ mới \u0000 Cải tiến quản lý 👉 Giá trị thặng dư tăng lên dù thời gian lao động không đổi.",
+      "answer": 3,
+      "explanation": "Có hai phương pháp cơ bản: sản xuất giá trị thặng dư tuyệt đối và tương đối; giá trị thặng dư siêu ngạch là một biến tướng của phương pháp tương đối.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24864,7 +24864,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24882,8 +24882,8 @@
         "Hao phí lao động xã hội cần thiết.",
         "Hao phí lao động phức tạp cần thiết."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Quy luật giá trị yêu cầu sản xuất và trao đổi dựa trên hao phí lao động xã hội cần thiết.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24891,8 +24891,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24910,8 +24910,8 @@
         "Sản xuất – phân phối – trao đổi – tiêu dùng.",
         "Sản xuất – phân phối – phân chia – tiêu dùng."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tái sản xuất gồm bốn khâu: sản xuất, phân phối, trao đổi và tiêu dùng.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24919,8 +24919,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24938,8 +24938,8 @@
         "Nhỏ hơn giá trị bản thân nó",
         "Lớn hơn giá trị bản thân nó"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Giá trị sử dụng của sức lao động đặc biệt ở chỗ khi sử dụng, nó tạo ra lượng giá trị mới lớn hơn giá trị bản thân nó.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24947,8 +24947,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24966,8 +24966,8 @@
         "Lợi nhuận có thể lớn hơn, bé hơn hoặc bằng giá trị thặng dư",
         "Lợi nhuận và giá trị thặng dư bằng nhau"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Lợi nhuận là hình thái chuyển hóa của giá trị thặng dư; do giá bán và các điều kiện phân phối, lợi nhuận cá biệt có thể lớn hơn, nhỏ hơn hoặc bằng m.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -24976,7 +24976,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -24994,8 +24994,8 @@
         "Đều làm cho chất lượng sản phẩm tăng lên trong cùng một đơn vị thời gian.",
         "Đều làm cho số lượng sản phẩm tăng lên trong cùng một đơn vị thời gian."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Cả tăng năng suất và tăng cường độ đều làm tăng số lượng sản phẩm tạo ra trong cùng một đơn vị thời gian.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25004,7 +25004,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25022,8 +25022,8 @@
         "Mâu thuẫn với nhau",
         "Không liên quan với nhau"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Lợi ích các chủ thể vừa thống nhất do phụ thuộc lẫn nhau, vừa mâu thuẫn do khác biệt về mục tiêu và phân chia lợi ích.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25032,7 +25032,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25050,8 +25050,8 @@
         "Vừa giống nhau, vừa khác nhau",
         "Không có mối liên hệ gì"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Lợi nhuận và giá trị thặng dư vừa giống về nguồn gốc/lượng trong phân tích tổng thể, vừa khác về hình thức biểu hiện.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25060,7 +25060,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25078,8 +25078,8 @@
         "Giá trị trao đổi của một đơn vị hàng hóa.",
         "Lượng giá trị của một đơn vị hàng hóa."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Tăng cường độ làm tăng tổng lượng giá trị tạo ra trong một khoảng thời gian, nhưng không làm thay đổi lượng giá trị của một đơn vị hàng hóa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25087,8 +25087,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25106,8 +25106,8 @@
         "Một loại hàng hóa đặc biệt được tách ra từ thế giới hàng hóa làm vật ngang giá chung.",
         "Tiền giấy và tiền đúc"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Tiền tệ là hàng hóa đặc biệt được tách ra làm vật ngang giá chung.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25115,8 +25115,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25134,8 +25134,8 @@
         "Lao động cụ thể của người công nhân",
         "Lao động trừu tượng của người công nhân"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): - Giá trị thặng dư (m) phát sinh từ lao động sống của công nhân làm thuê. - Cụ thể: ❑ Lao động cụ thể → tạo ra giá trị sử dụng ❑ Lao động trừu tượng → tạo ra giá trị và giá trị thặng dư 📌 Vì vậy: Nguồn gốc của giá trị thặng dư là lao động trừu tượng của người công nhân , không phải của chủ doanh nghiệp.",
+      "answer": 3,
+      "explanation": "Giá trị thặng dư bắt nguồn từ lao động trừu tượng của công nhân làm thuê, tức phần lao động tạo ra giá trị mới vượt quá giá trị sức lao động.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25143,8 +25143,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25162,8 +25162,8 @@
         "Tiết kiệm chi phí lưu thông",
         "Trao đổi, mua bán hàng hóa"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Lợi nhuận thương nghiệp là phần giá trị thặng dư do lao động làm thuê tạo ra trong sản xuất được phân chia cho tư bản thương nghiệp.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25172,7 +25172,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25190,8 +25190,8 @@
         "Quá trình phát triển lâu dài của lưu thông hàng hóa.",
         "Quá trình phát triển lâu dài của sản xuất và phân phối hàng hóa."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tiền tệ ra đời qua quá trình phát triển lâu dài của sản xuất và trao đổi hàng hóa, cùng sự phát triển các hình thái giá trị.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25199,8 +25199,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25218,8 +25218,8 @@
         "Giá trị và giá trị trao đổi.",
         "Giá trị và giá cả."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Hai thuộc tính của hàng hóa là giá trị sử dụng và giá trị.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25227,8 +25227,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25246,8 +25246,8 @@
         "Hao phí lao động xã hội của người sản xuất hàng hóa kết tinh trong hàng hóa.",
         "Hao phí lao động cá biệt của người sản xuất hàng hóa kết tinh trong hàng hóa."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Giá trị là hao phí lao động xã hội của người sản xuất hàng hóa kết tinh trong hàng hóa.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25255,8 +25255,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25274,8 +25274,8 @@
         "150.000 USD",
         "120.000 USD Bài làm: - Xí nghiệp đầu tư: (USD) (1) - Tỷ lệ cấu tạo hữu cơ: (2) - Tổng giá trị mới do lao động tạo ra là: (USD) (3) Từ (1), (2), (3): Kết Luận: Giá trị thặng dư (m) là 100.000 USD."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Tổng tư bản 200.000 USD với c/v=3/1 nên v=50.000 USD. Giá trị mới v+m=150.000 USD, do đó m=100.000 USD.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25283,8 +25283,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25302,8 +25302,8 @@
         "Kinh tế tập thể",
         "Kinh tế tư nhân"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Kinh tế tư nhân được xác định là một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25312,7 +25312,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25330,8 +25330,8 @@
         "Một lượng hàng hóa",
         "Tư liệu sản xuất và sức lao động"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Tư bản là giá trị mang lại giá trị thặng dư thông qua việc bóc lột lao động làm thuê.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25339,8 +25339,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25357,8 +25357,8 @@
         "Phân công lao động quốc tế; sự tách biệt tương đối về kinh tế giữa những người sản xuất.",
         "Phân công lao động xã hội ; sự tách biệt tương đối về kinh tế giữa những người sản xuất"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Hai điều kiện là phân công lao động xã hội và sự tách biệt tương đối về kinh tế giữa những người sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25367,7 +25367,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25385,8 +25385,8 @@
         "Lợi ích.",
         "Giá trị."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Nhà sản xuất hàng hóa hướng tới giá trị/giá trị trao đổi, còn người tiêu dùng hướng tới giá trị sử dụng.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25395,7 +25395,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25413,8 +25413,8 @@
         "Kinh tế có vốn đầu tư nước ngoài",
         "Kinh tế nhà nước"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Kinh tế nhà nước giữ vai trò chủ đạo trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25422,8 +25422,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25441,8 +25441,8 @@
         "Giá cả hàng hóa.",
         "Cả ba đáp án đều đúng"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): ❑ Cung và cầu tác động qua lại với nhau trên thị trường ❑ Sự tác động đó trực tiếp quyết định giá cả thị trường ❑ Khi cung = cầu → hình thành giá cả cân bằng",
+      "answer": 1,
+      "explanation": "Quan hệ cung cầu tác động qua lại hình thành mức giá cân bằng trên thị trường.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25450,8 +25450,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25469,8 +25469,8 @@
         "3",
         "2"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): 1 . Quy luật giá trị → Sản xuất và trao đổi hàng hóa dựa trên thời gian lao động xã hội cần thiết . 2. Quy luật cung – cầu → Quan hệ cung – cầu quyết định sự vận động của giá cả thị trường . 3 . Quy luật cạnh tranh → Các chủ thể cạnh tranh để giành lợi thế và lợi nhuận , thúc đẩy phát triển. 4 . Quy luật lưu thông tiền tệ → Lượng tiền trong lưu thông phải phù hợp với tổng giá trị hàng hóa .",
+      "answer": 1,
+      "explanation": "Theo hệ thống quy luật kinh tế cơ bản thường trình bày trong học phần, có bốn quy luật chủ yếu: giá trị, cung cầu, cạnh tranh và lưu thông tiền tệ.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25479,7 +25479,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25497,8 +25497,8 @@
         "Cạnh tranh, cung cầu, sức mua của đồng tiền.",
         "Cạnh tranh, cung cầu, sức mua của đồng tiền, giá trị."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Ngoài giá trị, giá cả thị trường chịu tác động của cạnh tranh, cung cầu và sức mua của đồng tiền.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25506,8 +25506,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25525,8 +25525,8 @@
         "Là quá trình các quốc gia hợp tác về kinh tế trên cơ sở tự nguyện và bình đẳng",
         "Là việc tăng cường xuất khẩu hàng hóa ra nước ngoài của các nước tư bản"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Hội nhập kinh tế quốc tế là quá trình các quốc gia hợp tác về kinh tế trên cơ sở tự nguyện và bình đẳng.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25534,8 +25534,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25553,8 +25553,8 @@
         "W = k + v + m.",
         "W = c + v + m."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Giá trị hàng hóa W = c + v + m, gồm giá trị tư liệu sản xuất chuyển vào và giá trị mới do lao động sống tạo ra.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25562,8 +25562,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25581,8 +25581,8 @@
         "H – T – H.",
         "T - H – H."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Lưu thông hàng hóa giản đơn có công thức H–T–H: bán hàng để mua hàng khác phục vụ nhu cầu.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25590,8 +25590,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25609,8 +25609,8 @@
         "Giống nhau.",
         "Giống nhau hoàn toàn"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): ❑ Khác nhau : \u0000 Tăng năng suất lao động : tăng sản lượng nhờ kỹ thuật, công nghệ, tổ chức , không làm người lao động mệt hơn . \u0000 Tăng cường độ lao động : tăng sản lượng do lao động khẩn trương, căng thẳng hơn trong cùng thời gian. ❑ Giống nhau : \u0000 Đều làm tăng số lượng sản phẩm trong một đơn vị thời gian . \u0000 Đều có thể làm tăng giá trị thặng dư cho doanh nghiệp. 📌 Câu chốt: Tăng năng suất lao động và tăng cường độ lao động khác nhau về bản chất nhưng giống nhau ở kết quả làm tăng sản lượng .",
+      "answer": 0,
+      "explanation": "Năng suất và cường độ khác nhau về bản chất, nhưng đều làm tăng sản lượng trong cùng một đơn vị thời gian.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25618,8 +25618,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25637,8 +25637,8 @@
         "Điều tiết trao đổi và lưu thông hàng hóa; kích thích cải tiến kỹ thuật; làm phân hóa những người sản xuất hàng hóa.",
         "Điều tiết sản xuất và lưu thông hàng hóa ; kích thích cải tiến kỹ thuật; làm phân hóa những người sản xuất hàng hóa."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Quy luật giá trị điều tiết sản xuất và lưu thông, kích thích cải tiến kỹ thuật/năng suất và phân hóa người sản xuất.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25646,8 +25646,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25665,8 +25665,8 @@
         "300.000 USD",
         "250.000 USD Bài làm: - Chi phí lưu động/sản phẩm = 15 USD - Sản lượng/tháng = 5.000 sản phẩm ➡ Chi phí lưu động cần cho 1 tháng: 15 × 5.000 = 75.000 (USD) - Chu chuyển = 4 tháng ➡ Tư bản lưu động cần thiết: 75.000 × 4 = 300.000 (USD) 📌 Mẹo nhớ: Tư bản lưu động cần thiết = chi phí lưu động 1 tháng × số tháng chu chuyển"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Chi phí lưu động mỗi tháng = 15 × 5.000 = 75.000 USD; chu chuyển 4 tháng nên cần 75.000 × 4 = 300.000 USD.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25674,8 +25674,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25693,8 +25693,8 @@
         "4.000 USD",
         "6.000 USD Bài làm: - Xí nghiệp đầu tư: (USD) (1) - Tỷ lệ cấu tạo hữu cơ: (2) - Tổng giá trị mới do lao động tạo ra là: (USD) (3) Từ (1), (2), (3): Kết Luận: Tư bản khả biến (v) là 6.000 USD."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "c+v=16.000 và c/v=5/3, suy ra v=16.000/(1+5/3)=6.000 USD.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25702,8 +25702,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25721,8 +25721,8 @@
         "Sức lao động của con người",
         "Lao động của con người"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 3,
+      "explanation": "Giá trị tăng thêm bắt nguồn từ lao động sống của con người; trong sản xuất tư bản chủ nghĩa, lao động làm thuê tạo ra giá trị mới và giá trị thặng dư.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25731,7 +25731,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25749,8 +25749,8 @@
         "Tính chất tư nhân và tính chất sử dụng.",
         "Tính chất tư nhân và tính chất xã hội tiêu dùng."
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): - Tính chất hai mặt của lao động sản xuất hàng hóa phản ánh mâu thuẫn cơ bản của sản xuất hàng hóa: ❑ Lao động tư nhân: do từng người sản xuất riêng lẻ tiến hành ❑ Lao động xã hội: chỉ được xã hội thừa nhận thông qua trao đổi trên thị trường 📌 Kết luận: Tính chất hai mặt của lao động sản xuất hàng hóa phản ánh tính chất tư nhân và tính chất xã hội .",
+      "answer": 1,
+      "explanation": "Lao động sản xuất hàng hóa có tính chất hai mặt: lao động tư nhân và lao động xã hội.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25758,8 +25758,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25777,8 +25777,8 @@
         "Lao động cụ thể và lao động trừu tượng.",
         "Lao động phức tạp và lao động trừu tượng."
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): ❑ Lao động cụ thể → tạo ra giá trị sử dụng ❑ Lao động trừu tượng → tạo ra giá trị và giá trị thặng dư 📌 Đây chính là hai mặt của lao động sản xuất hàng hóa theo C. Mác .",
+      "answer": 2,
+      "explanation": "Tính chất hai mặt của lao động sản xuất hàng hóa là lao động cụ thể và lao động trừu tượng.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25786,8 +25786,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25805,8 +25805,8 @@
         "Giá trị trao đổi.",
         "Trao đổi."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 1,
+      "explanation": "Quy luật giá trị vận động thông qua sự biến động của giá cả thị trường quanh giá trị.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25814,8 +25814,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25833,8 +25833,8 @@
         "Giá trị một đơn vị hàng hóa giảm.",
         "Giá trị một đơn vị sản phẩm giảm."
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 2,
+      "explanation": "Năng suất lao động tăng làm thời gian lao động xã hội cần thiết cho một đơn vị sản phẩm giảm, do đó giá trị đơn vị giảm.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25842,8 +25842,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25861,8 +25861,8 @@
         "Trình độ năng suất lao động",
         "Cường độ lao động"
       ],
-      "answer": null,
-      "explanation": "(Nguồn – ChatGPT): Trong Kinh tế chính trị Mác – Lênin, khi hỏi: “Nhân tố cốt lõi ảnh hưởng đến tăng trưởng kinh tế” thì đáp án chuẩn giáo trình là: Trình độ năng suất lao động 📌 Lý do: ❑ Năng suất lao động phản ánh hiệu quả của toàn bộ nền kinh tế ❑ Nó tổng hợp tác động của: \u0000 Khoa học – công nghệ \u0000 Trình độ lao động \u0000 Tổ chức quản lý \u0000 Sử dụng vốn và tài nguyên ➡ Vì vậy, KH–CN là yếu tố quyết định quan trọng , nhưng nhân tố cốt lõi trực tiếp thể hiện tăng trưởng là năng suất lao động .",
+      "answer": 2,
+      "explanation": "Năng suất lao động là nhân tố cốt lõi quyết định tăng trưởng kinh tế dài hạn.",
       "solution": null,
       "source": {
         "name": "CK KTCT 5.pdf",
@@ -25871,7 +25871,7 @@
       },
       "verified": false,
       "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25889,8 +25889,8 @@
         "bản chất, tất yếu, lịch sử",
         "bản chất, khách quan, lịch sử"
       ],
-      "answer": null,
-      "explanation": ": Quy luật kinh tế là những mối liên hệ bản chất, tất yếu, lặp đi lặp lại giữa các hiện tượng và quá trình kinh tế trong nền sản xuất xã hội. Các quy luật này mang tính khách quan, tồn tại độc lập, tác động đến mọi hoạt động sản xuất, trao đổi, và không phụ thuộc vào ý chí của con người.",
+      "answer": 1,
+      "explanation": "Quy luật kinh tế là những mối liên hệ bản chất, tất yếu và lặp lại của các hiện tượng, quá trình kinh tế.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -25898,8 +25898,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
@@ -25917,8 +25917,8 @@
         "Quá trình sản xuất, trao đổi, tiêu dùng",
         "Sản xuất của cải vật chất"
       ],
-      "answer": null,
-      "explanation": "",
+      "answer": 0,
+      "explanation": "Đối tượng nghiên cứu là quan hệ sản xuất trong mối quan hệ biện chứng với lực lượng sản xuất và kiến trúc thượng tầng.",
       "solution": null,
       "source": {
         "name": "CK KTCT 6.pdf",
@@ -25926,8 +25926,8 @@
         "url": null
       },
       "verified": false,
-      "requiresReview": true,
-      "answerStatus": "chua_co_dap_an",
+      "requiresReview": false,
+      "answerStatus": "suy_luyen",
       "code": null
     },
     {
