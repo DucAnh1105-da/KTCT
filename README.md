@@ -105,8 +105,8 @@ reports/            báo cáo nguồn, kết toán, kiểm thử, dự án
 - React 18 + TypeScript + Vite, hash routing tự viết (không cần react-router), `base: "./"` để chạy static.
 - `node:test` + `tsx` cho unit test, không cần jsdom/vitest.
 - Dữ liệu JSON build sẵn; app không gọi API.
-- 663 câu trắc nghiệm có đáp án nguồn và 5 câu tự luận có lời giải; 314 câu trắc nghiệm thiếu đáp án đã được tự giải, gắn `answerStatus: suy_luyen` và chưa xác minh bằng đáp án gốc. PDF 4 (log Google Forms) không đưa vào ngân hàng vì không có đáp án và trùng nội dung.
-- 977/980 câu trắc nghiệm hiện có đáp án để luyện tập (663 đáp án nguồn + 314 đáp án suy luận); 3 câu còn thiếu đáp án được đánh dấu cần rà soát. 5 câu tự luận có lời giải tham khảo.
+- 663 câu trắc nghiệm có đáp án nguồn và 5 câu tự luận có lời giải; 316 câu trắc nghiệm thiếu đáp án đã được tự giải, gắn `answerStatus: suy_luyen` và chưa xác minh bằng đáp án gốc. PDF 4 (log Google Forms) không đưa vào ngân hàng vì không có đáp án và trùng nội dung.
+- 979/980 câu trắc nghiệm hiện có đáp án để luyện tập (663 đáp án nguồn + 316 đáp án suy luận); 1 câu còn thiếu đáp án được đánh dấu cần rà soát. 5 câu tự luận có lời giải tham khảo.
 - 149 câu "Chưa phân loại" do tiêu đề chương bị thiếu khi trích xuất; vẫn lọc/filter được.
 - 20 trùng lặp được loại tự động; các cặp gần giống nhưng khác yêu cầu vẫn được giữ.
 
