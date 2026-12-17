@@ -1,7 +1,6 @@
 import type { Attempt, SessionItem } from "../types";
 
 export function isCorrect(item: SessionItem): boolean | null {
-  if (item.question.type === "essay") return null;
   if (item.selectedIndex === null || item.correctIndex < 0) return null;
   return item.selectedIndex === item.correctIndex;
 }
@@ -17,7 +16,7 @@ export interface Score {
 export function scoreItems(items: SessionItem[]): Score {
   const answered = items.filter((i) => i.selectedIndex !== null).length;
   const correct = items.filter((i) => isCorrect(i) === true).length;
-  const gradable = items.filter((i) => i.selectedIndex !== null && i.question.type !== "essay" && i.correctIndex >= 0).length;
+  const gradable = items.filter((i) => i.selectedIndex !== null && i.correctIndex >= 0).length;
   const score = gradable > 0 ? Math.round((correct / gradable) * 1000) / 10 : null;
   const percent = gradable > 0 ? Math.round((correct / gradable) * 100) : null;
   return { correct, answered, total: items.length, score, percent };
