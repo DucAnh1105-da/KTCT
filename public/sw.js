@@ -1,4 +1,4 @@
-const CACHE = "ktct-shell-v1";
+const CACHE = "ktct-shell-v2";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon.svg"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
