@@ -3,7 +3,7 @@
 Xây dựng dữ liệu cho website ôn tập KTCT từ:
   - 5 bộ quiz online (chương 2-6) đã tải về dạng JSON
   - 11 PDF CK KTCT 1-11 (đã trích xuất văn bản vào _extracted/KTCT)
-  - PDF 3 (5 câu hỏi tự luận có lời giải)
+  - PDF 3 (tài liệu tham khảo lý thuyết; không nhập câu tự luận vào ngân hàng)
 
 Quy tắc:
   * Đáp án từ nguồn được ưu tiên; câu tự giải thủ công được giữ riêng với trạng thái suy_luyen.
@@ -190,7 +190,7 @@ def make_question(src_id, source_name, chapter, chapter_label, topic, item, qtyp
         "options": opts,
         "answer": answer,
         "explanation": clean(item.get("expl", "")),
-        "solution": clean(item.get("solution", "")) if qtype == "essay" else None,
+        "solution": None,
         "source": {"name": source_name, "page": page, "url": url},
         "verified": False,
         "requiresReview": True,
@@ -272,18 +272,10 @@ def main():
         questions.append(q)
     sources.append({"id": "SRC-PDF2", "name": "CK KTCT 2.pdf", "type": "PDF", "path": r"C:\Users\admin\Downloads\CK KTCT 2.pdf", "pages": 27, "questions": len(p2), "status": "Đã trích xuất", "notes": "150 câu về sản xuất hàng hóa, giá trị, giá trị thặng dư, tiền tệ; chưa có đáp án.", "url": None})
 
-    # ---------- PDF CK KTCT 3 (tự luận) ----------
+    # ---------- PDF CK KTCT 3 (chỉ dùng làm tài liệu lý thuyết) ----------
     p3 = parse_essays(os.path.join(EXTRACTED, "CK_KTCT_3.txt"))
     chapter_map = {1: "1", 2: "2", 3: "3", 4: "4", 5: "6"}
-    for i, it in enumerate(p3, 1):
-        q = make_question("SRC-PDF3", "CK KTCT 3.pdf", chapter_map.get(i, "1"), f"Chương {chapter_map.get(i, '1')}", f"Câu hỏi tự luận {i}", it, qtype="essay", page=None)
-        q["id"] = f"PDF-ESSAY-{i:03d}"
-        q["answer"] = None
-        q["verified"] = True
-        q["requiresReview"] = False
-        q["answerStatus"] = "co_dap_an"
-        questions.append(q)
-    sources.append({"id": "SRC-PDF3", "name": "CK KTCT 3.pdf", "type": "PDF", "path": r"C:\Users\admin\Downloads\CK KTCT 3.pdf", "pages": 24, "questions": len(p3), "status": "Đã trích xuất", "notes": "5 câu hỏi tự luận/ôn tập có lời giải chi tiết.", "url": None})
+    sources.append({"id": "SRC-PDF3", "name": "CK KTCT 3.pdf", "type": "PDF", "path": "CK KTCT 3.pdf", "pages": 24, "questions": 0, "status": "Tài liệu tham khảo lý thuyết", "notes": "Không nhập 5 câu tự luận vào ngân hàng trắc nghiệm; nội dung vẫn được dùng cho phần lý thuyết.", "url": None})
 
     # ---------- PDF CK KTCT 5 ----------
     p5 = parse_file5(os.path.join(EXTRACTED, "CK_KTCT_5.txt"))
@@ -373,7 +365,7 @@ def main():
             "summary": clean(it["solution"])[:600],
             "content": [clean(it["solution"])],
             "source": {"name": "CK KTCT 3.pdf", "page": None, "url": None},
-            "questionIds": [q["id"] for q in questions if q["sourceId"] == "SRC-PDF3" and q["type"] == "essay"],
+            "questionIds": [],
         })
 
     # ---------- sources ----------
