@@ -12,13 +12,7 @@
    "page": null,
    "url": null
   },
-  "questionIds": [
-   "PDF-ESSAY-001",
-   "PDF-ESSAY-002",
-   "PDF-ESSAY-003",
-   "PDF-ESSAY-004",
-   "PDF-ESSAY-005"
-  ]
+  "questionIds": []
  },
  {
   "id": "TH-CH2",
@@ -33,13 +27,7 @@
    "page": null,
    "url": null
   },
-  "questionIds": [
-   "PDF-ESSAY-001",
-   "PDF-ESSAY-002",
-   "PDF-ESSAY-003",
-   "PDF-ESSAY-004",
-   "PDF-ESSAY-005"
-  ]
+  "questionIds": []
  },
  {
   "id": "TH-CH3",
@@ -54,13 +42,7 @@
    "page": null,
    "url": null
   },
-  "questionIds": [
-   "PDF-ESSAY-001",
-   "PDF-ESSAY-002",
-   "PDF-ESSAY-003",
-   "PDF-ESSAY-004",
-   "PDF-ESSAY-005"
-  ]
+  "questionIds": []
  },
  {
   "id": "TH-CH4",
@@ -75,13 +57,7 @@
    "page": null,
    "url": null
   },
-  "questionIds": [
-   "PDF-ESSAY-001",
-   "PDF-ESSAY-002",
-   "PDF-ESSAY-003",
-   "PDF-ESSAY-004",
-   "PDF-ESSAY-005"
-  ]
+  "questionIds": []
  },
  {
   "id": "TH-CH6",
@@ -96,12 +72,6 @@
    "page": null,
    "url": null
   },
-  "questionIds": [
-   "PDF-ESSAY-001",
-   "PDF-ESSAY-002",
-   "PDF-ESSAY-003",
-   "PDF-ESSAY-004",
-   "PDF-ESSAY-005"
-  ]
+  "questionIds": []
  }
 ]
