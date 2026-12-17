@@ -247,7 +247,6 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
               ))}
             </div>
           </div>
-          </div>
           <div className="setup-section">
             <h3>Mức độ</h3>
             <div className="chip-row">
