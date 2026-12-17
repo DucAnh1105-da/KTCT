@@ -27,7 +27,7 @@ export default function Dashboard() {
       />
 
       <div className="stat-grid">
-        <StatCard label="Tổng câu hỏi" value={questions.length.toLocaleString("vi-VN")} hint={`${questions.filter((q) => q.type === "essay").length} câu tự luận`} />
+        <StatCard label="Tổng câu hỏi" value={questions.length.toLocaleString("vi-VN")} hint="Chỉ gồm câu hỏi trắc nghiệm" />
         <StatCard label="Đã làm" value={overall.answeredItems.toLocaleString("vi-VN")} hint={`${overall.attempts} lượt làm`} />
         <StatCard label="Tỷ lệ đúng" value={percent(overall.accuracy)} tone={overall.accuracy !== null && overall.accuracy >= 70 ? "good" : overall.accuracy !== null && overall.accuracy < 50 ? "bad" : "neutral"} hint="Theo số câu đã trả lời có đáp án" />
         <StatCard label="Cần ôn lại" value={due} hint="Câu hết hạn hoặc từng sai" tone={due > 0 ? "warn" : "good"} />
