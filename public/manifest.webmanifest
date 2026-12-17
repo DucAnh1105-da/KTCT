@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Ôn tập Kinh tế chính trị",
+  "short_name": "Ôn tập KTCT",
+  "description": "Ngân hàng câu hỏi và công cụ ôn tập Kinh tế chính trị Mác–Lênin.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
