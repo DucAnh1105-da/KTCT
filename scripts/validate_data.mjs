@@ -33,8 +33,8 @@ for (const q of questions) {
     if (q.answer !== null && (q.answer < 0 || q.answer >= q.options.length)) errors.push(`Đáp án ngoài phạm vi: ${q.id}`);
     if (q.answer === null && !q.requiresReview) warnings.push(`Đáp án null nhưng không đánh dấu cần kiểm tra: ${q.id}`);
   }
-  if (q.type === "essay" && !q.solution) warnings.push(`Tự luận thiếu lời giải: ${q.id}`);
-  if (q.answerStatus === "co_dap_an" && q.answer === null && q.type !== "essay") {
+  if (q.type !== "single") errors.push(`Dạng câu hỏi không được hỗ trợ: ${q.id} (${q.type})`);
+  if (q.answerStatus === "co_dap_an" && q.answer === null) {
     errors.push(`Đánh giá có đáp án nhưng answer null: ${q.id}`);
   }
 }
@@ -51,8 +51,8 @@ for (const t of theory) {
   if (t.content.join("").length < 100) warnings.push(`Ghi chú ngắn: ${t.id}`);
 }
 
-const withOptions = questions.filter((q) => q.type === "single" && q.options.length >= 2).length;
-const withAnswer = questions.filter((q) => q.answer !== null || (q.type === "essay" && q.solution)).length;
+const withOptions = questions.filter((q) => q.options.length >= 2).length;
+const withAnswer = questions.filter((q) => q.answer !== null).length;
 const byChapter = questions.reduce((acc, q) => (acc[q.chapter] = (acc[q.chapter] || 0) + 1, acc), {});
 const byType = questions.reduce((acc, q) => (acc[q.type] = (acc[q.type] || 0) + 1, acc), {});
 
