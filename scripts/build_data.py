@@ -139,8 +139,8 @@ def parse_uk(path):
     return items
 
 
-def parse_essays(path):
-    """CK KTCT 3: 5 câu hỏi tự luận, mỗi câu có 'LỜI GIẢI'."""
+def parse_theory_source(path):
+    """Trích xuất các chuyên đề lý thuyết từ tài liệu CK KTCT 3."""
     t = open(path, encoding="utf-8").read()
     ms = list(re.finditer(r"(?i)Câu\s*hỏi\s*(\d+)", t))
     items = []
@@ -273,7 +273,7 @@ def main():
     sources.append({"id": "SRC-PDF2", "name": "CK KTCT 2.pdf", "type": "PDF", "path": r"C:\Users\admin\Downloads\CK KTCT 2.pdf", "pages": 27, "questions": len(p2), "status": "Đã trích xuất", "notes": "150 câu về sản xuất hàng hóa, giá trị, giá trị thặng dư, tiền tệ; chưa có đáp án.", "url": None})
 
     # ---------- PDF CK KTCT 3 (chỉ dùng làm tài liệu lý thuyết) ----------
-    p3 = parse_essays(os.path.join(EXTRACTED, "CK_KTCT_3.txt"))
+    p3 = parse_theory_source(os.path.join(EXTRACTED, "CK_KTCT_3.txt"))
     chapter_map = {1: "1", 2: "2", 3: "3", 4: "4", 5: "6"}
     sources.append({"id": "SRC-PDF3", "name": "CK KTCT 3.pdf", "type": "PDF", "path": "CK KTCT 3.pdf", "pages": 24, "questions": 0, "status": "Tài liệu tham khảo lý thuyết", "notes": "Không nhập 5 câu tự luận vào ngân hàng trắc nghiệm; nội dung vẫn được dùng cho phần lý thuyết.", "url": None})
 
