@@ -14,7 +14,6 @@ const ALL = "all";
 export default function Practice() {
   const { state, setState, questions } = useStore();
   const [chapters, setChapters] = useState<string[]>([]);
-  const [types, setTypes] = useState<string[]>([]);
   const [difficulties, setDifficulties] = useState<string[]>([]);
   const [count, setCount] = useState(20);
   const [shuffleQuestions, setShuffleQuestions] = useState(true);
@@ -31,12 +30,11 @@ export default function Practice() {
   const pool = useMemo(() => {
     const filtered = questions.filter((q) => {
       if (chapters.length > 0 && !chapters.includes(q.chapter)) return false;
-      if (types.length > 0 && !types.includes(q.type)) return false;
       if (difficulties.length > 0 && !difficulties.includes(q.difficulty)) return false;
       return true;
     });
     return filtered;
-  }, [questions, chapters, types, difficulties]);
+  }, [questions, chapters, difficulties]);
 
   const toggle = (arr: string[], set: (v: string[]) => void, value: string) => {
     set(arr.includes(value) ? arr.filter((x) => x !== value) : [...arr, value]);
@@ -45,7 +43,7 @@ export default function Practice() {
   const start = () => {
     if (pool.length === 0) return;
     const opts: BuildOptions = {
-      chapters, types, difficulties,
+      chapters, types: [], difficulties,
       answeredOnly: false,
       count: count > 0 ? Math.min(count, pool.length) : 0,
       shuffleQuestions, shuffleOptions,
@@ -176,7 +174,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
 
         <Card className="quiz-card">
           <div className="quiz-tags">
-            <Badge tone="info">{current.question.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
+            <Badge tone="info">Trắc nghiệm</Badge>
             <Badge>{current.question.topic}</Badge>
             {current.question.answer === null ? <Badge tone="warn">Chưa có đáp án</Badge> : current.question.answerStatus === "suy_luyen" ? <Badge tone="warn">Đáp án suy luận</Badge> : null}
           </div>
@@ -235,7 +233,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
       <PageHeader
         eyebrow="Luyện tập"
         title="Tạo bài luyện tập"
-        subtitle={`${pool.length.toLocaleString("vi-VN")} câu phù hợp với bộ lọc. Chọn chương, dạng câu hỏi, mức độ và số lượng; hệ thống sẽ trộn thứ tự và (tuỳ chọn) phương án.`}
+        subtitle={`${pool.length.toLocaleString("vi-VN")} câu phù hợp với bộ lọc. Chọn chương, mức độ và số lượng; hệ thống sẽ trộn thứ tự và (tuỳ chọn) phương án.`}
       />
       <Card>
         <div className="setup-grid">
@@ -249,12 +247,6 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
               ))}
             </div>
           </div>
-          <div className="setup-section">
-            <h3>Dạng câu hỏi</h3>
-            <div className="chip-row">
-              <button className={`chip ${types.includes("single") ? "on" : ""}`} onClick={() => toggle(types, setTypes, "single")}>Trắc nghiệm</button>
-              <button className={`chip ${types.includes("essay") ? "on" : ""}`} onClick={() => toggle(types, setTypes, "essay")}>Tự luận</button>
-            </div>
           </div>
           <div className="setup-section">
             <h3>Mức độ</h3>
