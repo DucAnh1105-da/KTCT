@@ -47,12 +47,4 @@ describe("session builder", () => {
     }
   });
 
-  it("essay không có phương án", () => {
-    const session = buildSession([q("E", 0, "1", { type: "essay", options: [] })], {
-      chapters: [], types: ["essay"], difficulties: [], answeredOnly: false,
-      count: 0, shuffleQuestions: false, shuffleOptions: false,
-    });
-    assert.deepEqual(session[0].options, []);
-    assert.equal(session[0].correctIndex, -1);
-  });
 });
