@@ -9,7 +9,7 @@ export interface WrongEntry {
 }
 
 export function hasAnswer(q: Question): boolean {
-  return q.answer !== null || (q.type === "essay" && Boolean(q.solution));
+  return q.answer !== null;
 }
 
 export function buildWrongEntries(state: AppState): Map<string, WrongEntry> {
