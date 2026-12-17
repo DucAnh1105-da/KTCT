@@ -1,4 +1,4 @@
-export type QuestionType = "single" | "essay";
+export type QuestionType = "single";
 
 export type AnswerStatus = "co_dap_an" | "suy_luyen" | "chua_co_dap_an";
 
