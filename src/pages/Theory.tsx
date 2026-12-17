@@ -1,14 +1,13 @@
 import { useMemo, useState } from "react";
 import { Card, PageHeader, Badge, EmptyState } from "../components/ui";
 import { useStore } from "../context";
-import type { TheoryNote } from "../types";
 
 function renderBlocks(text: string) {
   return text.split(/\n+/).filter((b) => b.trim().length > 0);
 }
 
 export default function Theory() {
-  const { theory, questions } = useStore();
+  const { theory } = useStore();
   const [query, setQuery] = useState("");
   const [chapter, setChapter] = useState("all");
   const [selectedId, setSelectedId] = useState<string>(theory[0]?.id ?? "");
@@ -23,9 +22,6 @@ export default function Theory() {
   }, [theory, query, chapter]);
 
   const selected = theory.find((t) => t.id === selectedId) ?? filtered[0] ?? null;
-  const related = selected
-    ? questions.filter((q) => q.type === "essay" && q.chapter === selected.chapter)
-    : [];
 
   return (
     <div>
@@ -89,22 +85,6 @@ export default function Theory() {
                     const cls = isBullet ? "reader-bullet" : "reader-p";
                     return <div key={`${i}-${j}`} className={cls}>{line.trim()}</div>;
                   }),
-                )}
-              </div>
-              <div className="reader-related">
-                <h3>Câu hỏi liên quan</h3>
-                {related.length === 0 ? (
-                  <p className="muted-note">Chưa gắn câu hỏi tự luận với ghi chú này.</p>
-                ) : (
-                  <div className="related-list">
-                    {related.map((q) => (
-                      <a key={q.id} className="related-item" href="#/bank">
-                        <strong>{q.id}</strong>
-                        <span>{q.question.slice(0, 180)}</span>
-                        <Badge>{q.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
-                      </a>
-                    ))}
-                  </div>
                 )}
               </div>
             </>
