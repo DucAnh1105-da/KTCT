@@ -320,8 +320,22 @@ def main():
     questions = unique
 
     # ---------- loại bỏ toàn bộ câu hỏi thuộc chủ đề địa tô ----------
-    land_rent_pattern = re.compile(r"địa[ ]*tô|dia[ ]*to", re.IGNORECASE)
-    questions = [q for q in questions if not land_rent_pattern.search(" ".join([q.get("question", ""), *(q.get("options") or []), q.get("explanation") or "", q.get("solution") or ""]))]
+    def normalized_text(value):
+        import unicodedata
+        text = unicodedata.normalize("NFD", str(value or "").lower())
+        text = "".join(ch for ch in text if unicodedata.category(ch) != "Mn")
+        return re.sub(r"[^a-z0-9]", "", text)
+
+    def contains_land_rent(value):
+        if isinstance(value, dict):
+            return any(contains_land_rent(v) for v in value.values())
+        if isinstance(value, (list, tuple)):
+            return any(contains_land_rent(v) for v in value)
+        return "diato" in normalized_text(value)
+
+    before_land_rent_filter = len(questions)
+    questions = [q for q in questions if not contains_land_rent(q)]
+    print(f"Removed {before_land_rent_filter - len(questions)} land-rent questions.")
 
     # ---------- preserve manually reasoned answers ----------
     # Keep reviewed-by-reasoning answer keys when rebuilding from unchanged source text.
