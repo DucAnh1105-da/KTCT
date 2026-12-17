@@ -13,6 +13,7 @@ const sources = JSON.parse(fs.readFileSync(path.join(dataDir, "sources.json"), "
 
 const errors = [];
 const warnings = [];
+if (norm(JSON.stringify(sources)).includes("diato")) errors.push("Còn nội dung địa tô trong metadata nguồn dữ liệu.");
 const ids = new Set();
 const sourceIds = new Set(sources.map((s) => s.id));
 
@@ -21,6 +22,7 @@ function norm(s) {
 }
 
 for (const q of questions) {
+  if (norm(JSON.stringify(q)).includes("diato")) errors.push(`Còn nội dung địa tô trong dữ liệu câu hỏi: ${q.id}`);
   if (!q.id) errors.push(`Câu không có ID: ${q.question?.slice(0, 60)}`);
   if (ids.has(q.id)) errors.push(`ID trùng: ${q.id}`);
   ids.add(q.id);
@@ -47,6 +49,7 @@ for (const q of questions) {
 }
 
 for (const t of theory) {
+  if (norm(JSON.stringify(t)).includes("diato")) errors.push(`Còn nội dung địa tô trong dữ liệu lý thuyết: ${t.id}`);
   if (!t.title || !t.content?.length) errors.push(`Ghi chú thiếu nội dung: ${t.id}`);
   if (t.content.join("").length < 100) warnings.push(`Ghi chú ngắn: ${t.id}`);
 }
