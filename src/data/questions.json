@@ -3865,34 +3865,6 @@
    "code": "(C3/94)"
   },
   {
-   "id": "QT-CH3-005",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Chọn phương án đúng về những hình thức là biểu hiện của giá trị thặng dư.",
-   "options": [
-    "Địa tô, lợi nhuận, tiền lương",
-    "Tiền lương, lợi tức, địa tô",
-    "Tiền lương, lợi tức, lợi nhuận",
-    "Lợi nhuận, lợi tức, địa tô"
-   ],
-   "answer": 3,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/95)"
-  },
-  {
    "id": "QT-CH3-006",
    "sourceId": "SRC-Q3",
    "chapter": "3",
@@ -4537,62 +4509,6 @@
    "code": "(C3/122)"
   },
   {
-   "id": "QT-CH3-033",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô tuyệt đối là địa tô thu được ở loại ruộng đất nào?",
-   "options": [
-    "Chỉ thu được ở ruộng đất tốt nhưng xa thị trường tiêu thụ",
-    "Chỉ thu được ở ruộng đất xấu nhưng gần thị trường tiêu thụ",
-    "Chỉ thu được ở ruộng đất trung bình nhưng được thâm canh",
-    "Thu được ở tất cả các loại đất"
-   ],
-   "answer": 3,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/123)"
-  },
-  {
-   "id": "QT-CH3-034",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô chênh lệch là địa tô thu được ở loại ruộng đất nào?",
-   "options": [
-    "Ruộng đất tốt và trung bình",
-    "Ruộng đất xấu",
-    "Ruộng đất xa thị trường tiêu thụ",
-    "Ruộng đất xấu và chưa được thâm canh"
-   ],
-   "answer": 0,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/124)"
-  },
-  {
    "id": "QT-CH3-035",
    "sourceId": "SRC-Q3",
    "chapter": "3",
@@ -5097,62 +5013,6 @@
    "code": "(C3/142)"
   },
   {
-   "id": "QT-CH3-053",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "thông hiểu",
-   "question": "Khái niệm nào đề cập đến phần giá trị thặng dư còn lại sau khi đã khấu trừ đi phần lợi nhuận bình quân mà nhà tư bản kinh doanh nông nghiệp phải nộp cho chủ đất?",
-   "options": [
-    "Địa tô tư bản chủ nghĩa",
-    "Địa tô phong kiến",
-    "Thuế sử dụng đất",
-    "Chi phí cải tạo đất"
-   ],
-   "answer": 0,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/143)"
-  },
-  {
-   "id": "QT-CH3-054",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "thông hiểu",
-   "question": "Trong nền kinh tế thị trường tư bản chủ nghĩa tự do cạnh tranh, yếu tố nào là căn cứ cho các doanh nghiệp lựa chọn ngành, nghề, phương án kinh doanh đạt hiệu quả nhất?",
-   "options": [
-    "Lợi tức cổ phần",
-    "Lợi nhuận bình quân",
-    "Lãi suất tiền gửi ngân hàng",
-    "Địa tô chênh lệch"
-   ],
-   "answer": 1,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/144)"
-  },
-  {
    "id": "QT-CH3-055",
    "sourceId": "SRC-Q3",
    "chapter": "3",
@@ -5179,34 +5039,6 @@
    "requiresReview": false,
    "answerStatus": "co_dap_an",
    "code": "(C3/145)"
-  },
-  {
-   "id": "QT-CH3-056",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Thực chất của địa tô tư bản chủ nghĩa là gì?",
-   "options": [
-    "Lợi nhuận bình quân trong nông nghiệp",
-    "Sự thuận lợi của thời tiết, khí hậu",
-    "Lợi nhuận siêu ngạch trong nông nghiệp",
-    "Sự chênh lệch giữa tỷ suất lợi tức và tỷ suất lợi nhuận bình quân"
-   ],
-   "answer": 2,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/146)"
   },
   {
    "id": "QT-CH3-057",
@@ -6021,62 +5853,6 @@
    "code": "(C3/177)"
   },
   {
-   "id": "QT-CH3-087",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô mà địa chủ thu được do cho thuê ruộng đất đã được đầu tư, thâm canh và làm tăng độ màu mỡ của đất là địa tô nào?",
-   "options": [
-    "Địa tô chênh lệch I",
-    "Địa tô chênh lệch II",
-    "Địa tô tuyệt đối",
-    "Địa tô độc quyền"
-   ],
-   "answer": 1,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/178)"
-  },
-  {
-   "id": "QT-CH3-088",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "vận dụng",
-   "question": "Khái niệm nào đề cập đến phần lợi nhuận siêu ngạch dôi ra ngoài lợi nhuận bình quân được tính bằng số chênh lệch giữa giá trị nông sản và giá cả sản xuất chung của nông sản?",
-   "options": [
-    "Địa tô tuyệt đối",
-    "Địa tô chênh lệch I",
-    "Địa tô chênh lệch II",
-    "Địa tô độc quyền"
-   ],
-   "answer": 0,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/179)"
-  },
-  {
    "id": "QT-CH3-089",
    "sourceId": "SRC-Q3",
    "chapter": "3",
@@ -6887,90 +6663,6 @@
    "requiresReview": false,
    "answerStatus": "co_dap_an",
    "code": "(C3/212)"
-  },
-  {
-   "id": "QT-CH3-122",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Sản xuất trên loại ruộng đất nào phải nộp địa tô chênh lệch II?",
-   "options": [
-    "Ruộng đất tốt",
-    "Ruộng đất có vị trí thuận lợi",
-    "Ruộng đất trung bình",
-    "Ruộng đất được đầu tư, thâm canh"
-   ],
-   "answer": 3,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/213)"
-  },
-  {
-   "id": "QT-CH3-123",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Sản xuất kinh doanh trên loại ruộng đất nào chỉ nộp địa tô tuyệt đối?",
-   "options": [
-    "Ruộng đất có độ màu mỡ tốt",
-    "Ruộng đất có vị trí thuận lợi",
-    "Ruộng đất có độ màu mỡ trung bình",
-    "Ruộng đất xấu"
-   ],
-   "answer": 3,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/214)"
-  },
-  {
-   "id": "QT-CH3-124",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Trong CNTB, yếu tố nào không làm cho giá cả đất đai ngày càng tăng lên?",
-   "options": [
-    "Tỷ suất lợi tức nhận gửi của ngân hàng có xu hướng giảm",
-    "Đất đai ngày càng khan hiếm",
-    "Địa tô ngày càng tăng",
-    "Lợi nhuận sản xuất nông nghiệp ngày càng giảm"
-   ],
-   "answer": 3,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/215)"
   },
   {
    "id": "QT-CH3-126",
@@ -8203,174 +7895,6 @@
    "requiresReview": false,
    "answerStatus": "co_dap_an",
    "code": "(C3/534)"
-  },
-  {
-   "id": "QT-CH3-170",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô TBCN là gì?",
-   "options": [
-    "Lợi nhuận của người làm nông",
-    "Phần thu được từ sản xuất nông nghiệp",
-    "Sự chênh lệch giữa giá trị sản phẩm trên đất đai và giá cả sản xuất chung",
-    "Giá trị sản phẩm trên đất đai"
-   ],
-   "answer": 2,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/535)"
-  },
-  {
-   "id": "QT-CH3-171",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô TBCN thể hiện mối quan hệ giữa những giai cấp nào?",
-   "options": [
-    "Chủ ruộng đất và công nhân làm thuê",
-    "Nhà TB kinh doanh nông nghiệp và công nhân tự do",
-    "Chủ ruộng đất, nhà TB kinh doanh nông nghiệp và công nhân nông nghiệp",
-    "Chủ ruộng đất và nhà TB kinh doanh nông nghiệp"
-   ],
-   "answer": 2,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/536)"
-  },
-  {
-   "id": "QT-CH3-172",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô chênh lệch I liên quan đến yếu tố nào?",
-   "options": [
-    "Độ màu mỡ của đất",
-    "Vị trí của đất",
-    "Chi phí vận tải",
-    "Điều kiện trên ruộng đất xấu"
-   ],
-   "answer": 0,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/537)"
-  },
-  {
-   "id": "QT-CH3-173",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô chênh lệch II liên quan đến yếu tố nào?",
-   "options": [
-    "Độ màu mỡ của đất",
-    "Vị trí của đất",
-    "Sự đầu tư thêm trên cùng một mảnh ruộng",
-    "Chi phí vận tải"
-   ],
-   "answer": 2,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/538)"
-  },
-  {
-   "id": "QT-CH3-174",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Địa tô tuyệt đối phụ thuộc vào yếu tố nào?",
-   "options": [
-    "Độ màu mỡ của đất",
-    "Vị trí của đất",
-    "Độc quyền tư hữu về đất đai",
-    "Tổng sản lượng của nông sản"
-   ],
-   "answer": 2,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/539)"
-  },
-  {
-   "id": "QT-CH3-175",
-   "sourceId": "SRC-Q3",
-   "chapter": "3",
-   "chapterLabel": "Chương 3",
-   "topic": "Chương 3",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Giá cả đất đai phụ thuộc vào yếu tố nào?",
-   "options": [
-    "Địa tô hàng năm và tỷ suất lợi tức tiền gửi của ngân hàng",
-    "Sự đầu tư thêm trên cùng một mảnh ruộng",
-    "Loại đất và vị trí của nó",
-    "Giá cả sản phẩm nông nghiệp"
-   ],
-   "answer": 0,
-   "explanation": "",
-   "solution": null,
-   "source": {
-    "name": "KTCT - Chương 3 (Quizizz)",
-    "page": null,
-    "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
-   },
-   "verified": true,
-   "requiresReview": false,
-   "answerStatus": "co_dap_an",
-   "code": "(C3/540)"
   },
   {
    "id": "QT-CH3-176",
@@ -23101,174 +22625,6 @@
    "code": null
   },
   {
-   "id": "PDF-CH2-105",
-   "sourceId": "SRC-PDF2",
-   "chapter": "Chưa phân loại",
-   "chapterLabel": "Chưa phân loại",
-   "topic": "Giá trị - tiền tệ",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "“Địa tô tư bản chủ nghĩa” phản ánh:",
-   "options": [
-    "Quan hệ cạnh tranh giữa tư bản với tư bản",
-    "Quan hệ cạnh tranh giữa tư bản với địa chủ",
-    "Quan hệ bóc lột của tư bản với công nhân",
-    "Quan hệ bóc lột của tư bản và địa chủ với công nhân"
-   ],
-   "answer": 3,
-   "explanation": "Địa tô tư bản chủ nghĩa phản ánh quan hệ bóc lột của nhà tư bản kinh doanh nông nghiệp và địa chủ đối với công nhân nông nghiệp.",
-   "solution": null,
-   "source": {
-    "name": "CK KTCT 2.pdf",
-    "page": 105,
-    "url": null
-   },
-   "verified": false,
-   "requiresReview": false,
-   "answerStatus": "suy_luyen",
-   "code": null
-  },
-  {
-   "id": "PDF-CH2-106",
-   "sourceId": "SRC-PDF2",
-   "chapter": "Chưa phân loại",
-   "chapterLabel": "Chưa phân loại",
-   "topic": "Giá trị - tiền tệ",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Nguồn gốc hình thành “Địa tô tư bản chủ nghĩa” là:",
-   "options": [
-    "Lợi nhuận doanh nghiệp",
-    "Lợi nhuận bình quân",
-    "Lợi nhuận siêu ngạch",
-    "Lợi nhuận độc quyền"
-   ],
-   "answer": 2,
-   "explanation": "Địa tô tư bản chủ nghĩa có nguồn gốc từ giá trị thặng dư; địa tô là phần lợi nhuận siêu ngạch chuyển cho địa chủ.",
-   "solution": null,
-   "source": {
-    "name": "CK KTCT 2.pdf",
-    "page": 106,
-    "url": null
-   },
-   "verified": false,
-   "requiresReview": false,
-   "answerStatus": "suy_luyen",
-   "code": null
-  },
-  {
-   "id": "PDF-CH2-107",
-   "sourceId": "SRC-PDF2",
-   "chapter": "Chưa phân loại",
-   "chapterLabel": "Chưa phân loại",
-   "topic": "Giá trị - tiền tệ",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "“Địa tô chênh lệch” là khoản chênh lệch giữa:",
-   "options": [
-    "Giá cả của nông sản và giá trị của nông sản",
-    "Giá trị của nông sản và giá cả của nông sản",
-    "Giá trị của nông sản và giá cả sản xuất chung của nông sản",
-    "Giá cả sản xuất chung của nông sản và giá cả sản xuất cá biệt của nông sản"
-   ],
-   "answer": 3,
-   "explanation": "Địa tô chênh lệch là chênh lệch giữa giá cả sản xuất chung và giá cả sản xuất cá biệt trên ruộng đất thuận lợi hơn.",
-   "solution": null,
-   "source": {
-    "name": "CK KTCT 2.pdf",
-    "page": 107,
-    "url": null
-   },
-   "verified": false,
-   "requiresReview": false,
-   "answerStatus": "suy_luyen",
-   "code": null
-  },
-  {
-   "id": "PDF-CH2-108",
-   "sourceId": "SRC-PDF2",
-   "chapter": "Chưa phân loại",
-   "chapterLabel": "Chưa phân loại",
-   "topic": "Giá trị - tiền tệ",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Trong các nhận định sau về “ Địa tô chênh lệch” , nhận định nào không chính xác:",
-   "options": [
-    "Hình thành là do điều kiện sản xuất kinh doanh thuận lợi",
-    "Gắn với độc quyền chiếm hữu ruộng đất",
-    "Nằm ngoài giá trị của nông sản",
-    "Là kết quả lao động của người công nhân nông nghiệp"
-   ],
-   "answer": 2,
-   "explanation": "Địa tô chênh lệch là phần giá trị thặng dư chuyển hóa thành địa tô, nằm trong giá trị nông sản chứ không nằm ngoài giá trị.",
-   "solution": null,
-   "source": {
-    "name": "CK KTCT 2.pdf",
-    "page": 108,
-    "url": null
-   },
-   "verified": false,
-   "requiresReview": true,
-   "answerStatus": "suy_luyen",
-   "code": null
-  },
-  {
-   "id": "PDF-CH2-109",
-   "sourceId": "SRC-PDF2",
-   "chapter": "Chưa phân loại",
-   "chapterLabel": "Chưa phân loại",
-   "topic": "Giá trị - tiền tệ",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "“Địa tô tuyệt đối” là khoản chênh lệch giữa:",
-   "options": [
-    "Giá cả của nông sản và giá trị của nông sản",
-    "Giá trị của nông sản và giá cả của nông sản",
-    "Giá trị của nông sản và giá cả sản xuất chung của nông sản",
-    "Giá cả sản xuất chung của nông sản và giá cả sản xuất cá biệt của nông sản"
-   ],
-   "answer": 2,
-   "explanation": "Địa tô tuyệt đối là phần chênh giữa giá trị nông sản và giá cả sản xuất chung, gắn với độc quyền tư hữu ruộng đất.",
-   "solution": null,
-   "source": {
-    "name": "CK KTCT 2.pdf",
-    "page": 109,
-    "url": null
-   },
-   "verified": false,
-   "requiresReview": true,
-   "answerStatus": "suy_luyen",
-   "code": null
-  },
-  {
-   "id": "PDF-CH2-110",
-   "sourceId": "SRC-PDF2",
-   "chapter": "Chưa phân loại",
-   "chapterLabel": "Chưa phân loại",
-   "topic": "Giá trị - tiền tệ",
-   "type": "single",
-   "difficulty": "nhận biết",
-   "question": "Trong các nhận định sau về “Địa tô tuyệt đối”, nhận định nào không chính xác: * Chủ nghĩa Tư bản Độc quyền &Chủ nghĩa Tư bản Độc quyền - Nhà nước ----------",
-   "options": [
-    "Hình thành là do điều kiện sản xuất kinh doanh thuận lợi",
-    "Gắn với độc quyền chiếm hữu ruộng đất",
-    "Nằm ngoài giá trị của nông sản",
-    "Là kết quả lao động của người công nhân nông nghiệp"
-   ],
-   "answer": 0,
-   "explanation": "Địa tô tuyệt đối không hình thành do điều kiện sản xuất thuận lợi; nó gắn với độc quyền tư hữu ruộng đất.",
-   "solution": null,
-   "source": {
-    "name": "CK KTCT 2.pdf",
-    "page": 110,
-    "url": null
-   },
-   "verified": false,
-   "requiresReview": true,
-   "answerStatus": "suy_luyen",
-   "code": null
-  },
-  {
    "id": "PDF-CH2-111",
    "sourceId": "SRC-PDF2",
    "chapter": "Chưa phân loại",
@@ -27440,7 +26796,7 @@
   }
  ],
  "meta": {
-  "total": 980,
+  "total": 957,
   "byChapter": {
    "1": 71,
    "2": 162,
@@ -27451,7 +26807,7 @@
    "Chưa phân loại": 149
   },
   "byType": {
-   "single": 980
+   "single": 957
   },
   "answerStatus": {
    "co_dap_an": 668,
