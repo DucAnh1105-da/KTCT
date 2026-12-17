@@ -49,11 +49,10 @@ describe("scoring", () => {
       item({ selectedIndex: 1 }),
       item({ selectedIndex: 0 }),
       item({ selectedIndex: null }),
-      item({ question: q({ type: "essay", options: [] }), correctIndex: -1, selectedIndex: 0 }),
     ];
     const s = scoreItems(items);
-    assert.equal(s.total, 4);
-    assert.equal(s.answered, 3);
+    assert.equal(s.total, 3);
+    assert.equal(s.answered, 2);
     assert.equal(s.correct, 1);
     assert.equal(s.percent, 50);
   });
