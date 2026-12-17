@@ -4,10 +4,6 @@ import { useStore } from "../context";
 import type { Question } from "../types";
 
 const chapters = ["1", "2", "3", "4", "5", "6", "Chưa phân loại"];
-const types = [
-  { value: "single", label: "Trắc nghiệm một đáp án" },
-  { value: "essay", label: "Tự luận" },
-];
 const difficulties = ["nhận biết", "thông hiểu", "vận dụng", "vận dụng cao"];
 const statuses = [
   { value: "co_dap_an", label: "Có đáp án" },
@@ -25,7 +21,6 @@ export default function Bank() {
   const { questions } = useStore();
   const [query, setQuery] = useState(readDeepLink);
   const [chapter, setChapter] = useState("all");
-  const [type, setType] = useState("all");
   const [difficulty, setDifficulty] = useState("all");
   const [status, setStatus] = useState("all");
   const [onlyAnswered, setOnlyAnswered] = useState(false);
@@ -37,7 +32,6 @@ export default function Bank() {
     const q = query.trim().toLowerCase();
     return questions.filter((x) => {
       if (chapter !== "all" && x.chapter !== chapter) return false;
-      if (type !== "all" && x.type !== type) return false;
       if (difficulty !== "all" && x.difficulty !== difficulty) return false;
       if (status !== "all" && x.answerStatus !== status) return false;
       if (onlyAnswered && x.answer === null) return false;
@@ -49,7 +43,7 @@ export default function Bank() {
         x.source.name.toLowerCase().includes(q)
       );
     });
-  }, [questions, query, chapter, type, difficulty, status, onlyAnswered]);
+  }, [questions, query, chapter, difficulty, status, onlyAnswered]);
 
   const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
   const currentPage = Math.min(page, pages);
@@ -82,14 +76,7 @@ export default function Bank() {
               {chapters.map((c) => <option key={c} value={c}>{c === "Chưa phân loại" ? c : `Chương ${c}`}</option>)}
             </select>
           </label>
-          <label className="field">
-            <span>Dạng câu hỏi</span>
-            <select value={type} onChange={(e) => { setType(e.target.value); resetPage(); }}>
-              <option value="all">Tất cả</option>
-              {types.map((t) => <option key={t.value} value={t.value}>{t.label}</option>)}
-            </select>
-          </label>
-          <label className="field">
+<label className="field">
             <span>Mức độ</span>
             <select value={difficulty} onChange={(e) => { setDifficulty(e.target.value); resetPage(); }}>
               <option value="all">Tất cả</option>
@@ -109,7 +96,7 @@ export default function Bank() {
             <input type="checkbox" checked={onlyAnswered} onChange={(e) => { setOnlyAnswered(e.target.checked); resetPage(); }} />
             Chỉ câu có đáp án
           </label>
-          <button className="ghost-btn" onClick={() => { setQuery(""); setChapter("all"); setType("all"); setDifficulty("all"); setStatus("all"); setOnlyAnswered(false); setPage(1); }}>
+          <button className="ghost-btn" onClick={() => { setQuery(""); setChapter("all"); setDifficulty("all"); setStatus("all"); setOnlyAnswered(false); setPage(1); }}>
             Đặt lại bộ lọc
           </button>
           <span className="filter-count">{filtered.length} câu</span>
@@ -147,7 +134,7 @@ function QuestionRow({ q, expanded, onToggle }: { q: Question; expanded: boolean
         <div className="bank-main">
           <div className="bank-tags">
             <Badge tone="info">{q.chapterLabel}</Badge>
-            <Badge>{q.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
+            <Badge>Trắc nghiệm</Badge>
             <Badge>{q.difficulty}</Badge>
             {q.answer === null ? <Badge tone="warn">Chưa có đáp án</Badge> : q.answerStatus === "suy_luyen" ? <Badge tone="warn">Đáp án suy luận</Badge> : <Badge tone="good">Có đáp án gốc</Badge>}
           </div>
@@ -158,44 +145,19 @@ function QuestionRow({ q, expanded, onToggle }: { q: Question; expanded: boolean
       </button>
       {expanded && (
         <div className="bank-body">
-          {q.type === "essay" ? (
-            <div className="solution-box">
-              <h4>Lời giải / đáp án tham khảo</h4>
-              <p>{q.solution}</p>
-            </div>
-          ) : (
-            <>
-              <div className="option-list">
-                {q.options.map((o, i) => {
-                  const isAnswer = q.answer === i;
-                  return (
-                    <div key={i} className={`option-row ${isAnswer ? "correct" : ""}`}>
-                      <span className="option-letter">${String.fromCharCode(65 + i)}</span>
-                      <span>{o}</span>
-                      {isAnswer && <Badge tone={q.answerStatus === "suy_luyen" ? "warn" : "good"}>{q.answerStatus === "suy_luyen" ? "Đáp án suy luận" : "Đáp án gốc"}</Badge>}
-                    </div>
-                  );
-                })}
-              </div>
-              {q.explanation && (
-                <div className="explanation-box">
-                  <h4>Giải thích</h4>
-                  <p>{q.explanation}</p>
-                </div>
-              )}
-              {!q.explanation && q.answer !== null && (
-                <div className="muted-note">Nguồn chưa cung cấp giải thích cho câu này.</div>
-              )}
-              {q.answerStatus === "suy_luyen" && (
-                <div className="warning-box">Đáp án được tự giải từ kiến thức môn học, chưa có đáp án gốc xác nhận. Hãy đối chiếu giáo trình trước khi dùng làm đáp án ôn thi.</div>
-              )}
-              {q.answer === null && (
-                <div className="warning-box">
-                  Chưa có đáp án trong nguồn. Câu này được đánh dấu cần kiểm tra; không tự suy đoán khi ôn thi.
-                </div>
-              )}
-            </>
-          )}
+          <div className="option-list">
+            {q.options.map((o, i) => {
+              const isAnswer = q.answer === i;
+              return <div key={i} className={`option-row ${isAnswer ? "correct" : ""}`}>
+                <span className="option-letter">{String.fromCharCode(65 + i)}</span><span>{o}</span>
+                {isAnswer && <Badge tone={q.answerStatus === "suy_luyen" ? "warn" : "good"}>{q.answerStatus === "suy_luyen" ? "Đáp án suy luận" : "Đáp án gốc"}</Badge>}
+              </div>;
+            })}
+          </div>
+          {q.explanation && <div className="explanation-box"><h4>Giải thích</h4><p>{q.explanation}</p></div>}
+          {!q.explanation && q.answer !== null && <div className="muted-note">Nguồn chưa cung cấp giải thích cho câu này.</div>}
+          {q.answerStatus === "suy_luyen" && <div className="warning-box">Đáp án được tự giải từ kiến thức môn học, chưa có đáp án gốc xác nhận. Hãy đối chiếu giáo trình trước khi dùng làm đáp án ôn thi.</div>}
+          {q.answer === null && <div className="warning-box">Chưa có đáp án trong nguồn. Câu này được đánh dấu cần kiểm tra; không tự suy đoán khi ôn thi.</div>}
           <div className="bank-foot">
             <span>Nguồn: {q.source.name}</span>
             {q.source.url ? <a href={q.source.url} target="_blank" rel="noreferrer">Mở nguồn</a> : <span>Tr. {q.source.page ?? "—"}</span>}
