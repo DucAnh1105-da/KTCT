@@ -153,7 +153,7 @@ export default function Exam() {
 
         <Card className="quiz-card">
           <div className="quiz-tags">
-            <Badge tone="info">{current.question.type === "essay" ? "Tự luận" : "Trắc nghiệm"}</Badge>
+            <Badge tone="info">Trắc nghiệm</Badge>
             <Badge>{current.question.topic}</Badge>\n            {current.question.answerStatus === "suy_luyen" && <Badge tone="warn">Đáp án suy luận</Badge>}
           </div>
           <h2 className="quiz-question">{current.question.question}</h2>
