@@ -320,7 +320,7 @@ def main():
     questions = unique
 
     # ---------- loại bỏ toàn bộ câu hỏi thuộc chủ đề địa tô ----------
-    land_rent_pattern = re.compile(r"địa\\s*tô|dia\\s*to", re.IGNORECASE)
+    land_rent_pattern = re.compile(r"địa[ ]*tô|dia[ ]*to", re.IGNORECASE)
     questions = [q for q in questions if not land_rent_pattern.search(" ".join([q.get("question", ""), *(q.get("options") or []), q.get("explanation") or "", q.get("solution") or ""]))]
 
     # ---------- preserve manually reasoned answers ----------
