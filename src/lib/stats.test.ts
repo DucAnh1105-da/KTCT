@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import { strict as assert } from "node:assert";
-import type { AppState, Attempt } from "../types";
+import type { AppState, Attempt, Question } from "../types";
 import { chapterStats, isMasteredByPerformance, overallStats, questionPerformance } from "./stats";
 
 function stateWith(correct: number, wrong: number): AppState {
@@ -76,7 +76,7 @@ describe("latest-answer accuracy", () => {
       { id: "Q1", chapter: "1" },
       { id: "Q2", chapter: "1" },
       { id: "Q3", chapter: "1" },
-    ] as AppState extends never ? never : any;
+    ] as unknown as Question[];
     const chapter = chapterStats(state, questions)[0];
     assert.equal(chapter.total, 3);
     assert.equal(chapter.answered, 2);
