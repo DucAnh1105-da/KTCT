@@ -15,7 +15,9 @@ function attempt(id: string, correct: boolean): Attempt {
 describe("persistent question history", () => {
   it("keeps cumulative counts when the detailed attempt list is capped", () => {
     let state: AppState = { ...emptyState(), performance: { Q1: { correctCount: 10, wrongCount: 2, answeredCount: 12, lastWrong: 10, firstWrong: 1, lastCorrect: 12 } } };
+    const originalCorrectCount = state.performance?.Q1.correctCount;
     for (let i = 0; i < 205; i++) state = recordAttempt(state, attempt(`A${i}`, true));
+    assert.equal(originalCorrectCount, 10);
     assert.equal(state.attempts.length, 200);
     const history = questionPerformance(state).get("Q1");
     assert.equal(history?.correctCount, 215);
