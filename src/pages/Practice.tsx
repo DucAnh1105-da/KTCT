@@ -120,7 +120,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
   if (phase === "result" && attempt) {
     return (
       <div>
-        <PageHeader eyebrow="Kết quả" title="Bài luyện tập hoàn thành" subtitle={`${formatDateTime(attempt.finishedAt)} · ${formatDuration(attempt.meta.timeSec)}`} />
+        <PageHeader eyebrow={wrongReviewMode ? "Kết quả ôn tập" : "Kết quả"} title={wrongReviewMode ? "Hoàn thành bài ôn tập câu sai" : "Bài luyện tập hoàn thành"} subtitle={`${formatDateTime(attempt.finishedAt)} · ${formatDuration(attempt.meta.timeSec)}`} />
         <div className="result-grid">
           <Card className="result-main">
             <div className="result-score">
@@ -278,13 +278,15 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
           </div>
         </div>
 
+        {wrongReviewMode && <div className="muted-box">Chế độ này chỉ lấy câu đã sai từ 2 lần trở lên, chưa đạt tiêu chí nắm vững và có đáp án để chấm tự động. Câu được xếp theo số lần sai giảm dần.</div>}
+
         <div className="setup-options">
           <label className="check"><input type="checkbox" checked={shuffleQuestions} onChange={(e) => setShuffleQuestions(e.target.checked)} /> Trộn thứ tự câu hỏi</label>
           <label className="check"><input type="checkbox" checked={shuffleOptions} onChange={(e) => setShuffleOptions(e.target.checked)} /> Trộn phương án trả lời</label>
           <label className="check"><input type="checkbox" checked={immediate} onChange={(e) => setImmediate(e.target.checked)} /> Xem giải thích ngay sau khi trả lời</label>
         </div>
 
-        {dueQuestions.length > 0 && (
+        {!wrongReviewMode && dueQuestions.length > 0 && (
           <div className="setup-review">
             <div>
               <b>Ôn tập theo lịch</b>
