@@ -96,6 +96,8 @@ export interface QuestionHistory {
   lastWrong: number;
   firstWrong: number;
   lastCorrect: number | null;
+  lastAnsweredAt: number;
+  lastAnswerCorrect: boolean | null;
 }
 
 export interface AppState {
