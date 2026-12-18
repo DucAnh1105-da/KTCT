@@ -4,7 +4,7 @@ import { useStore } from "../context";
 import { buildSession, type BuildOptions } from "../lib/session";
 import { dueCards } from "../lib/spaced";
 import { attemptFromItems, summarizeAttempt } from "../lib/scoring";
-import { hasAnswer } from "../lib/stats";
+import { hasAnswer, questionPerformance } from "../lib/stats";
 import { recordAttempt } from "../lib/storage";
 import { formatDateTime, formatDuration } from "../lib/format";
 import type { Attempt, Question, SessionItem } from "../types";
@@ -13,6 +13,8 @@ const ALL = "all";
 
 export default function Practice() {
   const { state, setState, questions } = useStore();
+  const wrongReviewMode = typeof window !== "undefined" && new URLSearchParams(window.location.hash.split("?")[1] ?? "").get("source") === "wrong";
+  const performance = useMemo(() => questionPerformance(state), [state]);
   const [chapters, setChapters] = useState<string[]>([]);
   const [difficulties, setDifficulties] = useState<string[]>([]);
   const [count, setCount] = useState(20);
@@ -31,10 +33,19 @@ export default function Practice() {
     const filtered = questions.filter((q) => {
       if (chapters.length > 0 && !chapters.includes(q.chapter)) return false;
       if (difficulties.length > 0 && !difficulties.includes(q.difficulty)) return false;
+      if (wrongReviewMode) {
+        const stats = performance.get(q.id);
+        if (!stats || stats.wrongCount < 2 || stats.mastered || !hasAnswer(q)) return false;
+      }
       return true;
     });
+    if (wrongReviewMode) filtered.sort((a, b) => {
+      const pa = performance.get(a.id)!;
+      const pb = performance.get(b.id)!;
+      return pb.wrongCount - pa.wrongCount || pa.correctCount - pb.correctCount;
+    });
     return filtered;
-  }, [questions, chapters, difficulties]);
+  }, [questions, chapters, difficulties, wrongReviewMode, performance]);
 
   const toggle = (arr: string[], set: (v: string[]) => void, value: string) => {
     set(arr.includes(value) ? arr.filter((x) => x !== value) : [...arr, value]);
@@ -46,9 +57,9 @@ export default function Practice() {
       chapters, types: [], difficulties,
       answeredOnly: false,
       count: count > 0 ? Math.min(count, pool.length) : 0,
-      shuffleQuestions, shuffleOptions,
+      shuffleQuestions: wrongReviewMode ? false : shuffleQuestions, shuffleOptions,
     };
-    const items = buildSession(questions, opts);
+    const items = buildSession(pool, opts);
     if (items.length === 0) return;
     setConfig(opts);
     setSession(items);
@@ -109,7 +120,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
   if (phase === "result" && attempt) {
     return (
       <div>
-        <PageHeader eyebrow="Kết quả" title="Bài luyện tập hoàn thành" subtitle={`${formatDateTime(attempt.finishedAt)} · ${formatDuration(attempt.meta.timeSec)}`} />
+        <PageHeader eyebrow={wrongReviewMode ? "Kết quả ôn tập" : "Kết quả"} title={wrongReviewMode ? "Hoàn thành bài ôn tập câu sai" : "Bài luyện tập hoàn thành"} subtitle={`${formatDateTime(attempt.finishedAt)} · ${formatDuration(attempt.meta.timeSec)}`} />
         <div className="result-grid">
           <Card className="result-main">
             <div className="result-score">
@@ -231,9 +242,9 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
   return (
     <div>
       <PageHeader
-        eyebrow="Luyện tập"
-        title="Tạo bài luyện tập"
-        subtitle={`${pool.length.toLocaleString("vi-VN")} câu phù hợp với bộ lọc. Chọn chương, mức độ và số lượng; hệ thống sẽ trộn thứ tự và (tuỳ chọn) phương án.`}
+        eyebrow={wrongReviewMode ? "Ôn tập có trọng tâm" : "Luyện tập"}
+        title={wrongReviewMode ? "Ôn tập câu sai nhiều lần" : "Tạo bài luyện tập"}
+        subtitle={wrongReviewMode ? `${pool.length} câu sai ít nhất 2 lần, chưa đạt tiêu chí nắm vững. Câu được ưu tiên theo số lần sai nhiều nhất.` : `${pool.length.toLocaleString("vi-VN")} câu phù hợp với bộ lọc. Chọn chương, mức độ và số lượng; hệ thống sẽ trộn thứ tự và (tuỳ chọn) phương án.`}
       />
       <Card>
         <div className="setup-grid">
@@ -267,13 +278,15 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
           </div>
         </div>
 
+        {wrongReviewMode && <div className="muted-box">Chế độ này chỉ lấy câu đã sai từ 2 lần trở lên, chưa đạt tiêu chí nắm vững và có đáp án để chấm tự động. Câu được xếp theo số lần sai giảm dần.</div>}
+
         <div className="setup-options">
           <label className="check"><input type="checkbox" checked={shuffleQuestions} onChange={(e) => setShuffleQuestions(e.target.checked)} /> Trộn thứ tự câu hỏi</label>
           <label className="check"><input type="checkbox" checked={shuffleOptions} onChange={(e) => setShuffleOptions(e.target.checked)} /> Trộn phương án trả lời</label>
           <label className="check"><input type="checkbox" checked={immediate} onChange={(e) => setImmediate(e.target.checked)} /> Xem giải thích ngay sau khi trả lời</label>
         </div>
 
-        {dueQuestions.length > 0 && (
+        {!wrongReviewMode && dueQuestions.length > 0 && (
           <div className="setup-review">
             <div>
               <b>Ôn tập theo lịch</b>
@@ -285,7 +298,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
 
         <div className="setup-start">
           <span className="muted-note">{pool.length} câu khả dụng · {questions.filter(hasAnswer).length} câu có đáp án/giải quyết</span>
-          <button className="primary-btn big" disabled={pool.length === 0} onClick={start}>Bắt đầu luyện tập</button>
+          <button className="primary-btn big" disabled={pool.length === 0} onClick={start}>{wrongReviewMode ? "Bắt đầu ôn tập câu sai" : "Bắt đầu luyện tập"}</button>
         </div>
       </Card>
     </div>

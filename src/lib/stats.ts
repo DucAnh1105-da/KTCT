@@ -1,43 +1,70 @@
-import type { Attempt, AppState, Question } from "../types";
+import type { AppState, Question } from "../types";
 
-export interface WrongEntry {
+export interface QuestionPerformance {
   questionId: string;
+  correctCount: number;
   wrongCount: number;
+  answeredCount: number;
   lastWrong: number;
   firstWrong: number;
   lastCorrect: number | null;
+  mastered: boolean;
+}
+
+export const MASTERY_CORRECT_RATIO = 5;
+export const MASTERY_MIN_ANSWERS = 5;
+
+export function isMasteredByPerformance(correctCount: number, wrongCount: number, answeredCount: number): boolean {
+  return answeredCount >= MASTERY_MIN_ANSWERS
+    && correctCount > 0
+    && correctCount >= wrongCount * MASTERY_CORRECT_RATIO;
+}
+
+export function questionPerformance(state: AppState): Map<string, QuestionPerformance> {
+  const map = new Map<string, QuestionPerformance>();
+  for (const attempt of state.attempts) {
+    for (const item of attempt.items) {
+      if (item.correct !== true && item.correct !== false) continue;
+      const current = map.get(item.questionId) ?? {
+        questionId: item.questionId,
+        correctCount: 0,
+        wrongCount: 0,
+        answeredCount: 0,
+        lastWrong: 0,
+        firstWrong: 0,
+        lastCorrect: null,
+        mastered: false,
+      };
+      current.answeredCount += 1;
+      if (item.correct) {
+        current.correctCount += 1;
+        current.lastCorrect = Math.max(current.lastCorrect ?? 0, attempt.finishedAt);
+      } else {
+        current.wrongCount += 1;
+        current.lastWrong = Math.max(current.lastWrong, attempt.finishedAt);
+        current.firstWrong = current.firstWrong === 0
+          ? attempt.finishedAt
+          : Math.min(current.firstWrong, attempt.finishedAt);
+      }
+      map.set(item.questionId, current);
+    }
+  }
+  for (const value of map.values()) {
+    value.mastered = isMasteredByPerformance(value.correctCount, value.wrongCount, value.answeredCount);
+  }
+  return map;
+}
+
+export interface WrongEntry extends QuestionPerformance {}
+
+export function buildWrongEntries(state: AppState): Map<string, WrongEntry> {
+  return new Map(
+    [...questionPerformance(state)].filter(([, value]) => value.wrongCount > 0),
+  );
 }
 
 export function hasAnswer(q: Question): boolean {
   return q.answer !== null;
-}
-
-export function buildWrongEntries(state: AppState): Map<string, WrongEntry> {
-  const map = new Map<string, WrongEntry>();
-  for (const a of state.attempts) {
-    for (const it of a.items) {
-      if (it.correct === false) {
-        const prev = map.get(it.questionId);
-        if (prev) {
-          prev.wrongCount += 1;
-          prev.lastWrong = a.finishedAt;
-          if (prev.firstWrong === 0) prev.firstWrong = a.finishedAt;
-        } else {
-          map.set(it.questionId, {
-            questionId: it.questionId,
-            wrongCount: 1,
-            lastWrong: a.finishedAt,
-            firstWrong: a.finishedAt,
-            lastCorrect: null,
-          });
-        }
-      } else if (it.correct === true) {
-        const prev = map.get(it.questionId);
-        if (prev) prev.lastCorrect = a.finishedAt;
-      }
-    }
-  }
-  return map;
 }
 
 export interface ChapterStat {
