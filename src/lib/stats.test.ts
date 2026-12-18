@@ -1,7 +1,7 @@
 import { describe, it } from "node:test";
 import { strict as assert } from "node:assert";
-import type { AppState, Attempt } from "../types";
-import { isMasteredByPerformance, questionPerformance } from "./stats";
+import type { AppState, Attempt, Question } from "../types";
+import { chapterStats, isMasteredByPerformance, overallStats, questionPerformance } from "./stats";
 
 function stateWith(correct: number, wrong: number): AppState {
   const items: Attempt["items"] = [
@@ -14,6 +14,14 @@ function stateWith(correct: number, wrong: number): AppState {
       items: [item], meta: { chapters: [], types: ["single"], count: 1, timeSec: 1, shuffleOptions: false },
     })),
     cards: {}, mastered: [], settings: { dark: false, immediateFeedback: true },
+  };
+}
+
+function answerAttempt(id: string, finishedAt: number, questionId: string, correct: boolean): Attempt {
+  return {
+    id, mode: "practice", startedAt: finishedAt - 1000, finishedAt,
+    items: [{ questionId, selectedIndex: correct ? 0 : 1, correctIndex: 0, correct, selfCorrect: null, flagged: false }],
+    meta: { chapters: [], types: ["single"], count: 1, timeSec: 1, shuffleOptions: false },
   };
 }
 
@@ -35,5 +43,45 @@ describe("mastery criteria", () => {
     assert.equal(result?.wrongCount, 2);
     assert.equal(result?.answeredCount, 12);
     assert.equal(result?.mastered, true);
+  });
+});
+
+describe("latest-answer accuracy", () => {
+  it("counts only the most recent graded result for each question", () => {
+    const state: AppState = {
+      ...stateWith(0, 0),
+      attempts: [
+        answerAttempt("new-q1", 4000, "Q1", true),
+        answerAttempt("old-q1", 3000, "Q1", false),
+        answerAttempt("q2", 2000, "Q2", false),
+      ],
+    };
+    const overall = overallStats(state);
+    assert.equal(overall.answeredItems, 2);
+    assert.equal(overall.correct, 1);
+    assert.equal(overall.wrong, 1);
+    assert.equal(overall.accuracy, 50);
+  });
+
+  it("uses the latest result in chapter accuracy and excludes unanswered questions", () => {
+    const state: AppState = {
+      ...stateWith(0, 0),
+      attempts: [
+        answerAttempt("new", 4000, "Q1", true),
+        answerAttempt("old", 3000, "Q1", false),
+        answerAttempt("other", 2000, "Q2", false),
+      ],
+    };
+    const questions = [
+      { id: "Q1", chapter: "1" },
+      { id: "Q2", chapter: "1" },
+      { id: "Q3", chapter: "1" },
+    ] as unknown as Question[];
+    const chapter = chapterStats(state, questions)[0];
+    assert.equal(chapter.total, 3);
+    assert.equal(chapter.answered, 2);
+    assert.equal(chapter.correct, 1);
+    assert.equal(chapter.wrong, 1);
+    assert.equal(chapter.accuracy, 50);
   });
 });
