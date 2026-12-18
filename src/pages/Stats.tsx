@@ -54,9 +54,9 @@ export default function Stats() {
 
       <div className="stat-grid">
         <Card className="stat-card">
-          <div className="stat-label">Tỷ lệ đúng</div>
+          <div className="stat-label">Tỷ lệ đúng (kết quả gần nhất)</div>
           <div className="stat-value">{percent(overall.accuracy)}</div>
-          <div className="stat-hint">{overall.correct} đúng / {overall.answeredItems} đã trả lời</div>
+          <div className="stat-hint">{overall.correct} đúng / {overall.answeredItems} câu có kết quả gần nhất</div>
         </Card>
         <Card className="stat-card">
           <div className="stat-label">Số lượt làm</div>
@@ -83,7 +83,7 @@ export default function Stats() {
               <div key={c.chapter} className="chapter-row">
                 <div className="chapter-top"><span>Chương {c.chapter}</span><span>{c.answered}/{c.total}</span></div>
                 <Progress value={c.answered} max={c.total} />
-                <div className="chapter-sub">Đúng: {c.correct} · Sai: {c.wrong} · Tỷ lệ: {percent(c.accuracy)}</div>
+                <div className="chapter-sub">Đúng gần nhất: {c.correct} · Sai gần nhất: {c.wrong} · Tỷ lệ: {percent(c.accuracy)}</div>
               </div>
             ))}
           </div>
