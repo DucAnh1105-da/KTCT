@@ -14,7 +14,7 @@ const NAV = [
 const MOBILE_NAV = ["dashboard", "theory", "bank", "practice", "exam"];
 
 function routeFromHash(): string {
-  const h = window.location.hash.replace(/^#\/?/, "");
+  const h = window.location.hash.replace(/^#\/?/, "").split("?")[0];
   return NAV.some((n) => n.hash === h) ? h : "dashboard";
 }
 
