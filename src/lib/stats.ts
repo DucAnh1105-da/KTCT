@@ -22,7 +22,11 @@ export function isMasteredByPerformance(correctCount: number, wrongCount: number
 
 export function questionPerformance(state: AppState): Map<string, QuestionPerformance> {
   const map = new Map<string, QuestionPerformance>();
-  for (const attempt of state.attempts) {
+  if (state.performance) {
+    for (const [questionId, history] of Object.entries(state.performance)) {
+      map.set(questionId, { questionId, ...history, mastered: false });
+    }
+  } else for (const attempt of state.attempts) {
     for (const item of attempt.items) {
       if (item.correct !== true && item.correct !== false) continue;
       const current = map.get(item.questionId) ?? {
