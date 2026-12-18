@@ -29,10 +29,25 @@ export default function Dashboard() {
       <div className="stat-grid">
         <StatCard label="Tổng câu hỏi" value={questions.length.toLocaleString("vi-VN")} hint="Chỉ gồm câu hỏi trắc nghiệm" />
         <StatCard label="Câu đã có kết quả" value={overall.answeredItems.toLocaleString("vi-VN")} hint={`${overall.attempts} lượt làm · tính kết quả gần nhất`} />
-        <StatCard label="Tỷ lệ đúng" value={percent(overall.accuracy)} tone={overall.accuracy !== null && overall.accuracy >= 70 ? "good" : overall.accuracy !== null && overall.accuracy < 50 ? "bad" : "neutral"} hint="Theo kết quả gần nhất của từng câu" />
+        <StatCard label="Tỷ lệ đúng (kết quả gần nhất)" value={percent(overall.accuracy)} tone={overall.accuracy !== null && overall.accuracy >= 70 ? "good" : overall.accuracy !== null && overall.accuracy < 50 ? "bad" : "neutral"} hint="Theo kết quả gần nhất của từng câu" />
         <StatCard label="Cần ôn lại" value={due} hint="Câu hết hạn hoặc từng sai" tone={due > 0 ? "warn" : "good"} />
         <StatCard label="Ngân hàng câu sai" value={wrong.size} hint="Ưu tiên câu sai nhiều lần" tone="bad" />
       </div>
+
+      <Card>
+        <div className="card-head">
+          <h2>Cách tính tỷ lệ đúng</h2>
+          <Badge tone="info">Theo từng câu hỏi</Badge>
+        </div>
+        <p className="muted-note">Mỗi câu chỉ được tính một lần, dựa trên kết quả trả lời gần nhất. Nếu bạn làm lại câu đó, kết quả mới sẽ thay thế kết quả cũ trong thống kê.</p>
+        <div className="stat-grid">
+          <StatCard label="Đúng gần nhất" value={overall.correct.toLocaleString("vi-VN")} hint="Số câu có kết quả gần nhất là đúng" tone="good" />
+          <StatCard label="Sai gần nhất" value={overall.wrong.toLocaleString("vi-VN")} hint="Số câu có kết quả gần nhất là sai" tone="bad" />
+          <StatCard label="Đã có kết quả" value={overall.answeredItems.toLocaleString("vi-VN")} hint="Đúng gần nhất + Sai gần nhất" />
+          <StatCard label="Tỷ lệ đúng" value={percent(overall.accuracy)} hint="Đúng gần nhất ÷ Đã có kết quả × 100%" />
+        </div>
+        <div className="notice">Công thức: <strong>{overall.correct} ÷ {overall.answeredItems} × 100% = {percent(overall.accuracy)}</strong>. Câu chưa trả lời không được tính.</div>
+      </Card>
 
       <div className="grid-2">
         <Card>
