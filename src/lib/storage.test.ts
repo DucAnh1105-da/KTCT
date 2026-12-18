@@ -24,7 +24,7 @@ describe("persistent question history", () => {
   });
 
   it("rebuilds cumulative counters when importing an older backup", () => {
-    const oldState = { ...emptyState(), attempts: [attempt("A1", true), attempt("A2", false)] };
+    const oldState = { ...emptyState(), performance: undefined, attempts: [attempt("A1", true), attempt("A2", false)] };
     const imported = parseImport(JSON.stringify({ state: oldState }));
     assert.equal(imported?.performance?.Q1.correctCount, 1);
     assert.equal(imported?.performance?.Q1.wrongCount, 1);
