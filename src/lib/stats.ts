@@ -1,4 +1,4 @@
-import type { Attempt, AppState, Question } from "../types";
+import type { AppState, Question } from "../types";
 
 export interface QuestionPerformance {
   questionId: string;
