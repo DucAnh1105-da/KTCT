@@ -28,8 +28,8 @@ export default function Dashboard() {
 
       <div className="stat-grid">
         <StatCard label="Tổng câu hỏi" value={questions.length.toLocaleString("vi-VN")} hint="Chỉ gồm câu hỏi trắc nghiệm" />
-        <StatCard label="Đã làm" value={overall.answeredItems.toLocaleString("vi-VN")} hint={`${overall.attempts} lượt làm`} />
-        <StatCard label="Tỷ lệ đúng" value={percent(overall.accuracy)} tone={overall.accuracy !== null && overall.accuracy >= 70 ? "good" : overall.accuracy !== null && overall.accuracy < 50 ? "bad" : "neutral"} hint="Theo số câu đã trả lời có đáp án" />
+        <StatCard label="Câu đã có kết quả" value={overall.answeredItems.toLocaleString("vi-VN")} hint={`${overall.attempts} lượt làm · tính kết quả gần nhất`} />
+        <StatCard label="Tỷ lệ đúng" value={percent(overall.accuracy)} tone={overall.accuracy !== null && overall.accuracy >= 70 ? "good" : overall.accuracy !== null && overall.accuracy < 50 ? "bad" : "neutral"} hint="Theo kết quả gần nhất của từng câu" />
         <StatCard label="Cần ôn lại" value={due} hint="Câu hết hạn hoặc từng sai" tone={due > 0 ? "warn" : "good"} />
         <StatCard label="Ngân hàng câu sai" value={wrong.size} hint="Ưu tiên câu sai nhiều lần" tone="bad" />
       </div>
