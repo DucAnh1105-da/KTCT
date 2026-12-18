@@ -281,7 +281,7 @@ const qmap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]
         {wrongReviewMode && <div className="muted-box">Chế độ này chỉ lấy câu đã sai từ 2 lần trở lên, chưa đạt tiêu chí nắm vững và có đáp án để chấm tự động. Câu được xếp theo số lần sai giảm dần.</div>}
 
         <div className="setup-options">
-          <label className="check"><input type="checkbox" checked={shuffleQuestions} onChange={(e) => setShuffleQuestions(e.target.checked)} /> Trộn thứ tự câu hỏi</label>
+          {!wrongReviewMode ? <label className="check"><input type="checkbox" checked={shuffleQuestions} onChange={(e) => setShuffleQuestions(e.target.checked)} /> Trộn thứ tự câu hỏi</label> : <span className="muted-note">Thứ tự ưu tiên theo số lần sai</span>}
           <label className="check"><input type="checkbox" checked={shuffleOptions} onChange={(e) => setShuffleOptions(e.target.checked)} /> Trộn phương án trả lời</label>
           <label className="check"><input type="checkbox" checked={immediate} onChange={(e) => setImmediate(e.target.checked)} /> Xem giải thích ngay sau khi trả lời</label>
         </div>
