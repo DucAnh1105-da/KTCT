@@ -89,8 +89,18 @@ export interface CardState {
   due: number | null;
 }
 
+export interface QuestionHistory {
+  correctCount: number;
+  wrongCount: number;
+  answeredCount: number;
+  lastWrong: number;
+  firstWrong: number;
+  lastCorrect: number | null;
+}
+
 export interface AppState {
   attempts: Attempt[];
+  performance?: Record<string, QuestionHistory>;
   cards: Record<string, CardState>;
   mastered: string[];
   settings: {
