@@ -49,7 +49,10 @@ export function saveState(state: AppState): void {
 
 export function recordAttempt(state: AppState, attempt: Attempt): AppState {
   const attempts = [attempt, ...state.attempts].slice(0, 200);
-  const performance: Record<string, QuestionHistory> = { ...(state.performance ?? buildQuestionHistory(state.attempts)) };
+  const previousPerformance = state.performance ?? buildQuestionHistory(state.attempts);
+  const performance: Record<string, QuestionHistory> = Object.fromEntries(
+    Object.entries(previousPerformance).map(([id, history]) => [id, { ...history }]),
+  );
   for (const item of attempt.items) {
     if (item.correct !== true && item.correct !== false) continue;
     const current = performance[item.questionId] ?? { correctCount: 0, wrongCount: 0, answeredCount: 0, lastWrong: 0, firstWrong: 0, lastCorrect: null };
