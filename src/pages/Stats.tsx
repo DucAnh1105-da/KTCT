@@ -75,6 +75,37 @@ export default function Stats() {
         </Card>
       </div>
 
+      <Card>
+        <div className="card-head">
+          <h2>Cách tính tỷ lệ đúng</h2>
+          <Badge tone="info">Theo từng câu hỏi</Badge>
+        </div>
+        <p className="muted-note">Hệ thống lấy kết quả trả lời gần nhất của mỗi câu. Một câu chỉ đóng góp một lần vào thống kê; khi làm lại, kết quả mới thay thế kết quả cũ.</p>
+        <div className="stat-grid">
+          <Card className="stat-card">
+            <div className="stat-label">Đúng gần nhất</div>
+            <div className="stat-value">{overall.correct.toLocaleString("vi-VN")}</div>
+            <div className="stat-hint">Câu có kết quả mới nhất là đúng</div>
+          </Card>
+          <Card className="stat-card">
+            <div className="stat-label">Sai gần nhất</div>
+            <div className="stat-value">{overall.wrong.toLocaleString("vi-VN")}</div>
+            <div className="stat-hint">Câu có kết quả mới nhất là sai</div>
+          </Card>
+          <Card className="stat-card">
+            <div className="stat-label">Đã có kết quả</div>
+            <div className="stat-value">{overall.answeredItems.toLocaleString("vi-VN")}</div>
+            <div className="stat-hint">Đúng gần nhất + Sai gần nhất</div>
+          </Card>
+          <Card className="stat-card">
+            <div className="stat-label">Công thức hiện tại</div>
+            <div className="stat-value">{percent(overall.accuracy)}</div>
+            <div className="stat-hint">{overall.correct} ÷ {overall.answeredItems} × 100%</div>
+          </Card>
+        </div>
+        <div className="notice">Ví dụ: nếu một câu từng sai nhưng lần làm gần nhất trả lời đúng, câu đó được tính là 1 câu đúng, không tính thêm 1 lượt sai cũ. Câu chưa trả lời được loại khỏi mẫu số.</div>
+      </Card>
+
       <div className="grid-2">
         <Card>
           <div className="card-head"><h2>Tiến độ theo chương</h2><Badge>{chapters.length} chương</Badge></div>
