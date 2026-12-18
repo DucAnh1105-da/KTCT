@@ -12,7 +12,10 @@ function buildQuestionHistory(attempts: Attempt[]): Record<string, QuestionHisto
   for (const attempt of attempts) {
     for (const item of attempt.items) {
       if (item.correct !== true && item.correct !== false) continue;
-      const current = history[item.questionId] ?? { correctCount: 0, wrongCount: 0, answeredCount: 0, lastWrong: 0, firstWrong: 0, lastCorrect: null };
+      const current = history[item.questionId] ?? {
+        correctCount: 0, wrongCount: 0, answeredCount: 0, lastWrong: 0,
+        firstWrong: 0, lastCorrect: null, lastAnsweredAt: 0, lastAnswerCorrect: null,
+      };
       current.answeredCount += 1;
       if (item.correct) {
         current.correctCount += 1;
@@ -22,10 +25,45 @@ function buildQuestionHistory(attempts: Attempt[]): Record<string, QuestionHisto
         current.lastWrong = Math.max(current.lastWrong, attempt.finishedAt);
         current.firstWrong = current.firstWrong === 0 ? attempt.finishedAt : Math.min(current.firstWrong, attempt.finishedAt);
       }
+      // Attempts are stored newest-first, so the first graded answer is the latest one.
+      if (current.lastAnsweredAt === 0) {
+        current.lastAnsweredAt = attempt.finishedAt;
+        current.lastAnswerCorrect = item.correct;
+      }
       history[item.questionId] = current;
     }
   }
   return history;
+}
+
+function normalizePerformance(
+  saved: Record<string, QuestionHistory> | undefined,
+  attempts: Attempt[],
+): Record<string, QuestionHistory> {
+  const rebuilt = buildQuestionHistory(attempts);
+  const result: Record<string, QuestionHistory> = {};
+  for (const [id, value] of Object.entries(saved ?? {})) {
+    const latestFromTimestamps = (value.lastCorrect ?? 0) > value.lastWrong
+      ? true
+      : value.lastWrong > (value.lastCorrect ?? 0)
+        ? false
+        : null;
+    result[id] = {
+      ...value,
+      lastAnsweredAt: value.lastAnsweredAt ?? Math.max(value.lastCorrect ?? 0, value.lastWrong),
+      lastAnswerCorrect: value.lastAnswerCorrect ?? latestFromTimestamps,
+    };
+  }
+  for (const [id, latest] of Object.entries(rebuilt)) {
+    const current = result[id];
+    if (!current) {
+      result[id] = latest;
+    } else if (latest.lastAnsweredAt > current.lastAnsweredAt || current.lastAnswerCorrect === null) {
+      current.lastAnsweredAt = latest.lastAnsweredAt;
+      current.lastAnswerCorrect = latest.lastAnswerCorrect;
+    }
+  }
+  return result;
 }
 
 export function loadState(): AppState {
@@ -33,7 +71,12 @@ export function loadState(): AppState {
     const raw = localStorage.getItem(KEY);
     if (!raw) return emptyState();
     const parsed = JSON.parse(raw) as AppState;
-    return { ...emptyState(), ...parsed, performance: parsed.performance ?? buildQuestionHistory(parsed.attempts ?? []), settings: { ...emptyState().settings, ...parsed.settings } };
+    return {
+      ...emptyState(),
+      ...parsed,
+      performance: normalizePerformance(parsed.performance, parsed.attempts ?? []),
+      settings: { ...emptyState().settings, ...parsed.settings },
+    };
   } catch {
     return emptyState();
   }
@@ -55,7 +98,10 @@ export function recordAttempt(state: AppState, attempt: Attempt): AppState {
   );
   for (const item of attempt.items) {
     if (item.correct !== true && item.correct !== false) continue;
-    const current = performance[item.questionId] ?? { correctCount: 0, wrongCount: 0, answeredCount: 0, lastWrong: 0, firstWrong: 0, lastCorrect: null };
+    const current = performance[item.questionId] ?? {
+      correctCount: 0, wrongCount: 0, answeredCount: 0, lastWrong: 0,
+      firstWrong: 0, lastCorrect: null, lastAnsweredAt: 0, lastAnswerCorrect: null,
+    };
     current.answeredCount += 1;
     if (item.correct) {
       current.correctCount += 1;
@@ -65,6 +111,8 @@ export function recordAttempt(state: AppState, attempt: Attempt): AppState {
       current.lastWrong = Math.max(current.lastWrong, attempt.finishedAt);
       current.firstWrong = current.firstWrong === 0 ? attempt.finishedAt : Math.min(current.firstWrong, attempt.finishedAt);
     }
+    current.lastAnsweredAt = attempt.finishedAt;
+    current.lastAnswerCorrect = item.correct;
     performance[item.questionId] = current;
   }
   const cards: Record<string, CardState> = { ...state.cards };
@@ -95,7 +143,12 @@ export function parseImport(raw: string): AppState | null {
     const obj = JSON.parse(raw) as { state?: AppState } | AppState;
     const state = ("state" in obj ? obj.state : obj) as AppState;
     if (!state || !Array.isArray(state.attempts)) return null;
-    return { ...emptyState(), ...state, performance: state.performance ?? buildQuestionHistory(state.attempts ?? []), settings: { ...emptyState().settings, ...state.settings } };
+    return {
+      ...emptyState(),
+      ...state,
+      performance: normalizePerformance(state.performance, state.attempts ?? []),
+      settings: { ...emptyState().settings, ...state.settings },
+    };
   } catch {
     return null;
   }
