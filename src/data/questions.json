@@ -20448,15 +20448,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Quy luật giá trị yêu cầu việc sản xuất và trao đổi hàng hóa phải dựa trên cơ sở nào?",
+   "question": "Quy luật giá trị yêu cầu những nguyên tắc nào trong sản xuất và trao đổi hàng hóa?",
    "options": [
-    "Hao phí lao động xã hội cần thiết.",
-    "Giá cả của mọi hàng hóa luôn bằng đúng giá trị của chúng.",
-    "Cung và cầu về hàng hóa luôn phải cân bằng trong mọi thời điểm.",
-    "Hao phí lao động cá biệt của từng người sản xuất."
+    "Trong sản xuất, hao phí lao động cá biệt phải phù hợp với hao phí lao động xã hội cần thiết; trong trao đổi, thực hiện theo nguyên tắc ngang giá.",
+    "Giá cả của mọi hàng hóa luôn cố định và luôn bằng đúng giá trị của chúng.",
+    "Cung và cầu về mọi hàng hóa phải luôn cân bằng trong mọi thời điểm.",
+    "Lượng giá trị hàng hóa do hao phí lao động cá biệt của từng người sản xuất quyết định."
    ],
    "answer": 0,
-   "explanation": "Quy luật giá trị yêu cầu sản xuất và trao đổi hàng hóa dựa trên hao phí lao động xã hội cần thiết. Trong trao đổi, nguyên tắc là ngang giá. Giá cả thị trường có thể cao hơn hoặc thấp hơn giá trị do tác động của cung – cầu, vì vậy không phải lúc nào giá cả cũng bằng đúng giá trị; cung và cầu cũng không nhất thiết luôn cân bằng.",
+   "explanation": "Quy luật giá trị có hai yêu cầu cơ bản: (1) Trong sản xuất, hao phí lao động cá biệt phải phù hợp với hao phí lao động xã hội cần thiết; người sản xuất muốn có lợi thế phải giảm hao phí lao động cá biệt xuống thấp hơn mức xã hội. (2) Trong trao đổi, hàng hóa được trao đổi theo nguyên tắc ngang giá, dựa trên giá trị xã hội. Giá cả thị trường có thể lên xuống quanh giá trị dưới tác động của cung – cầu, nên không phải lúc nào giá cả cũng bằng đúng giá trị; cung và cầu cũng không nhất thiết luôn cân bằng.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
