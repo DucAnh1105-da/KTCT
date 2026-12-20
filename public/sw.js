@@ -1,4 +1,4 @@
-const CACHE = "ktct-shell-v4";
+const CACHE = "ktct-shell-v5";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon.svg"];
 
 self.addEventListener("install", (event) => {
@@ -19,21 +19,20 @@ self.addEventListener("activate", (event) => {
   );
 });
 
-// Network-first prevents stable asset URLs (for example assets/app.js) from
-// remaining stale after a GitHub Pages deployment. Cached responses are kept
-// only as an offline fallback.
+// Always revalidate same-origin app files against GitHub Pages. Only use the
+// Cache Storage copy when the network is unavailable.
 self.addEventListener("fetch", (event) => {
   const request = event.request;
-  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin) return;
 
+  const networkRequest = new Request(request, { cache: "no-store" });
   event.respondWith(
-    fetch(request)
+    fetch(networkRequest)
       .then((response) => {
         if (response.ok) {
           const copy = response.clone();
-          event.waitUntil(
-            caches.open(CACHE).then((cache) => cache.put(request, copy))
-          );
+          event.waitUntil(caches.open(CACHE).then((cache) => cache.put(request, copy)));
         }
         return response;
       })
