@@ -20112,15 +20112,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Lượng giá trị xã hội của hàng hóa là do: trường quyết định",
+   "question": "Lượng giá trị xã hội của hàng hóa do yếu tố nào quyết định?",
    "options": [
-    "Hao phí lao động cá biệt của người sản xuất ra hàng hoá đó quyết định",
-    "Hao phí lao động trung bình trong xã hội quyết định",
-    "Hao phí lao động của những người sản xuất giỏi nhất quyết định",
-    "Hao phí lao động của những người cung cấp nhiều hàng hóa đó nhất trên thị"
+    "Hao phí lao động cá biệt của người sản xuất ra hàng hóa đó.",
+    "Hao phí lao động trung bình trong xã hội (thời gian lao động xã hội cần thiết).",
+    "Hao phí lao động của những người sản xuất giỏi nhất.",
+    "Hao phí lao động của những người cung cấp nhiều hàng hóa đó nhất trên thị trường."
    ],
-   "answer": 3,
-   "explanation": "Năng suất lao động thay đổi làm thay đổi giá trị đơn vị hàng hóa; năng suất tăng thì giá trị đơn vị giảm.",
+   "answer": 1,
+   "explanation": "Lượng giá trị xã hội của hàng hóa được quyết định bởi thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó trong những điều kiện sản xuất bình thường của xã hội, với trình độ thành thạo và cường độ lao động trung bình. Vì vậy, không căn cứ vào hao phí lao động cá biệt của riêng một người sản xuất, người giỏi nhất hay người cung cấp nhiều hàng hóa nhất.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
