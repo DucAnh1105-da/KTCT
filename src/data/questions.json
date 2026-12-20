@@ -20448,15 +20448,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Qui luật giá trị yêu cầu:",
+   "question": "Quy luật giá trị yêu cầu việc sản xuất và trao đổi hàng hóa phải dựa trên cơ sở nào?",
    "options": [
-    "Việc sản xuất hàng hoá phải dựa trên cơ sở giá trị xã hội của hàng hóa",
-    "Việc trao đổi hàng hoá phải dựa trên cơ sở giá trị xã hội của hàng hóa",
-    "Giá cả phải ngang bằng với giá trị của hàng hóa",
-    "Cung, cầu về hàng hóa phải cân đối"
+    "Hao phí lao động xã hội cần thiết.",
+    "Giá cả của mọi hàng hóa luôn bằng đúng giá trị của chúng.",
+    "Cung và cầu về hàng hóa luôn phải cân bằng trong mọi thời điểm.",
+    "Hao phí lao động cá biệt của từng người sản xuất."
    ],
-   "answer": 2,
-   "explanation": "Sự tước đoạt người sản xuất nhỏ (tích lũy nguyên thủy tư bản) là nhân tố trực tiếp tạo ra hai cực: tư bản và người lao động làm thuê.",
+   "answer": 0,
+   "explanation": "Quy luật giá trị yêu cầu sản xuất và trao đổi hàng hóa dựa trên hao phí lao động xã hội cần thiết. Trong trao đổi, nguyên tắc là ngang giá. Giá cả thị trường có thể cao hơn hoặc thấp hơn giá trị do tác động của cung – cầu, vì vậy không phải lúc nào giá cả cũng bằng đúng giá trị; cung và cầu cũng không nhất thiết luôn cân bằng.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
