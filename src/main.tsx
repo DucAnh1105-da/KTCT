@@ -7,7 +7,7 @@ import "./styles.css";
 // discover the updated worker instead of waiting for the periodic SW check.
 if ("serviceWorker" in navigator && import.meta.env.PROD) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js?v=4", { updateViaCache: "none" })
+    navigator.serviceWorker.register("./sw.js?v=5", { updateViaCache: "none" })
       .then((registration) => registration.update())
       .catch((error) => {
         console.error("Không thể cập nhật offline cache:", error);
