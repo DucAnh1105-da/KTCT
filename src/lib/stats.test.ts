@@ -26,22 +26,23 @@ function answerAttempt(id: string, finishedAt: number, questionId: string, corre
 }
 
 describe("mastery criteria", () => {
-  it("requires at least five graded answers", () => {
-    assert.equal(isMasteredByPerformance(4, 0, 4), false);
-    assert.equal(isMasteredByPerformance(5, 0, 5), true);
+  it("requires at least six graded answers and equal correct/wrong counts", () => {
+    assert.equal(isMasteredByPerformance(2, 2, 4), false);
+    assert.equal(isMasteredByPerformance(2, 3, 5), false);
+    assert.equal(isMasteredByPerformance(3, 3, 6), true);
   });
 
-  it("requires a correct-to-wrong ratio of at least five to one", () => {
-    assert.equal(isMasteredByPerformance(5, 1, 6), true);
-    assert.equal(isMasteredByPerformance(9, 2, 11), false);
-    assert.equal(isMasteredByPerformance(10, 2, 12), true);
+  it("does not mark unequal correct/wrong totals as mastered", () => {
+    assert.equal(isMasteredByPerformance(5, 1, 6), false);
+    assert.equal(isMasteredByPerformance(4, 2, 6), false);
+    assert.equal(isMasteredByPerformance(2, 4, 6), false);
   });
 
   it("calculates per-question history from attempts", () => {
-    const result = questionPerformance(stateWith(10, 2)).get("Q1");
-    assert.equal(result?.correctCount, 10);
-    assert.equal(result?.wrongCount, 2);
-    assert.equal(result?.answeredCount, 12);
+    const result = questionPerformance(stateWith(3, 3)).get("Q1");
+    assert.equal(result?.correctCount, 3);
+    assert.equal(result?.wrongCount, 3);
+    assert.equal(result?.answeredCount, 6);
     assert.equal(result?.mastered, true);
   });
 });
