@@ -26,16 +26,17 @@ function answerAttempt(id: string, finishedAt: number, questionId: string, corre
 }
 
 describe("mastery criteria", () => {
-  it("requires at least six graded answers and equal correct/wrong counts", () => {
+  it("requires at least six graded answers and correct count greater than or equal to wrong count", () => {
     assert.equal(isMasteredByPerformance(2, 2, 4), false);
     assert.equal(isMasteredByPerformance(2, 3, 5), false);
     assert.equal(isMasteredByPerformance(3, 3, 6), true);
+    assert.equal(isMasteredByPerformance(4, 2, 6), true);
+    assert.equal(isMasteredByPerformance(5, 1, 6), true);
   });
 
-  it("does not mark unequal correct/wrong totals as mastered", () => {
-    assert.equal(isMasteredByPerformance(5, 1, 6), false);
-    assert.equal(isMasteredByPerformance(4, 2, 6), false);
+  it("does not mark questions with more wrong than correct answers as mastered", () => {
     assert.equal(isMasteredByPerformance(2, 4, 6), false);
+    assert.equal(isMasteredByPerformance(3, 4, 7), false);
   });
 
   it("calculates per-question history from attempts", () => {
