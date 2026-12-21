@@ -15,11 +15,11 @@ export interface QuestionPerformance {
 
 export const MASTERY_MIN_ANSWERS = 6;
 
-/** Nắm vững theo tiêu chí người dùng: số lần đúng bằng số lần sai, tối thiểu 6 lượt. */
+/** Nắm vững: số lần đúng lớn hơn hoặc bằng số lần sai, tối thiểu 6 lượt được chấm. */
 export function isMasteredByPerformance(correctCount: number, wrongCount: number, answeredCount: number): boolean {
   return answeredCount >= MASTERY_MIN_ANSWERS
     && correctCount > 0
-    && correctCount === wrongCount
+    && correctCount >= wrongCount
     && correctCount + wrongCount === answeredCount;
 }
 
