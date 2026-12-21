@@ -2111,7 +2111,7 @@
    "question": "Trong 8 giờ sản xuất được 16 sản phẩm có tổng giá trị là 80 USD. Hỏi giá trị tổng sản phẩm làm ra trong ngày và giá trị của 1 sản phẩm là bao nhiêu USD, nếu năng suất lao động tăng lên 2 lần?",
    "options": [
     "Tổng giá trị sản phẩm là 80 USD và giá trị 1 sản phẩm là 5 USD",
-    "Tổng giá trị sản phẩm là 160 USD và giá trị 1 sản phẩm là 2.5 USD",
+    "Tổng giá trị sản phẩm là 160 USD và giá trị 1 sản phẩm là 5 USD",
     "Tổng giá trị sản phẩm là 80 USD và giá trị 1 sản phẩm là 2.5 USD",
     "Tổng giá trị sản phẩm là 160 USD và giá trị 1 sản phẩm là 2.5 USD"
    ],
@@ -5753,7 +5753,7 @@
     "Bằng nhau khi đầu tư vào cùng một ngành.",
     "Khác nhau khi đầu tư vào các ngành khác nhau.",
     "Bằng nhau khi đầu tư vào các ngành khác nhau.",
-    "Khác nhau khi đầu tư vào các ngành khác nhau."
+    "Khác nhau khi đầu tư vào cùng một ngành."
    ],
    "answer": 2,
    "explanation": "",
