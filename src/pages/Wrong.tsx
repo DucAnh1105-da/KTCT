@@ -46,7 +46,7 @@ export default function Wrong() {
         <Card className="stat-card">
           <div className="stat-label">Đã nắm vững</div>
           <div className="stat-value">{mastered.length}</div>
-          <div className="stat-hint">Số lần đúng bằng số lần sai, tối thiểu 6 lượt</div>
+          <div className="stat-hint">Số lần đúng lớn hơn hoặc bằng số lần sai, tối thiểu 6 lượt</div>
         </Card>
       </div>
 
@@ -63,7 +63,7 @@ export default function Wrong() {
           <a className="primary-btn small" href="#/practice?source=wrong">Ôn tập câu sai nhiều lần ({repeatedCount})</a>
         </div>
         <div className="muted-box">
-          <b>Tiêu chí nắm vững:</b> số lần trả lời đúng phải bằng số lần trả lời sai và có ít nhất 6 lượt được chấm. Ví dụ: 3 đúng/3 sai hoặc 5 đúng/5 sai. Câu chưa đủ 6 lượt hoặc có số lần đúng và sai không bằng nhau sẽ chưa được công nhận.
+          <b>Tiêu chí nắm vững:</b> số lần trả lời đúng phải lớn hơn hoặc bằng số lần trả lời sai và có ít nhất 6 lượt được chấm. Ví dụ: 3 đúng/3 sai, 4 đúng/2 sai hoặc 5 đúng/1 sai. Câu chưa đủ 6 lượt hoặc có số lần sai nhiều hơn số lần đúng sẽ chưa được công nhận.
         </div>
         {visible.length === 0 ? (
           <EmptyState title="Không có câu nào trong danh sách này" hint="Chúc mừng hoặc hãy làm thêm bài luyện tập." />
