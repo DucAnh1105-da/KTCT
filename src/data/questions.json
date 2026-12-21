@@ -19923,8 +19923,8 @@
     "Thuộc tính tự nhiên của hàng hoá",
     "Thước đo giá trị của hàng hoá"
    ],
-   "answer": 0,
-   "explanation": "Giá trị sử dụng là công dụng/ích lợi của hàng hóa, khả năng thỏa mãn một nhu cầu nhất định.",
+   "answer": 2,
+   "explanation": "Giá trị sử dụng là công dụng của hàng hóa, tức khả năng thỏa mãn một nhu cầu nhất định của con người. Công dụng đó bắt nguồn từ những thuộc tính tự nhiên của hàng hóa (như tính chất vật lý, hóa học, cơ học). Vì vậy, trong các phương án đã cho, chọn C: Thuộc tính tự nhiên của hàng hóa.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
