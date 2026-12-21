@@ -932,7 +932,7 @@
    "topic": "Chương 2",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Trong kinh tế thị trường, chủ thể nào có nhiệm vụ khắc phục những khuyết tật của thị trường? 01454",
+   "question": "Trong kinh tế thị trường, chủ thể nào có nhiệm vụ khắc phục những khuyết tật của thị trường?",
    "options": [
     "Nhà phân phối",
     "Người sản xuất",
@@ -2052,7 +2052,7 @@
    "topic": "Chương 2",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Tính chất tư nhân của lao động sản xuất hàng hóa được phản ánh qua yếu tố nào? 01454",
+   "question": "Tính chất tư nhân của lao động sản xuất hàng hóa được phản ánh qua yếu tố nào?",
    "options": [
     "Lao động xã hội",
     "Lao động cụ thể",
@@ -2222,7 +2222,7 @@
    "difficulty": "nhận biết",
    "question": "Thuộc tính giá trị sử dụng của hàng hóa liên quan đến yếu tố nào?",
    "options": [
-    "<p>Công dụng của sản phẩm</p>",
+    "Công dụng của sản phẩm",
     "Mức giá trị trao đổi của sản phẩm.",
     "Quyền sở hữu sản phẩm.",
     "Số lượng sản phẩm được sản xuất."
@@ -5132,7 +5132,7 @@
    "topic": "Chương 3",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Hiện nay, với sự phát triển của công nghệ số hóa, các dây chuyền máy móc tự động được ứng dụng ngày càng rộng rãi trong sản xuất, theo đó vai trò của máy móc được thể hiện như thế nào? 01454",
+   "question": "Hiện nay, với sự phát triển của công nghệ số hóa, các dây chuyền máy móc tự động được ứng dụng ngày càng rộng rãi trong sản xuất, theo đó vai trò của máy móc được thể hiện như thế nào?",
    "options": [
     "Máy móc giữ vai trò quan trọng trong quá trình gia tăng giá trị thặng dư siêu ngạch",
     "Máy móc là điều kiện quyết định để tạo ra giá trị mới cho hàng hóa",
@@ -5363,17 +5363,17 @@
     "Giá trị mới lớn hơn giá trị sức lao động",
     "Giá trị mới không liên quan đến giá trị sức lao động"
    ],
-   "answer": 1,
-   "explanation": "",
+   "answer": 2,
+   "explanation": "Giá trị mới do lao động sống tạo ra gồm giá trị sức lao động (v) và giá trị thặng dư (m), tức v + m. Trong điều kiện sản xuất tư bản chủ nghĩa có giá trị thặng dư, giá trị mới lớn hơn giá trị sức lao động. Chọn C.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 3 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C3/160)"
   },
   {
@@ -5468,7 +5468,7 @@
    "topic": "Chương 3",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "<p>(C3/164) m'=(t'/t)/100% là công thức để xác định đại lượng gì?</p>",
+   "question": "(C3/164) m'=(t'/t)/100% là công thức để xác định đại lượng gì?",
    "options": [
     "Tỷ suất lợi nhuận bình quân",
     "Khối lượng giá trị thặng dư",
@@ -6170,22 +6170,22 @@
    "difficulty": "nhận biết",
    "question": "Thực chất của tiền công là gì?",
    "options": [
-    "Giá cả lao động của người làm thuê",
-    "Giá trị cũ do lao động cụ thể của người lao động bảo toàn và di chuyển vào hàng hóa",
-    "Một phần của giá trị thặng dư mà người mua sức lao động trả cho người lao động làm thuê",
-    "Hao phí sức lao động của người lao động làm thuê tự trả cho mình"
+    "Giá cả của hàng hóa sức lao động",
+    "Giá trị cũ do lao động cụ thể bảo toàn và di chuyển vào hàng hóa",
+    "Một phần giá trị thặng dư mà người mua sức lao động trả cho người lao động",
+    "Hao phí sức lao động mà người lao động tự trả cho mình"
    ],
-   "answer": 3,
-   "explanation": "",
+   "answer": 0,
+   "explanation": "Về bản chất, tiền công là hình thức biểu hiện bằng tiền của giá cả hàng hóa sức lao động; nó thường biểu hiện ra bên ngoài như giá cả của lao động. Chọn A.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 3 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C3/193)"
   },
   {
@@ -6427,17 +6427,17 @@
     "Tính hai mặt của lao động sản xuất hàng hóa",
     "Tốc độ chu chuyển của tư bản"
    ],
-   "answer": 2,
-   "explanation": "",
+   "answer": 1,
+   "explanation": "Tư bản được chia thành tư bản bất biến và tư bản khả biến căn cứ vào vai trò của từng bộ phận trong quá trình sản xuất giá trị thặng dư: tư bản bất biến chuyển giá trị cũ, tư bản khả biến tạo ra giá trị mới và giá trị thặng dư.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 3 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C3/204)"
   },
   {
@@ -7120,7 +7120,7 @@
    "topic": "Chương 3",
    "type": "single",
    "difficulty": "vận dụng",
-   "question": "Quá trình sản xuất kinh doanh trong một năm, nhà tư bản đã đầu tư quy mô tư bản là 800 triệu, trong đó chi phí về tiền công là 300 triệu, giá trị mới tạo ra trong năm là 700 triệu. Hỏi giá trị của toàn bộ sản phẩm được tạo ra trong một năm là bao nhiêu? 01454",
+   "question": "Quá trình sản xuất kinh doanh trong một năm, nhà tư bản đã đầu tư quy mô tư bản là 800 triệu, trong đó chi phí về tiền công là 300 triệu, giá trị mới tạo ra trong năm là 700 triệu. Hỏi giá trị của toàn bộ sản phẩm được tạo ra trong một năm là bao nhiêu?",
    "options": [
     "1 tỷ 200 triệu",
     "1 tỷ 800 triệu",
@@ -7155,17 +7155,17 @@
     "Khủng hoảng tiềm ẩn và việc làm không hiệu quả.",
     "Sự gia tăng của giá trị hàng hóa."
    ],
-   "answer": 1,
-   "explanation": "",
+   "answer": 2,
+   "explanation": "Mâu thuẫn giữa lao động tư nhân và lao động xã hội có thể khiến hàng hóa không bán được hoặc hao phí lao động cá biệt không được xã hội thừa nhận, từ đó tạo nguy cơ khủng hoảng tiềm ẩn và sản xuất không hiệu quả. Chọn C.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 3 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704119872c97be7b7dcaf"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C3/395)"
   },
   {
@@ -7932,7 +7932,7 @@
    "topic": "Chương 3",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Đối với nền sản xuất xã hội, giá trị thặng dư siêu ngạch là hiện tượng có tính chất gì? 01454",
+   "question": "Đối với nền sản xuất xã hội, giá trị thặng dư siêu ngạch là hiện tượng có tính chất gì?",
    "options": [
     "Tạm thời",
     "Thường xuyên",
@@ -8023,17 +8023,17 @@
     "Cạnh tranh quốc tế",
     "Sự phân chia lãnh thổ thế giới giữa các đế quốc"
    ],
-   "answer": 2,
-   "explanation": "",
+   "answer": 1,
+   "explanation": "Các công ty đa quốc gia phát triển cùng quá trình quốc tế hóa sản xuất và tư bản, được thúc đẩy bởi sự phát triển của lực lượng sản xuất và phân công lao động quốc tế. Trong các lựa chọn, phương án B phản ánh nguyên nhân nền tảng rõ nhất.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 4 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704823b372a4b68f800f2"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C4/229)"
   },
   {
@@ -8548,7 +8548,7 @@
    "topic": "Chương 4",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Lợi nhuận bình quân là biểu hiện hoạt động của qui luật nào trong giai đoạn tự do cạnh tranh của chủ nghĩa tư bản? 01454",
+   "question": "Lợi nhuận bình quân là biểu hiện hoạt động của qui luật nào trong giai đoạn tự do cạnh tranh của chủ nghĩa tư bản?",
    "options": [
     "Qui luật giá trị thặng dư",
     "Qui luật giá trị",
@@ -8576,7 +8576,7 @@
    "topic": "Chương 4",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Trong thời kỳ độc quyền nhà nước của chủ nghĩa tư bản, cùng với sự phát triển của sở hữu nhà nước, thị trường nhà nước cũng được hình thành thông qua cơ chế nào? 01454",
+   "question": "Trong thời kỳ độc quyền nhà nước của chủ nghĩa tư bản, cùng với sự phát triển của sở hữu nhà nước, thị trường nhà nước cũng được hình thành thông qua cơ chế nào?",
    "options": [
     "Nhà nước chủ động mở rộng thị trường trong nước bằng việc bao mua sản phẩm của các doanh nghiệp độc quyền",
     "Quốc hữu hóa các doanh nghiệp tư nhân bằng cách mua lại",
@@ -8772,7 +8772,7 @@
    "topic": "Chương 4",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Trong giai đoạn độc quyền của CNTB, quy luật giá trị thặng dư biểu hiện thành quy luật nào? 01454",
+   "question": "Trong giai đoạn độc quyền của CNTB, quy luật giá trị thặng dư biểu hiện thành quy luật nào?",
    "options": [
     "Quy luật giá cả độc quyền",
     "Quy luật lợi nhuận bình quân",
@@ -8800,7 +8800,7 @@
    "topic": "Chương 4",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Khi mới bắt đầu quá trình độc quyền hóa, các tổ chức độc quyền thường được hình thành theo phương thức nào? 01454",
+   "question": "Khi mới bắt đầu quá trình độc quyền hóa, các tổ chức độc quyền thường được hình thành theo phương thức nào?",
    "options": [
     "Liên kết dọc",
     "Liên kết ngang",
@@ -8828,7 +8828,7 @@
    "topic": "Chương 4",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Độc quyền có thể tạo điều kiện thuận lợi cho việc nghiên cứu và triển khai các hoạt động khoa học - kỹ thuật như thế nào? 01454",
+   "question": "Độc quyền có thể tạo điều kiện thuận lợi cho việc nghiên cứu và triển khai các hoạt động khoa học - kỹ thuật như thế nào?",
    "options": [
     "Tạo sự cạnh tranh",
     "Giảm giá cả sản phẩm",
@@ -9530,22 +9530,22 @@
    "difficulty": "nhận biết",
    "question": "Cạnh tranh giữa các tổ chức độc quyền cùng ngành có thể kết thúc bằng cách nào?",
    "options": [
-    "Thỏa hiệp",
-    "Độc quyền tài chính",
-    "Phá sản của một bên cạnh tranh",
-    "Loại bỏ cạnh tranh hoàn toàn"
+    "Thỏa hiệp hoặc sự phá sản của một bên cạnh tranh",
+    "Tất cả các tổ chức cùng ngành tự động hợp nhất thành một doanh nghiệp nhà nước",
+    "Cạnh tranh bị xóa bỏ hoàn toàn và vĩnh viễn",
+    "Mọi doanh nghiệp đều chuyển sang sản xuất hàng hóa khác"
    ],
    "answer": 0,
-   "explanation": "",
+   "explanation": "Cạnh tranh giữa các tổ chức độc quyền cùng ngành có thể kết thúc bằng thỏa hiệp hoặc sự phá sản của một bên. Phương án A đã được gộp hai khả năng để bảo đảm một đáp án duy nhất.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 4 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704823b372a4b68f800f2"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C4/555)"
   },
   {
@@ -9698,22 +9698,22 @@
    "difficulty": "nhận biết",
    "question": "Hình thức đầu tư trực tiếp trong xuất khẩu tư bản là gì?",
    "options": [
-    "Cho vay tiền",
-    "Mua cổ phần công ty nước ngoài",
-    "Xuất khẩu hàng hóa",
-    "Tất cả đều sai"
+    "Cho nước ngoài vay để thu lợi tức",
+    "Xây dựng mới hoặc mua lại xí nghiệp ở nước ngoài để trực tiếp kinh doanh",
+    "Xuất khẩu hàng hóa để bán ở nước ngoài",
+    "Mua trái phiếu mà không tham gia quản lý"
    ],
    "answer": 1,
-   "explanation": "",
+   "explanation": "Đầu tư trực tiếp trong xuất khẩu tư bản là đầu tư để trực tiếp tham gia quản lý, điều hành hoạt động sản xuất kinh doanh ở nước nhận đầu tư, chẳng hạn xây dựng mới hoặc mua lại xí nghiệp đang hoạt động.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 4 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704823b372a4b68f800f2"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C4/561)"
   },
   {
@@ -9726,22 +9726,22 @@
    "difficulty": "nhận biết",
    "question": "Đầu tư gián tiếp trong xuất khẩu tư bản liên quan đến hoạt động nào?",
    "options": [
-    "Đầu tư trực tiếp vào công ty mới",
-    "Cho vay tiền để thu lợi tức",
-    "Mua cổ phần của công ty nước ngoài",
-    "Sản xuất hàng hóa trong nước"
+    "Cho vay để thu lợi tức hoặc mua chứng khoán mà không trực tiếp tham gia quản lý",
+    "Xây dựng và trực tiếp điều hành xí nghiệp ở nước ngoài",
+    "Mua lại doanh nghiệp và trực tiếp quản lý hoạt động",
+    "Đưa lao động ra nước ngoài làm việc"
    ],
-   "answer": 1,
-   "explanation": "",
+   "answer": 0,
+   "explanation": "Đầu tư gián tiếp gồm cho vay để thu lợi tức và mua cổ phiếu, trái phiếu hoặc giấy tờ có giá mà nhà đầu tư không trực tiếp tham gia quản lý. Phương án A đã gộp các hình thức chính.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 4 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704823b372a4b68f800f2"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C4/562)"
   },
   {
@@ -9895,21 +9895,21 @@
    "question": "Theo V.I. Lênin, tại sao trong giai đoạn chủ nghĩa đế quốc, việc tranh giành để chiếm hữu thuộc địa trở nên quyết liệt hơn?",
    "options": [
     "Do cuộc đấu tranh không tạo ra lợi nhuận",
-    "Do nguyên liệu trên toàn thế giới ngày càng khan hiếm",
-    "Do các nước tư bản không quan tâm đến lãnh thổ",
+    "Do sự phát triển không đều giữa các nước tư bản và nhu cầu phân chia lại thế giới",
+    "Do các nước tư bản không còn quan tâm đến lãnh thổ",
     "Do cuộc đấu tranh không liên quan đến kinh tế"
    ],
    "answer": 1,
-   "explanation": "",
+   "explanation": "Theo lý luận về chủ nghĩa đế quốc, sự tranh giành thuộc địa trở nên quyết liệt khi lãnh thổ thế giới đã cơ bản bị các cường quốc chia xong, trong khi sự phát triển không đều làm nảy sinh nhu cầu phân chia lại phạm vi ảnh hưởng. Phương án B được chuẩn hóa theo nội dung này.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 4 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704823b372a4b68f800f2"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C4/568)"
   },
   {
@@ -11404,7 +11404,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Về nội dung pháp lý, sở hữu thể hiện những quy định về quyền hạn, nghĩa vụ của chủ thể sở hữu. Vì vậy, sở hữu giả định và đòi hỏi sự thừa nhận về phương diện nào? 01454",
+   "question": "Về nội dung pháp lý, sở hữu thể hiện những quy định về quyền hạn, nghĩa vụ của chủ thể sở hữu. Vì vậy, sở hữu giả định và đòi hỏi sự thừa nhận về phương diện nào?",
    "options": [
     "Văn hóa",
     "Luật pháp",
@@ -11656,7 +11656,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Trong sự phát triển của các xã hội khác nhau, đối tượng sở hữu ở các nấc thang phát triển thay đổi theo thứ tự nào? 01454",
+   "question": "Trong sự phát triển của các xã hội khác nhau, đối tượng sở hữu ở các nấc thang phát triển thay đổi theo thứ tự nào?",
    "options": [
     "Nô lệ, tư bản, ruộng đất và trí tuệ",
     "Ruộng đất, nô lệ, tư bản và trí tuệ",
@@ -11908,7 +11908,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Quan hệ sở hữu gồm ba yếu tố nào? 01454",
+   "question": "Quan hệ sở hữu gồm ba yếu tố nào?",
    "options": [
     "Chủ thể sở hữu, lợi ích sở hữu và chi phí duy trì sở hữu",
     "Chủ thể sở hữu, hành vi sở hữu và chi phí duy trì sở hữu",
@@ -11936,7 +11936,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Cùng với chiếm hữu và sử dụng, quyền sở hữu còn bao gồm nội dung nào? 01454",
+   "question": "Cùng với chiếm hữu và sử dụng, quyền sở hữu còn bao gồm nội dung nào?",
    "options": [
     "Định đoạt",
     "Thâu tóm",
@@ -11964,7 +11964,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nội dung kinh tế của sở hữu được biểu hiện trực tiếp và trước hết bằng khía cạnh nào? 01454",
+   "question": "Nội dung kinh tế của sở hữu được biểu hiện trực tiếp và trước hết bằng khía cạnh nào?",
    "options": [
     "Hoạt động khai thác đối tượng sở hữu",
     "Chi phí kinh tế mà chủ thể sở hữu phải chi trả để duy trì sở hữu",
@@ -11992,7 +11992,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Kinh tế thị trường định hướng XHCN ở Việt Nam là nền kinh tế thị trường có nhiều hình thức sở hữu, nhiều thành phần kinh tế, trong đó kinh tế tư nhân là [...] 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Kinh tế thị trường định hướng XHCN ở Việt Nam là nền kinh tế thị trường có nhiều hình thức sở hữu, nhiều thành phần kinh tế, trong đó kinh tế tư nhân là [...]",
    "options": [
     "Then chốt",
     "Chủ đạo",
@@ -12020,7 +12020,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Các doanh nghiệp nhà nước chỉ đầu tư vào những ngành kinh tế [...] vừa chi phối được nền kinh tế vừa đảm bảo được an ninh, quốc phòng và phục vụ lợi ích [...] 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Các doanh nghiệp nhà nước chỉ đầu tư vào những ngành kinh tế [...] vừa chi phối được nền kinh tế vừa đảm bảo được an ninh, quốc phòng và phục vụ lợi ích [...]",
    "options": [
     "Then chốt – tư nhân",
     "Then chốt – công cộng",
@@ -12048,7 +12048,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Vì sao nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam có nhiều loại hình phân phối khác nhau? 01454",
+   "question": "Vì sao nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam có nhiều loại hình phân phối khác nhau?",
    "options": [
     "Vì có nhiều thành phần kinh tế với sự đa dạng hóa các loại hình sở hữu",
     "Vì có nhiều ngành kinh tế khác nhau với vai trò của từng ngành khác nhau",
@@ -12076,24 +12076,24 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Những hình thức phân phối nào phản ánh tính định hướng xã hội chủ nghĩa của nền kinh tế thị trường? 01454",
+   "question": "Những hình thức phân phối nào phản ánh tính định hướng xã hội chủ nghĩa của nền kinh tế thị trường?",
    "options": [
     "Phân phối theo lao động, hiệu quả kinh tế và mức đóng góp vốn",
     "Phân phối theo lao động, mức đóng góp vốn và các nguồn lực khác",
     "Phân phối theo lao động, hiệu quả kinh tế và phúc lợi xã hội",
-    "Phân phối theo lao động, mức đóng góp vốn và phúc lợi xã hội"
+    "Phân phối theo lao động, hiệu quả kinh tế, mức đóng góp vốn và phúc lợi xã hội"
    ],
-   "answer": 2,
-   "explanation": "",
+   "answer": 3,
+   "explanation": "Các hình thức phân phối thể hiện định hướng xã hội chủ nghĩa gồm phân phối theo lao động, theo hiệu quả kinh tế, theo mức đóng góp vốn và các nguồn lực khác, đồng thời thông qua phúc lợi xã hội.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 5 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704e84671b89916156599"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C5/296)"
   },
   {
@@ -12104,7 +12104,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Đâu là đặc trưng phản ánh thuộc tính quan trọng mang tính định hướng xã hội chủ nghĩa của nền kinh tế thị trường ở Việt Nam? 01454",
+   "question": "Đâu là đặc trưng phản ánh thuộc tính quan trọng mang tính định hướng xã hội chủ nghĩa của nền kinh tế thị trường ở Việt Nam?",
    "options": [
     "Chỉ đợi tới khi có nền kinh tế phát triển cao mới thực hiện tiến bộ và công bằng xã hội",
     "Phân phối theo lao động, hiệu quả kinh tế và mức đóng góp vốn",
@@ -12132,7 +12132,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "vận dụng",
-   "question": "Chọn phương án đúng về mối quan hệ giữa tăng trưởng kinh tế và công bằng xã hội trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam: 01454",
+   "question": "Chọn phương án đúng về mối quan hệ giữa tăng trưởng kinh tế và công bằng xã hội trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam:",
    "options": [
     "Chỉ đợi tới khi có nền kinh tế phát triển cao mới thực hiện tiến bộ và công bằng xã hội",
     "Gắn kết ngay trong từng chính sách, chiến lược, quy hoạch, kế hoạch và từng giai đoạn phát triển của kinh tế thị trường.",
@@ -12160,7 +12160,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Khái niệm nào đề cập đến hệ thống các quy tắc, luật pháp, bộ máy quản lý và cơ chế vận hành nhằm điều chỉnh hành vi của các chủ thể kinh tế, các hành vi sản xuất kinh doanh và các quan hệ kinh tế? 01454",
+   "question": "Khái niệm nào đề cập đến hệ thống các quy tắc, luật pháp, bộ máy quản lý và cơ chế vận hành nhằm điều chỉnh hành vi của các chủ thể kinh tế, các hành vi sản xuất kinh doanh và các quan hệ kinh tế?",
    "options": [
     "Cơ cấu kinh tế",
     "Cơ chế kinh tế",
@@ -12188,7 +12188,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Trình độ và năng lực tổ chức và quản lý nền kinh tế thị trường của nhà nước thể hiện chủ yếu ở năng lực xây dựng và thực thi [...] 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Trình độ và năng lực tổ chức và quản lý nền kinh tế thị trường của nhà nước thể hiện chủ yếu ở năng lực xây dựng và thực thi [...]",
    "options": [
     "Cơ chế kinh tế",
     "Thể chế kinh tế",
@@ -12216,7 +12216,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nhân tố nào quyết định số lượng, chất lượng của thể chế cũng như toàn bộ tiến trình xây dựng và hoàn thiện thể chế kinh tế thị trường? 01454",
+   "question": "Nhân tố nào quyết định số lượng, chất lượng của thể chế cũng như toàn bộ tiến trình xây dựng và hoàn thiện thể chế kinh tế thị trường?",
    "options": [
     "Thị trường",
     "Nhà nước",
@@ -12244,7 +12244,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Sở hữu xét về mặt pháp lý mang nội hàm gì? 01454",
+   "question": "Sở hữu xét về mặt pháp lý mang nội hàm gì?",
    "options": [
     "Thể chế hoá về mặt pháp luật quan hệ giữa người với người về đối tượng sở hữu",
     "Quy định về quyền thừa kế, thế chấp đối tượng sở hữu",
@@ -12272,7 +12272,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Kinh tế thị trường nói chung và kinh tế thị trường định hướng XHCN quan hệ với nhau như thế nào? 01454",
+   "question": "Kinh tế thị trường nói chung và kinh tế thị trường định hướng XHCN quan hệ với nhau như thế nào?",
    "options": [
     "Nội dung giống nhau, chỉ khác về bản chất nhà nước",
     "Khác nhau hoàn toàn",
@@ -12300,7 +12300,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Chọn phương án thích hợp với dấu […]: Xét về bản chất, lợi ích kinh tế phản ánh mục đích và [...] của các chủ thể kinh tế trong nền sản xuất xã hội. 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Xét về bản chất, lợi ích kinh tế phản ánh mục đích và [...] của các chủ thể kinh tế trong nền sản xuất xã hội.",
    "options": [
     "Định hướng",
     "Cơ hội",
@@ -12328,7 +12328,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Mục tiêu chính của can thiệp Nhà nước trong kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là gì? 01454",
+   "question": "Mục tiêu chính của can thiệp Nhà nước trong kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là gì?",
    "options": [
     "Loại bỏ hoàn toàn thị trường",
     "Tạo ra sự bất bình đẳng xã hội",
@@ -12356,7 +12356,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nguyên nhân nào làm cho quan hệ lợi ích kinh tế của các chủ thể khác nhau thống nhất với nhau? 01454",
+   "question": "Nguyên nhân nào làm cho quan hệ lợi ích kinh tế của các chủ thể khác nhau thống nhất với nhau?",
    "options": [
     "Vì tại một thời điểm kết quả hoạt động sản xuất, kinh doanh là xác định",
     "Vì lợi ích kinh tế hoàn toàn phụ thuộc vào trình độ lực lượng sản xuất",
@@ -12384,7 +12384,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Đâu không phải là nguyên nhân khiến quan hệ lợi ích kinh tế của các chủ thể khác nhau mâu thuẫn với nhau? 01454",
+   "question": "Đâu không phải là nguyên nhân khiến quan hệ lợi ích kinh tế của các chủ thể khác nhau mâu thuẫn với nhau?",
    "options": [
     "Tại một thời điểm kết quả hoạt động sản xuất, kinh doanh là xác định",
     "Một chủ thể có thể trở thành bộ phận cấu thành của chủ thể khác",
@@ -12412,7 +12412,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Phân phối trong kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam nhằm mục đích gì? 01454",
+   "question": "Phân phối trong kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam nhằm mục đích gì?",
    "options": [
     "Tạo ra sự bất bình đẳng xã hội",
     "Thực hiện mục tiêu gắn kết tăng trưởng kinh tế và công bằng xã hội",
@@ -12440,7 +12440,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Trong nội dung hoàn thiện thể chế về các mô hình sản xuất kinh doanh, doanh nghiệp nhà nước chỉ tập trung vào các lĩnh vực […]; những địa bàn chiến lược và quốc phòng, an ninh; những lĩnh vực mà doanh nghiệp thuộc các thành phần kinh tế khác không đầu tư 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Trong nội dung hoàn thiện thể chế về các mô hình sản xuất kinh doanh, doanh nghiệp nhà nước chỉ tập trung vào các lĩnh vực […]; những địa bàn chiến lược và quốc phòng, an ninh; những lĩnh vực mà doanh nghiệp thuộc các thành phần kinh tế khác không đầu tư",
    "options": [
     "độc quyền sản xuất thấp",
     "tỷ suất lợi nhuận cao",
@@ -12496,7 +12496,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Những chính sách kinh tế và xã hội ở nền kinh tế thị trường định hướng xã hội chủ nghĩa cần phải hướng đến mục tiêu gì? 01454",
+   "question": "Những chính sách kinh tế và xã hội ở nền kinh tế thị trường định hướng xã hội chủ nghĩa cần phải hướng đến mục tiêu gì?",
    "options": [
     "Đảm bảo sự tăng trưởng kinh tế nhanh chóng",
     "Coi trọng sở hữu tư liệu sản xuất",
@@ -12524,7 +12524,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Chọn phương án đúng trong các nhận định sau. 01454",
+   "question": "Chọn phương án đúng trong các nhận định sau.",
    "options": [
     "Thể chế kinh tế thị trường là sản phẩm của thị trường",
     "Cơ chế thị trường là sản phẩm tự nhiên của thị trường",
@@ -12552,7 +12552,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Chọn phương án đúng nhất về các nhân tố ảnh hưởng đến quan hệ lợi ích kinh tế. 01454",
+   "question": "Chọn phương án đúng nhất về các nhân tố ảnh hưởng đến quan hệ lợi ích kinh tế.",
    "options": [
     "Trình độ phát triển của LLSX, địa vị của chủ thể trong QHSX, chính sách phân phối thu nhập của nhà nước",
     "Trình độ phát triển của LLSX, địa vị của chủ thể trong QHSX, chính sách phân phối thu nhập của nhà nước, hội nhập kinh tế quốc tế",
@@ -12580,7 +12580,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nhà nước tạo những môi trường thuận lợi nào cho hoạt động tìm kiếm lợi ích của các chủ thể kinh tế? 01454",
+   "question": "Nhà nước tạo những môi trường thuận lợi nào cho hoạt động tìm kiếm lợi ích của các chủ thể kinh tế?",
    "options": [
     "Môi trường chính trị - môi trường pháp luật – hệ thống kết cấu hạ tầng – môi trường văn hóa",
     "Môi trường chính trị - hệ thống kết cấu hạ tầng – hệ thống chính sách kinh tế - môi trường văn hóa",
@@ -12920,20 +12920,20 @@
    "options": [
     "Dân giàu và nước mạnh",
     "Dân giàu, nước mạnh và công bằng",
-    "Dân giàu, nước mạnh, dân chủ và công bằng",
+    "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
     "Nước mạnh và văn minh"
    ],
    "answer": 2,
-   "explanation": "",
+   "explanation": "Mục tiêu giá trị tổng quát của mô hình xã hội Việt Nam hướng tới là dân giàu, nước mạnh, dân chủ, công bằng, văn minh. Phương án C đã được bổ sung đầy đủ cụm từ còn thiếu.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 5 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704e84671b89916156599"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C5/616)"
   },
   {
@@ -12972,7 +12972,7 @@
    "topic": "Chương 5",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Tại sao phát triển kinh tế thị trường định hướng xã hội chủ nghĩa được coi là tất yếu ở Việt Nam? 01454",
+   "question": "Tại sao phát triển kinh tế thị trường định hướng xã hội chủ nghĩa được coi là tất yếu ở Việt Nam?",
    "options": [
     "Vì sự tồn tại của các mô hình kinh tế khác nhau",
     "Vì quy luật tất yếu của sự hình thành kinh tế thị trường",
@@ -13203,17 +13203,17 @@
     "Các hành vi sản xuất kinh doanh",
     "Hoài bão của doanh nhân"
    ],
-   "answer": 1,
-   "explanation": "",
+   "answer": 3,
+   "explanation": "Thể chế kinh tế bao gồm hệ thống quy tắc, luật pháp, bộ máy quản lý và cơ chế vận hành điều chỉnh hành vi kinh tế. Hoài bão cá nhân của doanh nhân không phải là cấu phần của thể chế kinh tế.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 5 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704e84671b89916156599"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C5/626)"
   },
   {
@@ -14351,17 +14351,17 @@
     "Môi trường tôn trọng kỷ cương, pháp luật; giữ chữ tín...",
     "Môi trường đặc trưng cho một tôn giáo cụ thể."
    ],
-   "answer": 3,
-   "explanation": "",
+   "answer": 2,
+   "explanation": "Môi trường văn hóa thuận lợi cho hoạt động kinh tế là môi trường tôn trọng kỷ cương, pháp luật, giữ chữ tín và các chuẩn mực ứng xử tích cực. Chọn C.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 5 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/681704e84671b89916156599"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C5/667)"
   },
   {
@@ -14792,7 +14792,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Cách mạng công nghiệp lần I khởi phát từ nước nào? 01454",
+   "question": "Cách mạng công nghiệp lần I khởi phát từ nước nào?",
    "options": [
     "Đức",
     "Pháp",
@@ -14820,7 +14820,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Đặc trưng của hội nhập kinh tế quốc tế là sự hình thành các [...] quốc tế và khu vực để tạo ra sân chơi chung cho các nước 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Đặc trưng của hội nhập kinh tế quốc tế là sự hình thành các [...] quốc tế và khu vực để tạo ra sân chơi chung cho các nước",
    "options": [
     "Liên hiệp quân sự",
     "Liên minh chính trị",
@@ -14848,7 +14848,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Trong điều kiện ngày nay, hội nhập kinh tế quốc tế là phương thức phát triển mang tính chất gì? 01454",
+   "question": "Trong điều kiện ngày nay, hội nhập kinh tế quốc tế là phương thức phát triển mang tính chất gì?",
    "options": [
     "Đặc thù của các nước đang và kém phát triển",
     "Phổ biến của các nước, nhất là các nước đang và kém phát triển",
@@ -14876,7 +14876,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Khi đã có độc lập tự chủ về chính trị thì nội dung cơ bản của độc lập tự chủ của một quốc gia là xây dựng [...] độc lập tự chủ 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Khi đã có độc lập tự chủ về chính trị thì nội dung cơ bản của độc lập tự chủ của một quốc gia là xây dựng [...] độc lập tự chủ",
    "options": [
     "Nền văn hóa",
     "Nền kinh tế",
@@ -14904,7 +14904,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Mở rộng quan hệ quốc tế phải quán triệt và thực hiện nguyên tắc bình đẳng, cùng có lợi, tôn trọng độc lập, [...] và không can thiệp vào công việc nội bộ của nhau. 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Mở rộng quan hệ quốc tế phải quán triệt và thực hiện nguyên tắc bình đẳng, cùng có lợi, tôn trọng độc lập, [...] và không can thiệp vào công việc nội bộ của nhau.",
    "options": [
     "Phát triển",
     "Tự do",
@@ -14932,7 +14932,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Trong nền kinh tế tri thức, [...] trở thành lực lượng sản xuất trực tiếp, là vốn quý nhất, là nguồn lực quan trọng hàng đầu, quyết định sự tăng trưởng và phát triển kinh tế 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Trong nền kinh tế tri thức, [...] trở thành lực lượng sản xuất trực tiếp, là vốn quý nhất, là nguồn lực quan trọng hàng đầu, quyết định sự tăng trưởng và phát triển kinh tế",
    "options": [
     "Tiền tệ",
     "Lao động",
@@ -14960,7 +14960,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Với việc máy móc thay thế lao động thủ công đã làm gia tăng nạn [...], công nhân phải lao động với cường độ cao, mức độ bóc lột lao động tăng lên làm cho mâu thuẫn đối kháng giữa giai cấp tư sản và giai cấp vô sản ngày càng gay gắt 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Với việc máy móc thay thế lao động thủ công đã làm gia tăng nạn [...], công nhân phải lao động với cường độ cao, mức độ bóc lột lao động tăng lên làm cho mâu thuẫn đối kháng giữa giai cấp tư sản và giai cấp vô sản ngày càng gay gắt",
    "options": [
     "Lạm phát",
     "Thất nghiệp",
@@ -14988,7 +14988,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "Chọn phương án thích hợp với dấu […]: Theo dự báo của C.Mác, theo đà phát triển của đại công nghiệp, việc tạo ra của cải sẽ trở nên ít phụ thuộc vào thời gian lao động và [...] lao động đã chi phí mà phụ thuộc vào việc ứng dụng khoa học vào sản xuất 01454",
+   "question": "Chọn phương án thích hợp với dấu […]: Theo dự báo của C.Mác, theo đà phát triển của đại công nghiệp, việc tạo ra của cải sẽ trở nên ít phụ thuộc vào thời gian lao động và [...] lao động đã chi phí mà phụ thuộc vào việc ứng dụng khoa học vào sản xuất",
    "options": [
     "Năng suất",
     "Chất lượng",
@@ -15072,7 +15072,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Chọn phương án đúng về đặc trưng của Cách mạng công nghiệp lần thứ ba. 0145401454",
+   "question": "Chọn phương án đúng về đặc trưng của Cách mạng công nghiệp lần thứ ba.",
    "options": [
     "Sử dụng năng lượng nước và hơi nước để cơ khí hoá sản xuất",
     "Sử dụng công nghệ thông tin và máy tính để tự động hoá sản xuất",
@@ -15100,7 +15100,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Chọn phương án đúng về đặc trưng của Cách mạng công nghiệp lần thứ hai. 01454",
+   "question": "Chọn phương án đúng về đặc trưng của Cách mạng công nghiệp lần thứ hai.",
    "options": [
     "Sử dụng công nghệ thông tin và máy tính để tự động hoá sản xuất",
     "Sử dụng năng lượng nước và hơi nước để cơ khí hoá sản xuất",
@@ -15128,7 +15128,7 @@
    "topic": "Chương 6",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Chọn phương án đúng về đặc trưng của Cách mạng công nghiệp lần thứ nhất. 01454",
+   "question": "Chọn phương án đúng về đặc trưng của Cách mạng công nghiệp lần thứ nhất.",
    "options": [
     "Sử dụng năng lượng điện và động cơ điện để tạo ra dây chuyền sản xuất hàng loạt",
     "Sử dụng năng lượng nước và hơi nước để cơ khí hoá sản xuất",
@@ -15303,17 +15303,17 @@
     "Xe kéo sợi Jenny (1764)",
     "Máy dệt của Edmund Cartwright (1785)"
    ],
-   "answer": 1,
-   "explanation": "",
+   "answer": 2,
+   "explanation": "Quá trình cơ giới hóa trong Cách mạng công nghiệp lần thứ nhất khởi đầu trong ngành dệt với các phát minh như thoi bay và máy kéo sợi Jenny. Trong các lựa chọn, máy kéo sợi Jenny (1764) là mốc phù hợp hơn với câu hỏi về phát minh mở đầu cơ giới hóa sản xuất. Chọn C.",
    "solution": null,
    "source": {
     "name": "KTCT - Chương 6 (Quizizz)",
     "page": null,
     "url": "https://quizizz.com/quiz/68170534254a3a1b54a64a17"
    },
-   "verified": true,
+   "verified": false,
    "requiresReview": false,
-   "answerStatus": "co_dap_an",
+   "answerStatus": "suy_luyen",
    "code": "(C6/335)"
   },
   {
@@ -18353,7 +18353,7 @@
     "Người lao động",
     "Tư liệu sản xuất",
     "Khoa học công nghệ",
-    "Cả a,b, c Chương 2:"
+    "Cả a,b, c"
    ],
    "answer": 3,
    "explanation": "Lực lượng sản xuất hiện đại gồm người lao động, tư liệu sản xuất và vai trò ngày càng trực tiếp của khoa học – công nghệ.",
@@ -18633,7 +18633,7 @@
     "Năng suất lao động",
     "Các điều kiện tự nhiên",
     "Cường độ lao động",
-    "Cả a,b,c Chương 3:"
+    "Cả a,b,c"
    ],
    "answer": 3,
    "explanation": "Năng suất, cường độ lao động và điều kiện tự nhiên đều ảnh hưởng đến lượng giá trị hàng hóa.",
@@ -18719,8 +18719,8 @@
     "Tăng năng suất lao động xã hội",
     "Giảm giá trị sức lao động"
    ],
-   "answer": 2,
-   "explanation": "Giá trị thặng dư tương đối và siêu ngạch đều dựa trên tăng năng suất lao động xã hội; siêu ngạch phát sinh khi năng suất cá biệt cao hơn mức xã hội.",
+   "answer": 1,
+   "explanation": "Cả giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch đều dựa trên việc tăng năng suất lao động. Điểm khác nhau: giá trị thặng dư tương đối gắn với tăng năng suất lao động xã hội, còn giá trị thặng dư siêu ngạch phát sinh khi năng suất lao động cá biệt cao hơn mức xã hội.",
    "solution": null,
    "source": {
     "name": "CK KTCT 1.pdf",
@@ -18831,8 +18831,8 @@
     "Tỷ suất giá trị thặng dư",
     "Tỷ suất lợi nhuận bình quân"
    ],
-   "answer": 1,
-   "explanation": "Tư bản công nghiệp và thương nghiệp phân chia giá trị thặng dư theo tỷ suất lợi nhuận bình quân, bảo đảm tư bản hoạt động có tỷ suất lợi nhuận tương ứng.",
+   "answer": 3,
+   "explanation": "Giá trị thặng dư được phân chia giữa tư bản công nghiệp và tư bản thương nghiệp trên cơ sở tỷ suất lợi nhuận bình quân, để các tư bản tham gia đều nhận được lợi nhuận bình quân tương ứng với quy mô tư bản ứng trước.",
    "solution": null,
    "source": {
     "name": "CK KTCT 1.pdf",
@@ -18913,7 +18913,7 @@
     "Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản",
     "Mâu thuẫn giữa các nhà nước tư bản với nhau",
     "Mâu thuẫn giữa giai cấp tư sản với giai cấp nông dân",
-    "Mâu thuẫn giữa các nhà tư bản độc quyền Chương 4:"
+    "Mâu thuẫn giữa các nhà tư bản độc quyền"
    ],
    "answer": 0,
    "explanation": "Mâu thuẫn giai cấp giữa công nhân và tư sản là biểu hiện xã hội trực tiếp của mâu thuẫn cơ bản trong phương thức sản xuất tư bản chủ nghĩa.",
@@ -19137,7 +19137,7 @@
     "Từ sau chiến tranh thế giới thứ hai",
     "Cuối thế kỷ XVII đến đầu thế kỷ XIX",
     "Cuối thế kỷ XVIII đến đầu XIX",
-    "Cuối thế kỷ XIX đầu thế kỷ XX Chương 5:"
+    "Cuối thế kỷ XIX đầu thế kỷ XX"
    ],
    "answer": 3,
    "explanation": "Chủ nghĩa tư bản độc quyền hình thành vào cuối thế kỷ XIX, đầu thế kỷ XX.",
@@ -19417,7 +19417,7 @@
     "Thành phần kinh tế nhà nước",
     "Thành phần kinh tế nhà nước, kinh tế tập thể và kinh tế tư bản nhà nước",
     "Cho tất cả các thành phần kinh tế trong thời kỳ quá độ",
-    "Chỉ áp dụng cho thành phần kinh tế dựa trên sở hữu công về TLSX. Chương 6:"
+    "Chỉ áp dụng cho thành phần kinh tế dựa trên sở hữu công về TLSX."
    ],
    "answer": 3,
    "explanation": "Phân phối theo lao động gắn với chế độ công hữu về tư liệu sản xuất, chủ yếu áp dụng trong khu vực nhà nước và tập thể; không áp dụng đồng loạt cho mọi thành phần.",
@@ -19835,8 +19835,8 @@
    "question": "Mâu thuẫn cơ bản của nền sản xuất hàng hóa phát sinh khi: hội động trừu tượng",
    "options": [
     "Sản phẩm của người sản xuất không được xã hội thừa nhận",
-    "Lao động tư nhân  của người sản xuất không chuyển hóa được thành Lao động xã",
-    "Lao động cụ thể  của người sản xuất hàng hoá không chuyển hóa được thành Lao",
+    "Lao động tư nhân của người sản xuất không chuyển hóa được thành Lao động xã",
+    "Lao động cụ thể của người sản xuất hàng hoá không chuyển hóa được thành Lao",
     "Giá trị sử dụng của hàng hoá không chuyển hóa được thành Giá trị"
    ],
    "answer": 1,
@@ -19888,7 +19888,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Sự khác biệt giữa hai khái niệm “Hàng hoá” và “Vật phẩm”  là:",
+   "question": "Sự khác biệt giữa hai khái niệm “Hàng hoá” và “Vật phẩm” là:",
    "options": [
     "Có khả năng và không có khả năng thoả mãn nhu cầu",
     "Có giá trị và không có giá trị",
@@ -20091,8 +20091,8 @@
     "So sánh, trao đổi về Giá trị sản xuất ra",
     "So sánh, trao đổi về Lao động trừu tượng"
    ],
-   "answer": 0,
-   "explanation": "Năng suất lao động thay đổi làm thay đổi thời gian lao động xã hội cần thiết và do đó làm thay đổi giá trị một đơn vị hàng hóa.",
+   "answer": 3,
+   "explanation": "Trong trao đổi, những người sản xuất thực chất so sánh lượng lao động trừu tượng kết tinh trong hàng hóa, được biểu hiện thành giá trị. Vì vậy chọn D.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20148,7 +20148,7 @@
     "Tổng số hàng hoá sản xuất ra thay đổi"
    ],
    "answer": 0,
-   "explanation": "Cả năng suất và cường độ tăng đều làm lượng sản phẩm trong một đơn vị thời gian tăng.",
+   "explanation": "Năng suất lao động tăng làm số sản phẩm tạo ra trong cùng thời gian tăng, đồng thời thời gian lao động xã hội cần thiết và giá trị của một đơn vị sản phẩm giảm. Trong các lựa chọn ban đầu, phương án A là đáp án phù hợp nhất với câu hỏi về lượng giá trị đơn vị.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20170,13 +20170,13 @@
    "difficulty": "nhận biết",
    "question": "Sự biến đổi của năng suất lao động có tác động làm thay đổi:",
    "options": [
-    "Số lượng sản phẩm sản xuất ra trong một đơn vị thời gian",
-    "Số lượng thời gian hao phí để sản xuất ra một đơn vị sản phẩm",
-    "Tổng giá trị của hàng hóa sản xuất ra",
-    "Giá trị một đơn vị hàng hóa sản xuất ra"
+    "Số lượng sản phẩm tạo ra trong một đơn vị thời gian tăng lên",
+    "Tổng giá trị mới tạo ra trong cùng một thời gian tăng lên",
+    "Thời gian lao động xã hội cần thiết cho một đơn vị sản phẩm tăng lên",
+    "Giá trị của một đơn vị hàng hóa tăng lên"
    ],
    "answer": 0,
-   "explanation": "Năng suất tăng gấp đôi làm sản lượng tăng gấp đôi và cường độ tăng gấp đôi tiếp tục làm sản lượng tăng gấp đôi nữa; tổng sản lượng gấp 4. Tổng giá trị trong thời gian xét tăng theo cường độ, không theo năng suất.",
+   "explanation": "Tăng năng suất lao động làm tăng số lượng sản phẩm tạo ra trong một đơn vị thời gian. Để câu hỏi chỉ có một đáp án, các phương án đã được chuẩn hóa: thời gian cho một đơn vị giảm; tổng giá trị mới trong cùng thời gian không đổi; giá trị một đơn vị giảm.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20198,13 +20198,13 @@
    "difficulty": "nhận biết",
    "question": "Sự thay đổi cường độ lao động có tác động làm thay đổi:",
    "options": [
-    "Số lượng sản phẩm sản xuất ra trong một đơn vị thời gian",
-    "Số thời gian hao phí để sản xuất ra một đơn vị sản phẩm",
-    "Tổng giá trị của hàng hóa sản xuất ra",
-    "Giá trị một đơn vị hàng hóa sản xuất ra"
+    "Số lượng sản phẩm sản xuất ra trong một đơn vị thời gian tăng lên",
+    "Giá trị một đơn vị hàng hóa giảm xuống",
+    "Tổng giá trị hàng hóa tạo ra trong cùng thời gian không đổi",
+    "Giá trị một đơn vị hàng hóa tăng lên"
    ],
-   "answer": 2,
-   "explanation": "Tiền tệ ra đời qua sự phát triển của các hình thái giá trị, từ hình thái giản đơn đến hình thái tiền tệ.",
+   "answer": 0,
+   "explanation": "Tăng cường độ lao động làm lượng lao động hao phí trong một đơn vị thời gian tăng, vì vậy số lượng sản phẩm và tổng giá trị tạo ra trong cùng thời gian đều tăng; giá trị một đơn vị hàng hóa không đổi. Phương án A được giữ làm điểm tác động trực tiếp cần nhận diện.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20259,8 +20259,8 @@
     "Số lượng hàng hóa tăng 4 lần còn giá trị một đơn vị hàng hóa giảm 4 lần",
     "Số lượng hàng hóa tăng 4 lần còn giá trị một đơn vị hàng hóa không đổi"
    ],
-   "answer": 2,
-   "explanation": "Phương tiện lưu thông và phương tiện thanh toán có thể dùng tiền dấu hiệu/tiền giấy không cần đủ giá trị nội tại.",
+   "answer": 1,
+   "explanation": "Năng suất lao động tăng gấp đôi làm số lượng sản phẩm tăng gấp đôi và giá trị một đơn vị giảm một nửa; cường độ lao động tăng gấp đôi tiếp tục làm sản lượng và tổng giá trị trong cùng thời gian tăng gấp đôi. Kết quả: sản lượng tăng 4 lần, tổng giá trị tăng 2 lần, giá trị đơn vị giảm 2 lần. Chọn B.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20268,7 +20268,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -20315,8 +20315,8 @@
     "Vật ngang giá chung thống nhất",
     "Phương tiện đo lường và biểu hiện giá trị của hàng hoá"
    ],
-   "answer": 3,
-   "explanation": "Giá cả thị trường chịu tác động trực tiếp của quan hệ cung – cầu và cạnh tranh, trên nền tảng giá trị hàng hóa và giá trị tiền tệ.",
+   "answer": 2,
+   "explanation": "Theo lý luận Mác, bản chất của tiền tệ là vật ngang giá chung thống nhất, được tách ra từ thế giới hàng hóa để biểu hiện giá trị của các hàng hóa khác. Chọn C.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20343,8 +20343,8 @@
     "Phương tiện lưu thông và thanh toán",
     "Tiền tệ thế giới"
    ],
-   "answer": 0,
-   "explanation": "Giá cả là hình thức biểu hiện bằng tiền của giá trị hàng hóa; giá trị là cơ sở của giá cả.",
+   "answer": 2,
+   "explanation": "Trong các chức năng tiền tệ, phương tiện lưu thông và phương tiện thanh toán có thể được thực hiện bằng tiền dấu hiệu/tiền giấy không cần có đầy đủ giá trị nội tại như tiền hàng hóa. Chọn C.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20364,15 +20364,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Khối lượng tiền tệ cần thiết cho lưu thông  tỷ lệ thuận với những nhân tố nào trong các nhân tố sau:",
+   "question": "Khối lượng tiền tệ cần thiết cho lưu thông tỷ lệ thuận với những nhân tố nào trong các nhân tố sau:",
    "options": [
-    "Tổng giá cả hàng hoá bán ra trên thị trường",
-    "Tổng số tiền thanh toán đến kỳ hạn phải trả",
-    "Tổng số tiền thanh toán khấu trừ cho nhau",
-    "Số vòng lưu thông trung bình của đồng tiền trong một khoảng thời gian nhất định"
+    "Tổng giá cả hàng hóa bán ra và tổng số tiền thanh toán đến kỳ hạn phải trả",
+    "Tổng số tiền thanh toán được khấu trừ cho nhau",
+    "Số vòng lưu thông trung bình của đồng tiền",
+    "Tốc độ lưu thông của tiền tệ"
    ],
    "answer": 0,
-   "explanation": "Quy luật giá trị yêu cầu sản xuất dựa trên hao phí lao động xã hội cần thiết; phương án A gần nhất với yêu cầu về sản xuất.",
+   "explanation": "Theo quy luật lưu thông tiền tệ, lượng tiền cần thiết tỷ lệ thuận với tổng giá cả hàng hóa và các khoản thanh toán đến hạn; tỷ lệ nghịch với các khoản thanh toán bù trừ và tốc độ lưu thông tiền. Phương án A đã được gộp hai yếu tố tỷ lệ thuận để bảo đảm chỉ có một đáp án.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20380,7 +20380,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -20392,15 +20392,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Giá cả của hàng hóa trên thị trường được quyết định bởi:",
+   "question": "Cơ sở của giá cả hàng hóa là gì?",
    "options": [
     "Giá trị của hàng hóa",
-    "Giá trị của tiền tệ",
-    "Qui mô của tư bản",
-    "Cung, cầu và cạnh tranh"
+    "Quy mô của tư bản",
+    "Số lượng người mua trên thị trường",
+    "Chi phí quảng cáo của doanh nghiệp"
    ],
    "answer": 0,
-   "explanation": "Quy luật giá trị vận động thông qua sự biến động của giá cả thị trường quanh giá trị.",
+   "explanation": "Giá trị hàng hóa là cơ sở của giá cả; cung – cầu và cạnh tranh làm giá cả thị trường biến động quanh giá trị. Câu hỏi được chuẩn hóa thành hỏi về cơ sở của giá cả để tránh nhầm với các nhân tố làm giá cả thị trường biến động.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20408,7 +20408,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -20420,15 +20420,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Trong mối quan hệ giữa “Giá cả” và “Giá trị” của hàng hóa thì:",
+   "question": "Giá cả hàng hóa là hình thức biểu hiện bằng tiền của yếu tố nào?",
    "options": [
-    "Giá cả là hình thức biểu hiện của Giá trị",
-    "Giá trị là cơ sở quyết định Giá cả",
-    "Giá cả lên xuống xoay quanh Giá trị",
-    "Giá cả có tác động trở lại Giá trị"
+    "Giá trị hàng hóa",
+    "Giá trị sử dụng của hàng hóa",
+    "Hao phí lao động cá biệt",
+    "Lợi nhuận của người bán"
    ],
-   "answer": 2,
-   "explanation": "Điều kiện trực tiếp để chủ nghĩa tư bản hình thành là đông đảo người lao động bị tách khỏi tư liệu sản xuất và phải bán sức lao động; đồng thời tư liệu sản xuất tập trung vào tay nhà tư bản.",
+   "answer": 0,
+   "explanation": "Giá cả là hình thức biểu hiện bằng tiền của giá trị hàng hóa. Câu hỏi và các phương án được chuẩn hóa để chỉ còn một đáp án đúng.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20436,7 +20436,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -20483,8 +20483,8 @@
     "Sự biến động của tiền tệ",
     "Sự điều chỉnh hoạt động của người sản xuất kinh doanh"
    ],
-   "answer": 3,
-   "explanation": "Tiền trở thành tư bản khi được đưa vào vận động nhằm tạo ra giá trị tăng thêm/giá trị thặng dư.",
+   "answer": 0,
+   "explanation": "Quy luật giá trị biểu hiện sự vận động thông qua sự biến động của giá cả hàng hóa trên thị trường, trong đó giá cả xoay quanh giá trị.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20616,7 +20616,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Sự k hác biệt giữa Công thức lưu thông hàng hóa giản đơn  (H - T - H) và Công thức chung của tư bản (T - H - T’) biểu hiện ở:",
+   "question": "Sự k hác biệt giữa Công thức lưu thông hàng hóa giản đơn (H - T - H) và Công thức chung của tư bản (T - H - T’) biểu hiện ở:",
    "options": [
     "Các nhân tố cấu thành",
     "Giới hạn của sự vận động",
@@ -20672,15 +20672,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Những điều kiện cần thiết để  sức lao động trở thành hàng hoá dưới chủ nghĩa tư bản là:",
+   "question": "Những điều kiện cần thiết để sức lao động trở thành hàng hoá dưới chủ nghĩa tư bản là:",
    "options": [
     "Người lao động tự nguyện đi làm thuê",
     "Người lao động bị tước đoạt hết tư liệu sản xuất",
     "Người lao động muốn được giàu có",
-    "Người lao động có quyền sở hữu năng lực lao động của mình"
+    "Người lao động tự do về thân thể, có quyền sở hữu sức lao động nhưng bị tách khỏi tư liệu sản xuất"
    ],
    "answer": 3,
-   "explanation": "Người lao động phải có quyền định đoạt sức lao động của mình; đồng thời bị tách khỏi tư liệu sản xuất. Đây là một nửa của điều kiện hai mặt.",
+   "explanation": "Sức lao động trở thành hàng hóa khi người lao động tự do về thân thể, có quyền định đoạt sức lao động của mình, đồng thời bị tách khỏi tư liệu sản xuất và phải bán sức lao động để sống. Phương án D đã được bổ sung đầy đủ hai điều kiện.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -20688,7 +20688,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -20700,7 +20700,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Giá trị của “ Hàng hoá - Sức lao động”  khác với các hàng hoá thông thường ở chỗ:",
+   "question": "Giá trị của “ Hàng hoá - Sức lao động” khác với các hàng hoá thông thường ở chỗ:",
    "options": [
     "Không do thời gian lao động xã hội cần thiết quyết định",
     "Không bao hàm các yếu tố tinh thần và lịch sử",
@@ -20733,7 +20733,7 @@
     "Chi phí để tái tạo sức lao động của công nhân",
     "Chi phí để thoả mãn nhu cầu văn hoá, tinh thần của công nhân",
     "Chi phí đào tạo nghề của công nhân",
-    "Chi phí tổ chức quản lý trong quá trình lao động của công  nhân"
+    "Chi phí tổ chức quản lý trong quá trình lao động của công nhân"
    ],
    "answer": 0,
    "explanation": "Giá trị sức lao động trước hết gồm giá trị tư liệu sinh hoạt cần thiết để tái sản xuất sức lao động; chi phí đào tạo và yếu tố lịch sử–tinh thần cũng có thể được tính vào.",
@@ -20898,7 +20898,7 @@
    "difficulty": "nhận biết",
    "question": "Bản chất của “Tư bản” là:",
    "options": [
-    "Một quan hệ  xã hội",
+    "Một quan hệ xã hội",
     "Một phương tiện đầu tư sinh lợi",
     "Một giá trị đem lại giá trị tăng thêm",
     "Một phương thức chiếm đoạt lao động của người công nhân làm thuê"
@@ -21011,7 +21011,7 @@
    "question": "Ý nghĩa của việc phân chia tư bản thành “Tư bản bất biến” và “Tư bản khả biến” là nhằm xác định: giá trị hàng hoá",
    "options": [
     "Nguồn gốc tạo ra giá trị thặng dư",
-    "Nguồn gốc của hai bộ phận: giá trị cũ chuyển dịch  và giá trị mới sáng tạo  trong",
+    "Nguồn gốc của hai bộ phận: giá trị cũ chuyển dịch và giá trị mới sáng tạo trong",
     "Phương thức chu chuyển giá trị của từng bộ phận tư bản",
     "Phương thức bóc lột của nhà tư bản"
    ],
@@ -21036,7 +21036,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "“Tỷ suất giá trị thặng dư”  là khái niệm phản ánh:",
+   "question": "“Tỷ suất giá trị thặng dư” là khái niệm phản ánh:",
    "options": [
     "Tỷ suất bóc lột của nhà tư bản",
     "Hiệu quả của việc đầu tư tư bản",
@@ -21064,15 +21064,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Những phương pháp làm tăng “Khối lượng giá trị thặng dư” là:",
+   "question": "Biện pháp nào trực tiếp làm tăng khối lượng giá trị thặng dư thông qua việc mở rộng quy mô tư bản khả biến?",
    "options": [
-    "Tăng tỷ suất bóc lột",
-    "Giảm giá trị sức lao động",
+    "Giảm số lượng công nhân làm thuê",
+    "Rút ngắn ngày lao động",
     "Tăng số lượng công nhân làm thuê",
-    "Giảm chi phí quản lý"
+    "Giảm quy mô sản xuất"
    ],
    "answer": 2,
-   "explanation": "Khối lượng giá trị thặng dư tăng khi tăng số công nhân được bóc lột; về tổng quát còn phụ thuộc tỷ suất m’ và quy mô tư bản khả biến.",
+   "explanation": "Khối lượng giá trị thặng dư M = m' × V. Một cách trực tiếp để làm tăng khối lượng giá trị thặng dư là tăng số lượng công nhân làm thuê (tăng quy mô tư bản khả biến); các yếu tố khác có thể tác động thông qua m'. Câu hỏi được thu hẹp để có một đáp án duy nhất.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -21080,7 +21080,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -21122,13 +21122,13 @@
    "difficulty": "nhận biết",
    "question": "Những nhân tố giả định là không biến đổi trong phương pháp sản xuất giá trị thặng dư tuyệt đối là:",
    "options": [
-    "Giá trị sức lao động",
-    "Thời gian lao động cần thiết",
-    "Độ dài của ngày lao động",
-    "Thời gian lao động thặng dư"
+    "Giá trị sức lao động (do đó thời gian lao động tất yếu) không đổi",
+    "Độ dài ngày lao động không đổi",
+    "Thời gian lao động thặng dư không đổi",
+    "Năng suất lao động xã hội tăng lên"
    ],
    "answer": 0,
-   "explanation": "Trong phương pháp tuyệt đối, thời gian lao động cần thiết (và giá trị sức lao động) được giả định không đổi; ngày lao động được kéo dài.",
+   "explanation": "Trong phương pháp sản xuất giá trị thặng dư tuyệt đối, giá trị sức lao động và thời gian lao động tất yếu được giả định không đổi; nhà tư bản kéo dài ngày lao động để tăng thời gian lao động thặng dư. Phương án A đã gộp hai cách diễn đạt tương đương.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -21136,7 +21136,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -21152,7 +21152,7 @@
    "options": [
     "Ngang bằng với độ dài tự nhiên của một ngày đêm",
     "Ngang bằng với thời gian lao động cần thiết",
-    "Vượt quá thời gian tái tạo ra giá trị sức lao động của công  nhân",
+    "Vượt quá thời gian tái tạo ra giá trị sức lao động của công nhân",
     "Đạt tới giới hạn về thể chất và tinh thần của người lao động"
    ],
    "answer": 3,
@@ -21232,7 +21232,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Hai phương pháp sản xuất giá trị thặng dư tuyệt đối  và tương đối có điểm chung (giống nhau) là:",
+   "question": "Hai phương pháp sản xuất giá trị thặng dư tuyệt đối và tương đối có điểm chung (giống nhau) là:",
    "options": [
     "Làm cho công nhân bị tổn hại nhiều hơn",
     "Làm tăng tỷ suất bóc lột của nhà tư bản",
@@ -21260,7 +21260,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Tiền công tư bản chủ nghĩa  là:",
+   "question": "Tiền công tư bản chủ nghĩa là:",
    "options": [
     "Giá trị do lao động của công nhân tạo ra",
     "Giá trị sức lao động của công nhân",
@@ -21316,7 +21316,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Mục đích trực tiếp của nền sản xuất tư bản chủ nghĩa  là:",
+   "question": "Mục đích trực tiếp của nền sản xuất tư bản chủ nghĩa là:",
    "options": [
     "Sản xuất ra ngày càng nhiều của cải vật chất cho xã hội",
     "Mở rộng phạm vi thống trị của quan hệ sản xuất TBCN",
@@ -21372,7 +21372,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "thông hiểu",
-   "question": "“Qui luật sản xuất giá trị thặng dư”  là qui luật kinh tế cơ bản của phương thức sản xuất tư bản chủ nghĩa vì: * Tích lũy Tư bản                                                                         Tuần hoàn & Chu chuyển của Tư bản -----------",
+   "question": "“Qui luật sản xuất giá trị thặng dư” là qui luật kinh tế cơ bản của phương thức sản xuất tư bản chủ nghĩa vì: * Tích lũy Tư bản Tuần hoàn & Chu chuyển của Tư bản -----------",
    "options": [
     "Qui định mục đích và phương tiện để đạt tới mục đích của chủ nghĩa tư bản",
     "Quyết định sự vận động của phương thức sản xuất tư bản chủ nghĩa",
@@ -21568,7 +21568,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nguyên nhân của “Nạn nhân khẩu thừa tương đối”  (thất nghiệp) dưới chủ nghĩa tư bản là do:",
+   "question": "Nguyên nhân của “Nạn nhân khẩu thừa tương đối” (thất nghiệp) dưới chủ nghĩa tư bản là do:",
    "options": [
     "Cấu tạo hữu cơ của tư bản ngày càng tăng",
     "Kỹ thuật - công nghệ ngày càng tiến bộ",
@@ -21736,7 +21736,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Tiêu chí để phân biệt hai khái niệm “Tư bản cố định”  và “Tư bản lưu động”  là dựa vào:",
+   "question": "Tiêu chí để phân biệt hai khái niệm “Tư bản cố định” và “Tư bản lưu động” là dựa vào:",
    "options": [
     "Tốc độ chu chuyển giá trị nhanh hay chậm",
     "Phương thức chu chuyển giá trị",
@@ -21988,7 +21988,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "“Chi phí sản xuất tư bản chủ nghĩa”  là:",
+   "question": "“Chi phí sản xuất tư bản chủ nghĩa” là:",
    "options": [
     "Chi phí về lao động sống và lao động quá khứ",
     "Chi phí về tư bản bất biến và tư bản khả biến",
@@ -22044,7 +22044,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nhận định nào  trong những nhận định sau về “Lợi nhuận tư bản chủ nghĩa” là không chính xác: trị thặng dư",
+   "question": "Nhận định nào trong những nhận định sau về “Lợi nhuận tư bản chủ nghĩa” là không chính xác: trị thặng dư",
    "options": [
     "Lợi nhuận là khoản chênh lệch giữa giá bán và chi phí sản xuất tab chủ nghĩa",
     "Lợi nhuận là kết quả của tổng tư bản đầu tư trong sản xuất kinh doanh",
@@ -22184,7 +22184,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "“Cạnh tranh trong một ngành”  và “Cạnh tranh giữa các ngành” trong xã hội tư bản có sự khác biệt về:",
+   "question": "“Cạnh tranh trong một ngành” và “Cạnh tranh giữa các ngành” trong xã hội tư bản có sự khác biệt về:",
    "options": [
     "Nội dung",
     "Mục đích",
@@ -22214,13 +22214,13 @@
    "difficulty": "nhận biết",
    "question": "Trong xã hội tư bản, sự cạnh tranh và di chuyển tư bản giữa các ngành diễn ra là do sự khác biệt về:",
    "options": [
-    "Chi phí sản xuất",
-    "Kết cấu của tư bản đầu tư",
-    "Tỷ suất giá trị thặng dư",
-    "Khối lượng giá trị thặng dư"
+    "Chi phí sản xuất giống nhau giữa các ngành",
+    "Tỷ suất lợi nhuận giữa các ngành khác nhau",
+    "Tỷ suất giá trị thặng dư giống nhau giữa các ngành",
+    "Khối lượng hàng hóa sản xuất ra bằng nhau"
    ],
    "answer": 1,
-   "explanation": "Tư bản di chuyển giữa ngành có tỷ suất lợi nhuận khác nhau; chênh lệch này gắn với cấu tạo tư bản và điều kiện sản xuất.",
+   "explanation": "Tư bản di chuyển giữa các ngành do chênh lệch tỷ suất lợi nhuận. Sự di chuyển này tiếp tục làm bình quân hóa tỷ suất lợi nhuận giữa các ngành.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -22228,7 +22228,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -22268,7 +22268,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "“Tỷ suất lợi nhuận bình quân”  trong nền kinh tế tư bản chủ nghĩa phụ thuộc vào:",
+   "question": "“Tỷ suất lợi nhuận bình quân” trong nền kinh tế tư bản chủ nghĩa phụ thuộc vào:",
    "options": [
     "Tổng tư bản đầu tư trong toàn xã hội",
     "Tỷ suất giá trị thặng dư của từng ngành",
@@ -22520,7 +22520,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Trong quá trình phát triển của chủ nghĩa tư bản, Tỷ suất lợi tức  có xu hướng giảm là do:",
+   "question": "Trong quá trình phát triển của chủ nghĩa tư bản, Tỷ suất lợi tức có xu hướng giảm là do:",
    "options": [
     "Khối lượng lợi nhuận có xu hướng giảm",
     "Tỷ suất lợi nhuận bình quân có xu hướng giảm",
@@ -22607,7 +22607,7 @@
    "question": "Đặc điểm phát triển của chủ nghĩa tư bản trong nông nghiệp là: ruộng đất độ tư hữu ruộng đất kinh doanh tư bản chủ nghĩa",
    "options": [
     "Thủ tiêu phương thức kinh doanh theo kiểu phong kiến và xoá bỏ chế độ tư hữu",
-    "Chỉ thủ tiêu phương thức kinh doanh theo kiểu phong kiến chứ không xóa bỏ  chế",
+    "Chỉ thủ tiêu phương thức kinh doanh theo kiểu phong kiến chứ không xóa bỏ chế",
     "Duy trì căn bản kinh tế phong ki ến, bằng cải cách chuyển dần sang phương thức",
     "Xóa bỏ kinh tế địa chủ phong kiến và phát triển kinh tế tư bản chủ nghĩa"
    ],
@@ -22632,7 +22632,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nguyên nhân trực tiếp đưa tới sự ra đời của Chủ nghĩa Tư bản Độc quyền  là do:",
+   "question": "Nguyên nhân trực tiếp đưa tới sự ra đời của Chủ nghĩa Tư bản Độc quyền là do:",
    "options": [
     "Cuộc đấu tranh của giai cấp công nhân",
     "Sự phát triển mạnh mẽ của lực lượng sản xuất",
@@ -22716,7 +22716,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Tư bản Độc quyền  là tổ chức liên minh giữa các nhà tư bản nhằm mục đích trực tiếp là:",
+   "question": "Tư bản Độc quyền là tổ chức liên minh giữa các nhà tư bản nhằm mục đích trực tiếp là:",
    "options": [
     "Khống chế việc sản xuất và tiêu thụ",
     "Tăng sức mạnh trong cạnh tranh",
@@ -22912,15 +22912,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Các cường quốc đế quốc xâm chiếm thuộc địa là nhằm:",
+   "question": "Mục tiêu kinh tế chủ yếu của các cường quốc tư bản khi xâm chiếm thuộc địa là gì?",
    "options": [
-    "Vơ vét nguyên liệu",
-    "Bóc lột nhân công",
-    "Mở rộng thị trường tiên thụ",
-    "Thực hiện các mục tiêu chính trị, quân sự"
+    "Chiếm nguồn nguyên liệu, nhân công, thị trường tiêu thụ và địa bàn đầu tư",
+    "Bảo đảm bình đẳng kinh tế giữa các quốc gia",
+    "Thúc đẩy quyền tự chủ kinh tế của thuộc địa",
+    "Xóa bỏ cạnh tranh giữa các cường quốc"
    ],
    "answer": 0,
-   "explanation": "Thuộc địa cung cấp nguyên liệu, nhân công, thị trường và địa bàn đầu tư; trong các lựa chọn, vơ vét nguyên liệu là mục tiêu kinh tế trực tiếp tiêu biểu.",
+   "explanation": "Các cường quốc tư bản xâm chiếm thuộc địa nhằm nhiều mục tiêu kinh tế và chính trị: tìm nguyên liệu, nhân công, thị trường tiêu thụ và địa bàn đầu tư. Phương án A được viết lại để bao quát mục tiêu kinh tế chủ yếu, tránh nhiều đáp án đúng.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -22928,7 +22928,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -22968,7 +22968,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nguyên nhân trực tiếp hình thành “Lợi nhuận độc quyền cao”  ở các nước tư bản chủ nghĩa là do:",
+   "question": "Nguyên nhân trực tiếp hình thành “Lợi nhuận độc quyền cao” ở các nước tư bản chủ nghĩa là do:",
    "options": [
     "Chiếm đoạt lao động không công trong các doanh nghiệp độc quyền",
     "Chiếm đoạt lao động không công trong các doanh nghiệp không độc quyền",
@@ -22996,7 +22996,7 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Nguyên nhân ra đời và phát triển của Chủ nghĩa Tư bản  Độc quyền - Nhà nước là do:",
+   "question": "Nguyên nhân ra đời và phát triển của Chủ nghĩa Tư bản Độc quyền - Nhà nước là do:",
    "options": [
     "Sự phát triển và trình độ xã hội hóa ngày càng cao của lực lượng sản xuất",
     "Sự phát triển mạnh mẽ của cuộc cách mạng khoa học - công nghệ hiện đại",
@@ -23108,15 +23108,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Những phương thức chủ yếu mà Tư bản Độc quyền sử dụng để lũng đoạn bộ máy nhà nước là:",
+   "question": "Một phương thức để tư bản độc quyền tác động trực tiếp đến bộ máy nhà nước tư sản là gì?",
    "options": [
-    "Lập ra các tổ chức, các hiệp hội chi phối đường lối của nhà nước",
-    "Cử đại diện tham gia vào bộ máy nhà nước",
-    "Tham gia vào hội đồng quản trị của các cơ quan nhà nước",
-    "Mua cổ phần, cổ phiếu của các doanh nghiệp nhà nước"
+    "Tự giải thể các tổ chức độc quyền",
+    "Đưa đại diện của mình tham gia bộ máy nhà nước",
+    "Trao toàn bộ quyền quản lý cho người lao động",
+    "Ngừng tham gia vào hoạt động chính trị"
    ],
    "answer": 1,
-   "explanation": "Tư bản độc quyền tác động trực tiếp bằng cách đưa đại diện của mình tham gia và chi phối bộ máy nhà nước; các hiệp hội/lobby cũng là một phương thức.",
+   "explanation": "Một phương thức tác động trực tiếp của tư bản độc quyền đến bộ máy nhà nước là đưa đại diện của mình tham gia các cơ quan quyền lực và ảnh hưởng đến nhân sự, chính sách. Câu hỏi được giới hạn vào phương thức này.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -23124,7 +23124,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -23192,15 +23192,15 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "“Sở hữu nhà nước” ở các nước tư bản được hình thành bằng cách: hỗn hợp nhà nước - tư nhân",
+   "question": "Quốc hữu hóa doanh nghiệp tư nhân là một phương thức hình thành sở hữu nhà nước thông qua việc nào?",
    "options": [
-    "Nhà nước đầu tư xây dựng mới",
-    "Nhà nước tịch thu tư sản của các doanh nghiệp tư nhân",
-    "Nhà nước mua lại các doanh nghiệp tư nhân với giá cao",
-    "Nhà nước mua cổ phần của các doanh nghiệp tư nhân, hình thành doanh ngh iệp"
+    "Nhà nước đầu tư xây dựng một doanh nghiệp hoàn toàn mới",
+    "Nhà nước tiếp quản hoặc quốc hữu hóa doanh nghiệp tư nhân",
+    "Doanh nghiệp tư nhân tự phát hành cổ phiếu",
+    "Nhà nước cấp tín dụng cho doanh nghiệp tư nhân"
    ],
-   "answer": 0,
-   "explanation": "Sở hữu nhà nước có thể hình thành bằng đầu tư xây dựng mới, quốc hữu hóa/mua lại hoặc mua cổ phần; trong các lựa chọn A là cách trực tiếp.",
+   "answer": 1,
+   "explanation": "Sở hữu nhà nước trong chủ nghĩa tư bản có thể hình thành bằng nhiều con đường như đầu tư xây dựng mới, quốc hữu hóa hoặc mua cổ phần. Câu hỏi được chuẩn hóa để hỏi riêng về quốc hữu hóa doanh nghiệp tư nhân; phương án B là đáp án.",
    "solution": null,
    "source": {
     "name": "CK KTCT 2.pdf",
@@ -23208,7 +23208,7 @@
     "url": null
    },
    "verified": false,
-   "requiresReview": true,
+   "requiresReview": false,
    "answerStatus": "suy_luyen",
    "code": null
   },
@@ -23279,7 +23279,7 @@
    "question": "Mâu thuẫn cơ bản của chủ nghĩa tư bản hiện đại là: học công nghệ trong thực tiễn chất hữu hạn của thị trường Cách mạng xã hội chủ nghĩa & Hình thái kinh tế - xã hội Cộng sản chủ nghĩa --------",
    "options": [
     "Mâu thuẫn giữa tiềm lực khoa học công nghệ to lớn với khả năng ứng dụng khoa",
-    "Mâu thuẫn giữa khả năng mở rộng vô hạn độ  của nền sản xuất với không gian vật",
+    "Mâu thuẫn giữa khả năng mở rộng vô hạn độ của nền sản xuất với không gian vật",
     "Mâu thuẫn giữa tốc độ tăng trưởng cao với tỷ lệ lạm phát cao của nền kinh tế",
     "Mâu thuẫn giữa tỷ lệ lạm phát cao với tỷ lệ thất nghiệp cao của nền kinh tế"
    ],
@@ -23304,12 +23304,12 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Cách mạng xã hội chủ nghĩa  là cuộc cách mạng: nghĩa một xã hội mới, công bằng, dân chủ, văn minh hội",
+   "question": "Cách mạng xã hội chủ nghĩa là cuộc cách mạng: nghĩa một xã hội mới, công bằng, dân chủ, văn minh hội",
    "options": [
     "Nhằm thay thế chế độ tư bản (hoặc tiền tư bản) bằng chế độ xã hội xã hội chủ",
     "Do giai cấp công nhân lãnh đạo, cùng với nhân dân lao động đứng lên xây dựng",
     "Là quá trình cải biến một cách toàn diện trên tất cả các lĩnh vực của đời sống xã",
-    "Kết thúc khi đã xây dựng thành công chủ nghĩa xã hội  và chủ nghĩa cộng sản"
+    "Kết thúc khi đã xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản"
    ],
    "answer": 0,
    "explanation": "Cách mạng xã hội chủ nghĩa nhằm thay thế chế độ tư bản hoặc tiền tư bản bằng chế độ xã hội chủ nghĩa.",
@@ -23388,11 +23388,11 @@
    "topic": "Giá trị - tiền tệ",
    "type": "single",
    "difficulty": "nhận biết",
-   "question": "Lực lượng chính tham gia và tạo nên động  lực của cách mạng xã hội chủ nghĩa là: dân lao động",
+   "question": "Lực lượng chính tham gia và tạo nên động lực của cách mạng xã hội chủ nghĩa là: dân lao động",
    "options": [
     "Giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức cách mạng",
     "Giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức xã hội chủ nghĩa",
-    "Giai cấp công nhân, giai cấp nông dân và đông đảo các tầng lớp quần  chúng nhân",
+    "Giai cấp công nhân, giai cấp nông dân và đông đảo các tầng lớp quần chúng nhân",
     "Giai cấp công nhân, giai cấp nông dân và giai cấp tư sản dân tộc"
    ],
    "answer": 2,
@@ -26798,22 +26798,23 @@
  "meta": {
   "total": 957,
   "byChapter": {
-   "1": 71,
-   "2": 162,
-   "3": 191,
-   "4": 132,
+   "1": 70,
+   "2": 161,
+   "3": 173,
+   "4": 131,
    "5": 145,
-   "6": 135,
-   "Chưa phân loại": 149
+   "6": 134,
+   "Chưa phân loại": 143
   },
   "byType": {
    "single": 957
   },
   "answerStatus": {
-   "co_dap_an": 668,
-   "chua_co_dap_an": 317
+   "co_dap_an": 632,
+   "suy_luyen": 324,
+   "chua_co_dap_an": 1
   },
-  "withOptions": 980,
+  "withOptions": 957,
   "duplicates": 20
  }
 }
