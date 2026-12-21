@@ -13,13 +13,14 @@ export interface QuestionPerformance {
   mastered: boolean;
 }
 
-export const MASTERY_CORRECT_RATIO = 5;
-export const MASTERY_MIN_ANSWERS = 5;
+export const MASTERY_MIN_ANSWERS = 6;
 
+/** Nắm vững theo tiêu chí người dùng: số lần đúng bằng số lần sai, tối thiểu 6 lượt. */
 export function isMasteredByPerformance(correctCount: number, wrongCount: number, answeredCount: number): boolean {
   return answeredCount >= MASTERY_MIN_ANSWERS
     && correctCount > 0
-    && correctCount >= wrongCount * MASTERY_CORRECT_RATIO;
+    && correctCount === wrongCount
+    && correctCount + wrongCount === answeredCount;
 }
 
 function latestAnswers(state: AppState): Map<string, boolean> {
