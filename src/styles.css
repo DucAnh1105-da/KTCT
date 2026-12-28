@@ -491,3 +491,21 @@ button { touch-action: manipulation; }
   .theory-guide-heading { flex-direction: column; }
   .theory-original-heading { align-items: flex-start; }
 }
+
+
+/* Interactive chapter knowledge map */
+.map-interaction-toolbar { display:flex; align-items:center; justify-content:space-between; gap:12px; margin: 4px 0 16px; color:var(--muted); font-size:.86rem; }
+.map-toggle-button { border:1px solid var(--border); border-radius:9px; padding:7px 11px; background:var(--card); color:var(--accent); font:inherit; font-weight:650; cursor:pointer; }
+.map-toggle-button:hover { background:var(--accent-soft); }
+.knowledge-root { width:100%; text-align:left; border:0; background:transparent; cursor:pointer; font:inherit; }
+.knowledge-root strong { flex:1; }
+.knowledge-root .branch-count { color:var(--muted); font-size:.76rem; font-weight:500; white-space:nowrap; }
+.branch-chevron { color:var(--accent); font-size:1.2rem; font-weight:800; width:22px; text-align:center; }
+.knowledge-branch.is-expanded { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent-soft); }
+.knowledge-leaf { display:flex; align-items:flex-start; gap:9px; width:100%; text-align:left; border:0; cursor:pointer; font:inherit; color:var(--text); }
+.knowledge-leaf:hover, .knowledge-leaf.selected { background:var(--accent-soft); }
+.leaf-index { color:var(--accent); font-size:.74rem; font-weight:750; white-space:nowrap; }
+.concept-detail { margin-top:16px; padding:17px; border:1px solid var(--accent); border-radius:13px; background:var(--accent-soft); }
+.concept-detail h3 { margin:5px 0 8px; }
+.concept-detail p { color:var(--muted); }
+@media (max-width:640px) { .map-interaction-toolbar { align-items:flex-start; flex-direction:column; } .knowledge-tree { grid-template-columns:1fr; } }
