@@ -44,7 +44,7 @@ export default function Theory() {
             <span>Chọn chương học</span>
             <select value={chapter} onChange={(e) => setChapter(e.target.value)}>
               {guide.chapters.map((item) => <option key={item.id} value={item.id}>{item.title} · {item.subtitle}</option>)}
-              <option value="all">Tất cả chương (bài tập)</option>
+              <option value="all">Tất cả chương</option>
             </select>
           </label>
           <div className="theory-tabs" role="tablist" aria-label="Nội dung lý thuyết">
