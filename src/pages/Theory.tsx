@@ -4,7 +4,7 @@ import { useStore } from "../context";
 import guide from "../data/theory-guide.json";
 
 type Tab = "map" | "videos" | "calc";
-const playlistEmbed = "https://www.youtube-nocookie.com/embed/videoseries?list=PLIxiL2T0TdXF5rxQZXbUDl0W8sG7atn12";
+const playlistEmbed = "https://www.youtube-nocookie.com/embed/videoseries?list=PLIxiL2T0TdXFXjyTGv6KfYRNaGIgXpdWZ";
 const featuredEmbed = "https://www.youtube-nocookie.com/embed/z8dEtOLY-uY";
 
 function renderBlocks(text: string) {
@@ -17,6 +17,8 @@ export default function Theory() {
   const [chapter, setChapter] = useState("1");
   const [selectedId, setSelectedId] = useState<string>(theory[0]?.id ?? "");
   const [tab, setTab] = useState<Tab>("map");
+  const [expandedBranches, setExpandedBranches] = useState<string[]>([]);
+  const [selectedConcept, setSelectedConcept] = useState<{ chapter: string; branch: string; concept: string } | null>(null);
   const activeGuide = guide.chapters.find((item) => item.id === chapter) ?? guide.chapters[0];
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -29,6 +31,9 @@ export default function Theory() {
   const selected = filtered.find((t) => t.id === selectedId) ?? filtered[0] ?? null;
   const visibleGuides = chapter === "all" ? guide.chapters : activeGuide ? [activeGuide] : [];
   const exercises = guide.exercises.filter((item) => chapter === "all" || item.chapter === chapter);
+  const toggleBranch = (key: string) => setExpandedBranches((current) => current.includes(key) ? current.filter((item) => item !== key) : [...current, key]);
+  const allBranchKeys = visibleGuides.flatMap((item) => item.tree.map((_, index) => `${item.id}-${index}`));
+  const allExpanded = allBranchKeys.length > 0 && allBranchKeys.every((key) => expandedBranches.includes(key));
 
   return (
     <div>
@@ -64,15 +69,33 @@ export default function Theory() {
                   <Badge tone="info">{chapterGuide.tree.length} nhánh kiến thức</Badge>
                 </div>
                 <div className="knowledge-tree">
-                  {chapterGuide.tree.map((branch, index) => (
-                    <section className="knowledge-branch" key={branch.label}>
-                      <div className="knowledge-root"><span>{index + 1}</span>{branch.label}</div>
-                      <div className="knowledge-leaves">
-                        {branch.children.map((leaf) => <div className="knowledge-leaf" key={leaf}>{leaf}</div>)}
-                      </div>
-                    </section>
-                  ))}
+                  {chapterGuide.tree.map((branch, index) => {
+                    const branchKey = `${chapterGuide.id}-${index}`;
+                    const isExpanded = expandedBranches.includes(branchKey);
+                    return (
+                      <section className={`knowledge-branch ${isExpanded ? "is-expanded" : ""}`} key={branch.label}>
+                        <button type="button" className="knowledge-root" aria-expanded={isExpanded} onClick={() => toggleBranch(branchKey)}>
+                          <span>{index + 1}</span><strong>{branch.label}</strong><span className="branch-count">{branch.children.length} ý</span><span className="branch-chevron">{isExpanded ? "−" : "+"}</span>
+                        </button>
+                        {isExpanded && <div className="knowledge-leaves">
+                          {branch.children.map((leaf, leafIndex) => (
+                            <button type="button" className={`knowledge-leaf ${selectedConcept?.concept === leaf ? "selected" : ""}`} key={leaf} onClick={() => setSelectedConcept({ chapter: chapterGuide.title, branch: branch.label, concept: leaf })}>
+                              <span className="leaf-index">{index + 1}.{leafIndex + 1}</span>{leaf}
+                            </button>
+                          ))}
+                        </div>}
+                      </section>
+                    );
+                  })}
                 </div>
+                {selectedConcept && visibleGuides.some((item) => item.title === selectedConcept.chapter) && (
+                  <aside className="concept-detail" aria-live="polite">
+                    <div className="eyebrow">{selectedConcept.chapter} · {selectedConcept.branch}</div>
+                    <h3>{selectedConcept.concept}</h3>
+                    <p>Đây là một ý kiến thức thuộc nhánh trên. Hãy đối chiếu với giáo trình và ghi chú chi tiết bên dưới để bổ sung định nghĩa, đặc điểm, bản chất, mối quan hệ và ví dụ minh họa.</p>
+                    <button type="button" className="map-toggle-button" onClick={() => setSelectedConcept(null)}>Đóng nội dung đang chọn</button>
+                  </aside>
+                )}
                 <div className="exam-focus">
                   <h3><span>✦</span> Nội dung trọng tâm thường xuất hiện trong câu hỏi</h3>
                   <ul>{chapterGuide.focus.map((item) => <li key={item}>{item}</li>)}</ul>
@@ -89,10 +112,10 @@ export default function Theory() {
               <div><div className="eyebrow">{chapter === "all" ? "Học liệu video" : activeGuide.title}</div><h2>Video bài giảng</h2></div>
               <Badge tone="good">Nguồn do bạn cung cấp</Badge>
             </div>
-            <p className="muted-note">Danh sách phát được nhúng để bạn chọn bài tương ứng với chương đang học. Hiện chưa có metadata tiêu đề từng video để gắn chính xác từng video riêng lẻ cho từng chương.</p>
+            <p className="muted-note">Playlist mới bạn cung cấp được nhúng trực tiếp. Hiện website chưa có danh sách metadata từng video, vì vậy bộ lọc chương chưa thể tự phân loại từng video một cách đáng tin cậy. Khi có tiêu đề và liên kết video, từng chương sẽ có danh sách phát riêng.</p>
             <div className="video-frame-wrap"><iframe src={playlistEmbed} title="Playlist bài giảng Kinh tế chính trị" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
             <div className="video-resource-links">
-              <a href={guide.playlistUrl} target="_blank" rel="noreferrer">Mở toàn bộ playlist trên YouTube ↗</a>
+              <a href={guide.playlistUrl} target="_blank" rel="noreferrer">Mở playlist bài giảng mới trên YouTube ↗</a>
               <a href={guide.featuredVideoUrl} target="_blank" rel="noreferrer">Mở video bổ sung bạn gửi ↗</a>
             </div>
             <div className="featured-video">
