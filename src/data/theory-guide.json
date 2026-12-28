@@ -1,268 +1,388 @@
 {
+  "textbook": {
+    "title": "Giáo trình Kinh tế chính trị Mác – Lênin (dành cho bậc đại học hệ không chuyên lý luận chính trị)",
+    "publisher": "Bộ Giáo dục và Đào tạo; NXB Chính trị quốc gia Sự thật",
+    "year": 2021,
+    "isbn": "978-604-57-6588-3",
+    "basis": "Cấu trúc 6 chương theo mục lục giáo trình 2021. Nội dung sơ đồ là bản hệ thống hóa để ôn tập, không thay thế giáo trình và đề cương riêng của giảng viên.",
+    "references": [
+      "https://www.nxbctqg.org.vn/giao-trinh-kinh-te-chinh-tri-mac-lenin-danh-cho-bac-dai-hoc-he-khong-chuyen-ly-luan-chinh-tri--19.html",
+      "https://thuvienso.moj.gov.vn/Opac/DmdInfo.aspx?dmd_id=45557&mnuid=141&search_field=SUBJECT&search_id=10255"
+    ]
+  },
   "playlistUrl": "https://www.youtube.com/playlist?list=PLIxiL2T0TdXF5rxQZXbUDl0W8sG7atn12",
   "featuredVideoUrl": "https://www.youtube.com/watch?v=z8dEtOLY-uY",
   "chapters": [
     {
       "id": "1",
       "title": "Chương 1",
-      "subtitle": "Hàng hóa, tiền tệ, thị trường và giá trị thặng dư",
+      "subtitle": "Đối tượng, phương pháp nghiên cứu và chức năng của KTCT Mác – Lênin",
       "tree": [
         {
-          "label": "Sản xuất hàng hóa",
+          "label": "Sự ra đời và phát triển của KTCT",
           "children": [
-            "Điều kiện ra đời và tồn tại",
-            "Hàng hóa: giá trị sử dụng và giá trị",
-            "Lao động cụ thể và lao động trừu tượng",
-            "Lượng giá trị hàng hóa – thời gian lao động xã hội cần thiết"
+            "Bối cảnh ra đời của kinh tế chính trị tư sản cổ điển",
+            "C. Mác và Ph. Ăngghen phát triển học thuyết kinh tế chính trị",
+            "V. I. Lênin kế thừa và phát triển trong điều kiện lịch sử mới",
+            "Đối tượng và phạm vi nghiên cứu thay đổi theo tiến trình lịch sử"
           ]
         },
         {
-          "label": "Tiền tệ và thị trường",
+          "label": "Đối tượng nghiên cứu",
           "children": [
-            "Nguồn gốc, bản chất và chức năng tiền tệ",
-            "Quy luật giá trị và tác động",
-            "Cung – cầu, giá cả thị trường"
+            "Quan hệ xã hội giữa người với người trong sản xuất và trao đổi",
+            "Mối quan hệ giữa lực lượng sản xuất và quan hệ sản xuất",
+            "Quan hệ sản xuất và trao đổi trong mối liên hệ với kiến trúc thượng tầng",
+            "Các quy luật kinh tế chi phối hoạt động kinh tế – xã hội"
           ]
         },
         {
-          "label": "Giá trị thặng dư",
+          "label": "Phương pháp nghiên cứu",
           "children": [
-            "Tư bản bất biến (c), tư bản khả biến (v)",
-            "Giá trị mới (v + m), giá trị hàng hóa (c + v + m)",
-            "Tỷ suất và khối lượng giá trị thặng dư",
-            "Sản xuất giá trị thặng dư tuyệt đối và tương đối"
+            "Phương pháp duy vật biện chứng và duy vật lịch sử",
+            "Trừu tượng hóa khoa học",
+            "Kết hợp logic với lịch sử",
+            "Quan sát, thống kê, phân tích, tổng kết thực tiễn và các phương pháp liên ngành"
+          ]
+        },
+        {
+          "label": "Chức năng của khoa học KTCT",
+          "children": [
+            "Chức năng nhận thức: phát hiện bản chất và quy luật kinh tế",
+            "Chức năng thực tiễn: vận dụng tri thức vào hoạt động thực tiễn",
+            "Chức năng tư tưởng: góp phần xây dựng thế giới quan và lập trường",
+            "Chức năng phương pháp luận: cơ sở phương pháp cho các khoa học kinh tế"
           ]
         }
       ],
       "focus": [
-        "Phân biệt giá trị sử dụng – giá trị; lao động cụ thể – lao động trừu tượng.",
-        "Nêu nội dung, yêu cầu và tác động của quy luật giá trị.",
-        "Giải thích nguồn gốc giá trị thặng dư; phân biệt c và v.",
-        "Tính m, m’, M và cơ cấu giá trị hàng hóa."
-      ],
-      "calc": true
-    },
-    {
-      "id": "2",
-      "title": "Chương 2",
-      "subtitle": "Tích lũy, tuần hoàn và chu chuyển tư bản",
-      "tree": [
-        {
-          "label": "Tích lũy tư bản",
-          "children": [
-            "Nguồn gốc và bản chất tích lũy",
-            "Tích tụ và tập trung tư bản",
-            "Cấu tạo hữu cơ của tư bản"
-          ]
-        },
-        {
-          "label": "Tuần hoàn tư bản",
-          "children": [
-            "Tư bản tiền tệ → tư bản sản xuất → tư bản hàng hóa",
-            "Ba giai đoạn và ba chức năng",
-            "Điều kiện để tuần hoàn liên tục"
-          ]
-        },
-        {
-          "label": "Chu chuyển tư bản",
-          "children": [
-            "Thời gian sản xuất và thời gian lưu thông",
-            "Tốc độ chu chuyển n = 12/t",
-            "Tư bản cố định và tư bản lưu động",
-            "Hao mòn hữu hình và hao mòn vô hình"
-          ]
-        }
-      ],
-      "focus": [
-        "Trình bày ba giai đoạn, hình thái và chức năng của tuần hoàn tư bản.",
-        "Phân biệt tuần hoàn với chu chuyển tư bản.",
-        "Tính thời gian/tốc độ chu chuyển; phân biệt tư bản cố định và lưu động.",
-        "Phân tích tác động của tăng tốc độ chu chuyển."
-      ],
-      "calc": true
-    },
-    {
-      "id": "3",
-      "title": "Chương 3",
-      "subtitle": "Cạnh tranh và độc quyền trong nền kinh tế thị trường",
-      "tree": [
-        {
-          "label": "Cạnh tranh",
-          "children": [
-            "Cạnh tranh trong nội bộ ngành",
-            "Cạnh tranh giữa các ngành",
-            "Giá trị thị trường và lợi nhuận bình quân"
-          ]
-        },
-        {
-          "label": "Độc quyền",
-          "children": [
-            "Tích tụ và tập trung sản xuất",
-            "Tổ chức độc quyền và các hình thức",
-            "Tư bản tài chính, đầu sỏ tài chính",
-            "Xuất khẩu tư bản và phân chia thị trường thế giới"
-          ]
-        },
-        {
-          "label": "Quan hệ cạnh tranh – độc quyền",
-          "children": [
-            "Độc quyền không xóa bỏ cạnh tranh",
-            "Biểu hiện và tác động của độc quyền"
-          ]
-        }
-      ],
-      "focus": [
-        "Nêu nguyên nhân hình thành độc quyền.",
-        "Phân tích các đặc điểm kinh tế cơ bản của chủ nghĩa tư bản độc quyền.",
-        "Phân biệt xuất khẩu tư bản trực tiếp và gián tiếp.",
-        "Làm rõ quan hệ giữa cạnh tranh và độc quyền."
+        "Phân biệt đối tượng nghiên cứu của KTCT với đối tượng của các khoa học kinh tế chuyên ngành.",
+        "Nêu quá trình hình thành, phát triển của KTCT Mác – Lênin.",
+        "Giải thích trừu tượng hóa khoa học và vai trò của phương pháp này.",
+        "Trình bày đủ bốn chức năng: nhận thức, thực tiễn, tư tưởng, phương pháp luận."
       ],
       "calc": false
     },
     {
-      "id": "4",
-      "title": "Chương 4",
-      "subtitle": "Kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam",
+      "id": "2",
+      "title": "Chương 2",
+      "subtitle": "Hàng hóa, thị trường và vai trò của các chủ thể tham gia thị trường",
       "tree": [
         {
-          "label": "Kinh tế thị trường định hướng XHCN",
+          "label": "Sản xuất hàng hóa và hàng hóa",
           "children": [
-            "Khái niệm và tính tất yếu",
-            "Đặc trưng và bản chất",
-            "Quan hệ giữa Nhà nước, thị trường và xã hội"
+            "Điều kiện ra đời và tồn tại của sản xuất hàng hóa",
+            "Khái niệm và hai thuộc tính của hàng hóa: giá trị sử dụng, giá trị",
+            "Tính hai mặt của lao động sản xuất hàng hóa: lao động cụ thể và lao động trừu tượng",
+            "Lượng giá trị hàng hóa; thời gian lao động xã hội cần thiết; năng suất và cường độ lao động",
+            "Một số vấn đề về hàng hóa đặc biệt, dịch vụ và trao đổi trong điều kiện hiện nay"
           ]
         },
         {
-          "label": "Thể chế kinh tế",
+          "label": "Tiền tệ và giá cả",
           "children": [
-            "Thể chế kinh tế và thể chế kinh tế thị trường",
-            "Sở hữu và các thành phần kinh tế",
-            "Đồng bộ các yếu tố và loại thị trường",
-            "Gắn tăng trưởng với tiến bộ, công bằng xã hội"
+            "Nguồn gốc, bản chất của tiền tệ",
+            "Các chức năng cơ bản của tiền tệ",
+            "Giá cả và quan hệ giữa giá cả với giá trị",
+            "Quy luật giá trị: nội dung, yêu cầu và tác động"
+          ]
+        },
+        {
+          "label": "Thị trường và kinh tế thị trường",
+          "children": [
+            "Khái niệm, phân loại và vai trò của thị trường",
+            "Cơ chế thị trường và các quy luật kinh tế chủ yếu",
+            "Quy luật cung – cầu và tác động đến giá cả",
+            "Quy luật cạnh tranh và quy luật lưu thông tiền tệ"
+          ]
+        },
+        {
+          "label": "Các chủ thể tham gia thị trường",
+          "children": [
+            "Người sản xuất: mục tiêu, vai trò và trách nhiệm",
+            "Người tiêu dùng: lựa chọn và chủ quyền tiêu dùng",
+            "Các chủ thể trung gian: kết nối sản xuất với tiêu dùng",
+            "Nhà nước: điều tiết, kiến tạo môi trường và khắc phục khiếm khuyết thị trường"
           ]
         }
       ],
       "focus": [
-        "Phân biệt khái niệm thể chế và thể chế kinh tế.",
-        "Trình bày các nội dung hoàn thiện thể chế.",
-        "Phân tích vai trò của Nhà nước trong nền kinh tế thị trường định hướng XHCN.",
-        "Liên hệ thực tiễn Việt Nam bằng ví dụ phù hợp."
+        "Phân biệt giá trị sử dụng và giá trị; lao động cụ thể và lao động trừu tượng.",
+        "Phân tích hai điều kiện ra đời của sản xuất hàng hóa.",
+        "Trình bày các nhân tố ảnh hưởng đến lượng giá trị hàng hóa; phân biệt năng suất và cường độ lao động.",
+        "Nêu nội dung, yêu cầu và tác động của quy luật giá trị.",
+        "Phân biệt vai trò của người sản xuất, người tiêu dùng, trung gian và Nhà nước."
+      ],
+      "calc": false
+    },
+    {
+      "id": "3",
+      "title": "Chương 3",
+      "subtitle": "Giá trị thặng dư trong nền kinh tế thị trường",
+      "tree": [
+        {
+          "label": "Lý luận giá trị thặng dư",
+          "children": [
+            "Công thức chung của tư bản và mâu thuẫn của công thức chung",
+            "Hàng hóa sức lao động: điều kiện trở thành hàng hóa, giá trị và giá trị sử dụng",
+            "Quá trình sản xuất giá trị thặng dư; tư bản bất biến (c) và tư bản khả biến (v)",
+            "Tỷ suất giá trị thặng dư và khối lượng giá trị thặng dư",
+            "Giá trị thặng dư tuyệt đối, tương đối và siêu ngạch"
+          ]
+        },
+        {
+          "label": "Tiền công và tái sản xuất sức lao động",
+          "children": [
+            "Bản chất tiền công dưới chủ nghĩa tư bản",
+            "Các hình thức tiền công cơ bản",
+            "Tiền công danh nghĩa và tiền công thực tế"
+          ]
+        },
+        {
+          "label": "Tích lũy tư bản",
+          "children": [
+            "Nguồn gốc và bản chất của tích lũy tư bản",
+            "Tái sản xuất giản đơn và tái sản xuất mở rộng",
+            "Tích tụ tư bản và tập trung tư bản",
+            "Cấu tạo hữu cơ của tư bản và các nhân tố ảnh hưởng",
+            "Bần cùng hóa tương đối của giai cấp công nhân theo lý luận Mác"
+          ]
+        },
+        {
+          "label": "Tuần hoàn, chu chuyển và các hình thức biểu hiện",
+          "children": [
+            "Ba giai đoạn, ba hình thái và ba chức năng của tuần hoàn tư bản",
+            "Thời gian và tốc độ chu chuyển; tư bản cố định và tư bản lưu động",
+            "Chi phí sản xuất tư bản chủ nghĩa, lợi nhuận và tỷ suất lợi nhuận",
+            "Lợi nhuận bình quân, giá cả sản xuất; lợi tức và địa tô tư bản chủ nghĩa"
+          ]
+        }
+      ],
+      "focus": [
+        "Giải thích vì sao sức lao động là hàng hóa đặc biệt và là nguồn gốc của giá trị thặng dư.",
+        "Phân biệt c, v, giá trị mới và giá trị hàng hóa; tính m′ và M.",
+        "So sánh phương pháp sản xuất giá trị thặng dư tuyệt đối, tương đối và siêu ngạch.",
+        "Phân biệt tích tụ với tập trung tư bản; giải thích cấu tạo hữu cơ của tư bản.",
+        "Phân biệt tuần hoàn với chu chuyển; tư bản cố định với tư bản lưu động.",
+        "Phân biệt giá trị thặng dư, lợi nhuận, lợi nhuận bình quân, lợi tức và địa tô."
+      ],
+      "calc": true
+    },
+    {
+      "id": "4",
+      "title": "Chương 4",
+      "subtitle": "Cạnh tranh và độc quyền trong nền kinh tế thị trường",
+      "tree": [
+        {
+          "label": "Cạnh tranh trong nền kinh tế thị trường",
+          "children": [
+            "Khái niệm, nguyên nhân và vai trò của cạnh tranh",
+            "Cạnh tranh trong nội bộ ngành và hình thành giá trị thị trường",
+            "Cạnh tranh giữa các ngành và sự hình thành lợi nhuận bình quân",
+            "Cạnh tranh trong điều kiện kinh tế thị trường hiện đại"
+          ]
+        },
+        {
+          "label": "Độc quyền trong chủ nghĩa tư bản",
+          "children": [
+            "Tích tụ và tập trung sản xuất dẫn đến độc quyền",
+            "Các hình thức tổ chức độc quyền",
+            "Tư bản tài chính và đầu sỏ tài chính",
+            "Xuất khẩu tư bản; phân chia thị trường thế giới về kinh tế và lãnh thổ"
+          ]
+        },
+        {
+          "label": "Độc quyền nhà nước và biểu hiện hiện đại",
+          "children": [
+            "Nguyên nhân hình thành chủ nghĩa tư bản độc quyền nhà nước",
+            "Bản chất và cơ chế kết hợp sức mạnh độc quyền tư nhân với nhà nước tư sản",
+            "Biểu hiện mới của độc quyền và độc quyền nhà nước trong điều kiện ngày nay",
+            "Vai trò lịch sử của chủ nghĩa tư bản theo cách tiếp cận của giáo trình"
+          ]
+        },
+        {
+          "label": "Quan hệ giữa cạnh tranh và độc quyền",
+          "children": [
+            "Độc quyền nảy sinh từ cạnh tranh và tích tụ, tập trung sản xuất",
+            "Độc quyền không thủ tiêu cạnh tranh mà làm cạnh tranh đa dạng, gay gắt hơn",
+            "Tác động của độc quyền đối với sản xuất, phân phối và thị trường"
+          ]
+        }
+      ],
+      "focus": [
+        "Phân biệt cạnh tranh nội bộ ngành và cạnh tranh giữa các ngành.",
+        "Giải thích quá trình hình thành độc quyền từ tích tụ và tập trung sản xuất.",
+        "Trình bày các đặc điểm kinh tế của chủ nghĩa tư bản độc quyền.",
+        "Phân biệt xuất khẩu tư bản trực tiếp và gián tiếp.",
+        "Phân tích nguyên nhân, bản chất của độc quyền nhà nước và mối quan hệ cạnh tranh – độc quyền."
       ],
       "calc": false
     },
     {
       "id": "5",
       "title": "Chương 5",
-      "subtitle": "Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế",
+      "subtitle": "Kinh tế thị trường định hướng xã hội chủ nghĩa và các quan hệ lợi ích kinh tế ở Việt Nam",
       "tree": [
         {
-          "label": "Công nghiệp hóa – hiện đại hóa",
+          "label": "Kinh tế thị trường định hướng XHCN ở Việt Nam",
           "children": [
-            "Khái niệm, tính tất yếu và đặc điểm",
-            "Nội dung cơ bản trong bối cảnh cách mạng công nghiệp",
-            "Phát triển lực lượng sản xuất và nguồn nhân lực"
+            "Khái niệm kinh tế thị trường định hướng XHCN",
+            "Tính tất yếu khách quan của phát triển mô hình này ở Việt Nam",
+            "Đặc trưng về mục tiêu, sở hữu, thành phần kinh tế và quản lý",
+            "Quan hệ giữa Nhà nước, thị trường và xã hội",
+            "Phát triển kinh tế gắn với tiến bộ, công bằng xã hội và bảo vệ môi trường"
           ]
         },
         {
-          "label": "Hội nhập kinh tế quốc tế",
+          "label": "Hoàn thiện thể chế kinh tế thị trường định hướng XHCN",
           "children": [
-            "Khái niệm và tính tất yếu",
-            "Nguyên tắc, nội dung và hình thức hội nhập",
-            "Cơ hội, thách thức và định hướng của Việt Nam"
+            "Khái niệm thể chế và thể chế kinh tế thị trường",
+            "Hoàn thiện thể chế về sở hữu và phát triển các thành phần kinh tế",
+            "Phát triển đồng bộ các yếu tố thị trường và các loại thị trường",
+            "Gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và hội nhập",
+            "Nâng cao năng lực lãnh đạo, quản lý nhà nước và sự tham gia của nhân dân"
+          ]
+        },
+        {
+          "label": "Các quan hệ lợi ích kinh tế",
+          "children": [
+            "Khái niệm, bản chất và các nhân tố ảnh hưởng đến lợi ích kinh tế",
+            "Các chủ thể và quan hệ lợi ích: cá nhân, doanh nghiệp, người lao động, Nhà nước và xã hội",
+            "Sự thống nhất và mâu thuẫn giữa các lợi ích kinh tế",
+            "Vai trò của Nhà nước trong bảo đảm hài hòa lợi ích"
+          ]
+        },
+        {
+          "label": "Phương thức bảo đảm hài hòa lợi ích",
+          "children": [
+            "Thực hiện lợi ích kinh tế theo nguyên tắc thị trường và pháp luật",
+            "Phân phối thu nhập hợp lý; kết hợp lợi ích trước mắt và lâu dài",
+            "Ngăn ngừa quan hệ lợi ích tiêu cực và bảo vệ nhóm yếu thế",
+            "Tạo động lực phát triển đồng thời bảo đảm công bằng xã hội"
           ]
         }
       ],
       "focus": [
-        "Nêu tính tất yếu và nội dung công nghiệp hóa, hiện đại hóa.",
-        "Phân tích tác động của khoa học – công nghệ và nguồn nhân lực.",
-        "Phân biệt các cấp độ liên kết kinh tế quốc tế.",
-        "Đánh giá cơ hội, thách thức của hội nhập đối với Việt Nam."
+        "Nêu khái niệm, tính tất yếu và các đặc trưng của kinh tế thị trường định hướng XHCN ở Việt Nam.",
+        "Phân tích vai trò của Nhà nước và quan hệ Nhà nước – thị trường – xã hội.",
+        "Trình bày các nội dung hoàn thiện thể chế kinh tế thị trường định hướng XHCN.",
+        "Phân biệt lợi ích cá nhân, tập thể, doanh nghiệp, Nhà nước và xã hội; phân tích sự thống nhất và mâu thuẫn giữa chúng.",
+        "Nêu các phương thức bảo đảm hài hòa lợi ích kinh tế."
       ],
       "calc": false
     },
     {
       "id": "6",
       "title": "Chương 6",
-      "subtitle": "Hội nhập kinh tế quốc tế của Việt Nam",
+      "subtitle": "Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam",
       "tree": [
         {
-          "label": "Cơ sở hội nhập",
+          "label": "Công nghiệp hóa, hiện đại hóa ở Việt Nam",
           "children": [
-            "Khái niệm và sự cần thiết khách quan",
-            "Toàn cầu hóa và các xu thế kinh tế quốc tế"
+            "Khái niệm, mục tiêu và tính tất yếu của công nghiệp hóa, hiện đại hóa",
+            "Bối cảnh và đặc điểm công nghiệp hóa, hiện đại hóa ở Việt Nam",
+            "Quan điểm và nội dung cơ bản của công nghiệp hóa, hiện đại hóa",
+            "Phát triển lực lượng sản xuất, khoa học – công nghệ và đổi mới sáng tạo",
+            "Phát triển nguồn nhân lực, kết cấu hạ tầng và cơ cấu kinh tế"
           ]
         },
         {
-          "label": "Nội dung và hình thức",
+          "label": "Công nghiệp hóa gắn với kinh tế tri thức và phát triển bền vững",
           "children": [
-            "Ngoại thương, đầu tư và hợp tác quốc tế",
-            "Quan hệ song phương và đa phương",
-            "PTA → FTA → CU → Thị trường chung → Liên minh kinh tế/tiền tệ"
+            "Vai trò của tri thức, khoa học – công nghệ và chuyển đổi số",
+            "Công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn",
+            "Phát triển các ngành và lĩnh vực có lợi thế",
+            "Gắn tăng trưởng với bảo vệ môi trường và sử dụng hiệu quả tài nguyên"
           ]
         },
         {
-          "label": "Việt Nam trong hội nhập",
+          "label": "Hội nhập kinh tế quốc tế",
           "children": [
-            "Chuẩn bị điều kiện hội nhập",
-            "Đa dạng hóa đối tác và thị trường",
-            "Cơ hội, thách thức và giải pháp"
+            "Khái niệm, cơ sở và tính tất yếu khách quan của hội nhập",
+            "Nguyên tắc, nội dung và các hình thức hội nhập kinh tế quốc tế",
+            "Các cấp độ liên kết kinh tế: ưu đãi thuế quan, khu vực mậu dịch tự do, liên minh thuế quan, thị trường chung, liên minh kinh tế/tiền tệ",
+            "Hội nhập song phương, khu vực và đa phương; các cam kết quốc tế"
+          ]
+        },
+        {
+          "label": "Việt Nam trong tiến trình hội nhập",
+          "children": [
+            "Cơ hội: mở rộng thị trường, thu hút vốn, công nghệ và tri thức",
+            "Thách thức: cạnh tranh, phụ thuộc, sức ép điều chỉnh thể chế và nguy cơ tụt hậu",
+            "Quan điểm, định hướng và giải pháp nâng cao hiệu quả hội nhập",
+            "Xây dựng năng lực nội sinh và khả năng thích ứng của doanh nghiệp, người lao động"
           ]
         }
       ],
       "focus": [
-        "Nêu khái niệm, sự cần thiết và nội dung hội nhập kinh tế quốc tế.",
-        "Sắp xếp, phân biệt các cấp độ liên kết kinh tế quốc tế.",
-        "Phân tích cơ hội, thách thức và giải pháp của Việt Nam.",
-        "Phân biệt hội nhập song phương và đa phương."
+        "Phân tích tính tất yếu, mục tiêu, quan điểm và nội dung công nghiệp hóa, hiện đại hóa ở Việt Nam.",
+        "Giải thích vai trò của khoa học – công nghệ, đổi mới sáng tạo và nguồn nhân lực.",
+        "Phân biệt công nghiệp hóa truyền thống với công nghiệp hóa gắn kinh tế tri thức.",
+        "Nêu khái niệm, nguyên tắc, nội dung và các cấp độ hội nhập kinh tế quốc tế.",
+        "Phân tích cơ hội, thách thức và giải pháp để Việt Nam hội nhập hiệu quả."
       ],
       "calc": false
     }
   ],
   "formulas": [
     {
+      "chapter": "2",
+      "name": "Lượng giá trị hàng hóa (quan hệ tỷ lệ)",
+      "formula": "W ∝ t",
+      "note": "Trong điều kiện các yếu tố khác không đổi, lượng giá trị hàng hóa tỷ lệ thuận với thời gian lao động xã hội cần thiết (t). Năng suất lao động tăng làm giá trị một đơn vị hàng hóa giảm."
+    },
+    {
+      "chapter": "3",
       "name": "Giá trị hàng hóa",
       "formula": "W = c + v + m",
-      "note": "c: tư bản bất biến; v: tư bản khả biến; m: giá trị thặng dư."
+      "note": "c: tư bản bất biến chuyển giá trị vào sản phẩm; v: tư bản khả biến; m: giá trị thặng dư."
     },
     {
+      "chapter": "3",
       "name": "Giá trị mới",
       "formula": "v + m",
-      "note": "Giá trị mới do lao động sống tạo ra."
+      "note": "Giá trị mới do lao động sống của người lao động tạo ra trong quá trình sản xuất."
     },
     {
+      "chapter": "3",
       "name": "Tỷ suất giá trị thặng dư",
       "formula": "m′ = (m / v) × 100%",
-      "note": "Đo mức độ khai thác sức lao động theo lý luận KTCT."
+      "note": "Phản ánh mức độ khai thác sức lao động theo lý luận Mác; m và v phải cùng đơn vị."
     },
     {
+      "chapter": "3",
       "name": "Khối lượng giá trị thặng dư",
       "formula": "M = m′ × V",
-      "note": "m′ dùng dạng số thập phân; V là tổng tư bản khả biến ứng trước."
+      "note": "m′ phải đổi sang số thập phân; V là tổng tư bản khả biến được sử dụng trong kỳ tương ứng."
     },
     {
+      "chapter": "3",
       "name": "Chi phí sản xuất tư bản chủ nghĩa",
       "formula": "k = c + v",
-      "note": "Chi phí tư bản đã ứng ra."
+      "note": "Chi phí tư bản chủ nghĩa gồm tư bản bất biến và tư bản khả biến đã ứng ra."
     },
     {
+      "chapter": "3",
       "name": "Lợi nhuận đơn vị",
       "formula": "p = g − k",
-      "note": "g là giá cả bán một đơn vị; k là chi phí đơn vị."
+      "note": "g là giá bán một đơn vị hàng hóa; k là chi phí sản xuất tư bản chủ nghĩa của một đơn vị. Không đồng nhất lợi nhuận với giá trị thặng dư về bản chất."
     },
     {
+      "chapter": "3",
       "name": "Tốc độ chu chuyển",
-      "formula": "n = 12 / t",
-      "note": "t là thời gian một vòng chu chuyển tính bằng tháng."
+      "formula": "n = T / t",
+      "note": "T là khoảng thời gian khảo sát; t là thời gian một vòng chu chuyển. Nếu tính theo năm và t tính bằng tháng thì n = 12/t."
     },
     {
+      "chapter": "3",
       "name": "Khối lượng giá trị thặng dư năm",
       "formula": "M_năm = M_vòng × n",
-      "note": "Khi M_vòng là khối lượng giá trị thặng dư trong một vòng chu chuyển."
+      "note": "Áp dụng khi M_vòng là giá trị thặng dư tạo ra trong một vòng và các giả thiết về quy mô tư bản khả biến, tỷ suất m′ được giữ nhất quán."
     }
   ],
   "exercises": [
     {
-      "chapter": "1",
+      "chapter": "3",
       "title": "Cơ cấu giá trị hàng hóa và tỷ suất giá trị thặng dư",
       "prompt": "Một doanh nghiệp có tổng tư bản ứng trước 100.000 USD, tỷ lệ c/v = 3/2. Công nhân tạo ra giá trị mới 70.000 USD. Doanh nghiệp sản xuất 2.000 sản phẩm. Tính c, v, m và cơ cấu giá trị một sản phẩm.",
       "steps": [
@@ -274,18 +394,18 @@
       "answer": "W = 30c + 20v + 15m (USD/sản phẩm); m′ = 30.000/40.000 × 100% = 75%."
     },
     {
-      "chapter": "1",
+      "chapter": "3",
       "title": "Tính khối lượng giá trị thặng dư năm",
       "prompt": "Tư bản khả biến ứng trước là 40.000 USD; tỷ suất giá trị thặng dư 75%; thời gian một vòng chu chuyển là 3 tháng. Tính khối lượng giá trị thặng dư trong năm, giả sử tư bản khả biến được ứng trước và thu hồi theo mỗi vòng.",
       "steps": [
-        "M mỗi vòng = 75% × 40.000 = 30.000 USD.",
+        "M mỗi vòng = 0,75 × 40.000 = 30.000 USD.",
         "Số vòng trong năm n = 12/3 = 4.",
         "M_năm = 30.000 × 4 = 120.000 USD."
       ],
       "answer": "120.000 USD/năm."
     },
     {
-      "chapter": "2",
+      "chapter": "3",
       "title": "Tốc độ chu chuyển tư bản",
       "prompt": "Một vòng chu chuyển của tư bản kéo dài 4 tháng. Tính số vòng chu chuyển trong một năm và giải thích ý nghĩa.",
       "steps": [
@@ -295,7 +415,7 @@
       "answer": "3 vòng/năm."
     },
     {
-      "chapter": "2",
+      "chapter": "3",
       "title": "Thời gian chu chuyển",
       "prompt": "Thời gian sản xuất là 45 ngày, thời gian lưu thông là 15 ngày. Tính thời gian một vòng chu chuyển và số vòng trong năm (quy ước 1 năm = 360 ngày).",
       "steps": [
