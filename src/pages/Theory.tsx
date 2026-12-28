@@ -109,7 +109,7 @@ export default function Theory() {
               <Badge>{exercises.length} bài mẫu</Badge>
             </div>
             <div className="formula-grid">
-              {guide.formulas.map((item) => <article className="formula-card" key={item.name}><h3>{item.name}</h3><div className="formula-expression">{item.formula}</div><p>{item.note}</p></article>)}
+              {guide.formulas.filter((item) => chapter === "all" || item.chapter === chapter).map((item) => <article className="formula-card" key={item.name}><h3>{item.name}</h3><div className="formula-expression">{item.formula}</div><p>{item.note}</p></article>)}
             </div>
             <div className="calculation-list">
               {exercises.length ? exercises.map((item, index) => (
