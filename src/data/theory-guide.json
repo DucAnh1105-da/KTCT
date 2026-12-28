@@ -1,0 +1,308 @@
+{
+  "playlistUrl": "https://www.youtube.com/playlist?list=PLIxiL2T0TdXF5rxQZXbUDl0W8sG7atn12",
+  "featuredVideoUrl": "https://www.youtube.com/watch?v=z8dEtOLY-uY",
+  "chapters": [
+    {
+      "id": "1",
+      "title": "Chương 1",
+      "subtitle": "Hàng hóa, tiền tệ, thị trường và giá trị thặng dư",
+      "tree": [
+        {
+          "label": "Sản xuất hàng hóa",
+          "children": [
+            "Điều kiện ra đời và tồn tại",
+            "Hàng hóa: giá trị sử dụng và giá trị",
+            "Lao động cụ thể và lao động trừu tượng",
+            "Lượng giá trị hàng hóa – thời gian lao động xã hội cần thiết"
+          ]
+        },
+        {
+          "label": "Tiền tệ và thị trường",
+          "children": [
+            "Nguồn gốc, bản chất và chức năng tiền tệ",
+            "Quy luật giá trị và tác động",
+            "Cung – cầu, giá cả thị trường"
+          ]
+        },
+        {
+          "label": "Giá trị thặng dư",
+          "children": [
+            "Tư bản bất biến (c), tư bản khả biến (v)",
+            "Giá trị mới (v + m), giá trị hàng hóa (c + v + m)",
+            "Tỷ suất và khối lượng giá trị thặng dư",
+            "Sản xuất giá trị thặng dư tuyệt đối và tương đối"
+          ]
+        }
+      ],
+      "focus": [
+        "Phân biệt giá trị sử dụng – giá trị; lao động cụ thể – lao động trừu tượng.",
+        "Nêu nội dung, yêu cầu và tác động của quy luật giá trị.",
+        "Giải thích nguồn gốc giá trị thặng dư; phân biệt c và v.",
+        "Tính m, m’, M và cơ cấu giá trị hàng hóa."
+      ],
+      "calc": true
+    },
+    {
+      "id": "2",
+      "title": "Chương 2",
+      "subtitle": "Tích lũy, tuần hoàn và chu chuyển tư bản",
+      "tree": [
+        {
+          "label": "Tích lũy tư bản",
+          "children": [
+            "Nguồn gốc và bản chất tích lũy",
+            "Tích tụ và tập trung tư bản",
+            "Cấu tạo hữu cơ của tư bản"
+          ]
+        },
+        {
+          "label": "Tuần hoàn tư bản",
+          "children": [
+            "Tư bản tiền tệ → tư bản sản xuất → tư bản hàng hóa",
+            "Ba giai đoạn và ba chức năng",
+            "Điều kiện để tuần hoàn liên tục"
+          ]
+        },
+        {
+          "label": "Chu chuyển tư bản",
+          "children": [
+            "Thời gian sản xuất và thời gian lưu thông",
+            "Tốc độ chu chuyển n = 12/t",
+            "Tư bản cố định và tư bản lưu động",
+            "Hao mòn hữu hình và hao mòn vô hình"
+          ]
+        }
+      ],
+      "focus": [
+        "Trình bày ba giai đoạn, hình thái và chức năng của tuần hoàn tư bản.",
+        "Phân biệt tuần hoàn với chu chuyển tư bản.",
+        "Tính thời gian/tốc độ chu chuyển; phân biệt tư bản cố định và lưu động.",
+        "Phân tích tác động của tăng tốc độ chu chuyển."
+      ],
+      "calc": true
+    },
+    {
+      "id": "3",
+      "title": "Chương 3",
+      "subtitle": "Cạnh tranh và độc quyền trong nền kinh tế thị trường",
+      "tree": [
+        {
+          "label": "Cạnh tranh",
+          "children": [
+            "Cạnh tranh trong nội bộ ngành",
+            "Cạnh tranh giữa các ngành",
+            "Giá trị thị trường và lợi nhuận bình quân"
+          ]
+        },
+        {
+          "label": "Độc quyền",
+          "children": [
+            "Tích tụ và tập trung sản xuất",
+            "Tổ chức độc quyền và các hình thức",
+            "Tư bản tài chính, đầu sỏ tài chính",
+            "Xuất khẩu tư bản và phân chia thị trường thế giới"
+          ]
+        },
+        {
+          "label": "Quan hệ cạnh tranh – độc quyền",
+          "children": [
+            "Độc quyền không xóa bỏ cạnh tranh",
+            "Biểu hiện và tác động của độc quyền"
+          ]
+        }
+      ],
+      "focus": [
+        "Nêu nguyên nhân hình thành độc quyền.",
+        "Phân tích các đặc điểm kinh tế cơ bản của chủ nghĩa tư bản độc quyền.",
+        "Phân biệt xuất khẩu tư bản trực tiếp và gián tiếp.",
+        "Làm rõ quan hệ giữa cạnh tranh và độc quyền."
+      ],
+      "calc": false
+    },
+    {
+      "id": "4",
+      "title": "Chương 4",
+      "subtitle": "Kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam",
+      "tree": [
+        {
+          "label": "Kinh tế thị trường định hướng XHCN",
+          "children": [
+            "Khái niệm và tính tất yếu",
+            "Đặc trưng và bản chất",
+            "Quan hệ giữa Nhà nước, thị trường và xã hội"
+          ]
+        },
+        {
+          "label": "Thể chế kinh tế",
+          "children": [
+            "Thể chế kinh tế và thể chế kinh tế thị trường",
+            "Sở hữu và các thành phần kinh tế",
+            "Đồng bộ các yếu tố và loại thị trường",
+            "Gắn tăng trưởng với tiến bộ, công bằng xã hội"
+          ]
+        }
+      ],
+      "focus": [
+        "Phân biệt khái niệm thể chế và thể chế kinh tế.",
+        "Trình bày các nội dung hoàn thiện thể chế.",
+        "Phân tích vai trò của Nhà nước trong nền kinh tế thị trường định hướng XHCN.",
+        "Liên hệ thực tiễn Việt Nam bằng ví dụ phù hợp."
+      ],
+      "calc": false
+    },
+    {
+      "id": "5",
+      "title": "Chương 5",
+      "subtitle": "Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế",
+      "tree": [
+        {
+          "label": "Công nghiệp hóa – hiện đại hóa",
+          "children": [
+            "Khái niệm, tính tất yếu và đặc điểm",
+            "Nội dung cơ bản trong bối cảnh cách mạng công nghiệp",
+            "Phát triển lực lượng sản xuất và nguồn nhân lực"
+          ]
+        },
+        {
+          "label": "Hội nhập kinh tế quốc tế",
+          "children": [
+            "Khái niệm và tính tất yếu",
+            "Nguyên tắc, nội dung và hình thức hội nhập",
+            "Cơ hội, thách thức và định hướng của Việt Nam"
+          ]
+        }
+      ],
+      "focus": [
+        "Nêu tính tất yếu và nội dung công nghiệp hóa, hiện đại hóa.",
+        "Phân tích tác động của khoa học – công nghệ và nguồn nhân lực.",
+        "Phân biệt các cấp độ liên kết kinh tế quốc tế.",
+        "Đánh giá cơ hội, thách thức của hội nhập đối với Việt Nam."
+      ],
+      "calc": false
+    },
+    {
+      "id": "6",
+      "title": "Chương 6",
+      "subtitle": "Hội nhập kinh tế quốc tế của Việt Nam",
+      "tree": [
+        {
+          "label": "Cơ sở hội nhập",
+          "children": [
+            "Khái niệm và sự cần thiết khách quan",
+            "Toàn cầu hóa và các xu thế kinh tế quốc tế"
+          ]
+        },
+        {
+          "label": "Nội dung và hình thức",
+          "children": [
+            "Ngoại thương, đầu tư và hợp tác quốc tế",
+            "Quan hệ song phương và đa phương",
+            "PTA → FTA → CU → Thị trường chung → Liên minh kinh tế/tiền tệ"
+          ]
+        },
+        {
+          "label": "Việt Nam trong hội nhập",
+          "children": [
+            "Chuẩn bị điều kiện hội nhập",
+            "Đa dạng hóa đối tác và thị trường",
+            "Cơ hội, thách thức và giải pháp"
+          ]
+        }
+      ],
+      "focus": [
+        "Nêu khái niệm, sự cần thiết và nội dung hội nhập kinh tế quốc tế.",
+        "Sắp xếp, phân biệt các cấp độ liên kết kinh tế quốc tế.",
+        "Phân tích cơ hội, thách thức và giải pháp của Việt Nam.",
+        "Phân biệt hội nhập song phương và đa phương."
+      ],
+      "calc": false
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Giá trị hàng hóa",
+      "formula": "W = c + v + m",
+      "note": "c: tư bản bất biến; v: tư bản khả biến; m: giá trị thặng dư."
+    },
+    {
+      "name": "Giá trị mới",
+      "formula": "v + m",
+      "note": "Giá trị mới do lao động sống tạo ra."
+    },
+    {
+      "name": "Tỷ suất giá trị thặng dư",
+      "formula": "m′ = (m / v) × 100%",
+      "note": "Đo mức độ khai thác sức lao động theo lý luận KTCT."
+    },
+    {
+      "name": "Khối lượng giá trị thặng dư",
+      "formula": "M = m′ × V",
+      "note": "m′ dùng dạng số thập phân; V là tổng tư bản khả biến ứng trước."
+    },
+    {
+      "name": "Chi phí sản xuất tư bản chủ nghĩa",
+      "formula": "k = c + v",
+      "note": "Chi phí tư bản đã ứng ra."
+    },
+    {
+      "name": "Lợi nhuận đơn vị",
+      "formula": "p = g − k",
+      "note": "g là giá cả bán một đơn vị; k là chi phí đơn vị."
+    },
+    {
+      "name": "Tốc độ chu chuyển",
+      "formula": "n = 12 / t",
+      "note": "t là thời gian một vòng chu chuyển tính bằng tháng."
+    },
+    {
+      "name": "Khối lượng giá trị thặng dư năm",
+      "formula": "M_năm = M_vòng × n",
+      "note": "Khi M_vòng là khối lượng giá trị thặng dư trong một vòng chu chuyển."
+    }
+  ],
+  "exercises": [
+    {
+      "chapter": "1",
+      "title": "Cơ cấu giá trị hàng hóa và tỷ suất giá trị thặng dư",
+      "prompt": "Một doanh nghiệp có tổng tư bản ứng trước 100.000 USD, tỷ lệ c/v = 3/2. Công nhân tạo ra giá trị mới 70.000 USD. Doanh nghiệp sản xuất 2.000 sản phẩm. Tính c, v, m và cơ cấu giá trị một sản phẩm.",
+      "steps": [
+        "c + v = 100.000 và c/v = 3/2 ⇒ c = 60.000 USD; v = 40.000 USD.",
+        "Giá trị mới v + m = 70.000 ⇒ m = 30.000 USD.",
+        "W = c + v + m = 130.000 USD.",
+        "Một sản phẩm: c = 30 USD; v = 20 USD; m = 15 USD."
+      ],
+      "answer": "W = 30c + 20v + 15m (USD/sản phẩm); m′ = 30.000/40.000 × 100% = 75%."
+    },
+    {
+      "chapter": "1",
+      "title": "Tính khối lượng giá trị thặng dư năm",
+      "prompt": "Tư bản khả biến ứng trước là 40.000 USD; tỷ suất giá trị thặng dư 75%; thời gian một vòng chu chuyển là 3 tháng. Tính khối lượng giá trị thặng dư trong năm, giả sử tư bản khả biến được ứng trước và thu hồi theo mỗi vòng.",
+      "steps": [
+        "M mỗi vòng = 75% × 40.000 = 30.000 USD.",
+        "Số vòng trong năm n = 12/3 = 4.",
+        "M_năm = 30.000 × 4 = 120.000 USD."
+      ],
+      "answer": "120.000 USD/năm."
+    },
+    {
+      "chapter": "2",
+      "title": "Tốc độ chu chuyển tư bản",
+      "prompt": "Một vòng chu chuyển của tư bản kéo dài 4 tháng. Tính số vòng chu chuyển trong một năm và giải thích ý nghĩa.",
+      "steps": [
+        "n = 12/t = 12/4 = 3 vòng/năm.",
+        "Tư bản hoàn thành ba lần chu chuyển trong một năm."
+      ],
+      "answer": "3 vòng/năm."
+    },
+    {
+      "chapter": "2",
+      "title": "Thời gian chu chuyển",
+      "prompt": "Thời gian sản xuất là 45 ngày, thời gian lưu thông là 15 ngày. Tính thời gian một vòng chu chuyển và số vòng trong năm (quy ước 1 năm = 360 ngày).",
+      "steps": [
+        "Thời gian chu chuyển = 45 + 15 = 60 ngày.",
+        "n = 360/60 = 6 vòng/năm."
+      ],
+      "answer": "60 ngày/vòng; 6 vòng/năm."
+    }
+  ]
+}
