@@ -18,7 +18,6 @@ export default function Theory() {
   const [selectedId, setSelectedId] = useState<string>(theory[0]?.id ?? "");
   const [tab, setTab] = useState<Tab>("map");
   const activeGuide = guide.chapters.find((item) => item.id === chapter) ?? guide.chapters[0];
-  const chapterNotes = useMemo(() => theory.filter((item) => item.chapter === chapter), [theory, chapter]);
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return theory.filter((t) => {
@@ -27,7 +26,8 @@ export default function Theory() {
       return t.title.toLowerCase().includes(q) || t.summary.toLowerCase().includes(q);
     });
   }, [theory, query, chapter]);
-  const selected = theory.find((t) => t.id === selectedId) ?? chapterNotes[0] ?? filtered[0] ?? null;
+  const selected = filtered.find((t) => t.id === selectedId) ?? filtered[0] ?? null;
+  const visibleGuides = chapter === "all" ? guide.chapters : activeGuide ? [activeGuide] : [];
   const exercises = guide.exercises.filter((item) => chapter === "all" || item.chapter === chapter);
 
   return (
@@ -54,27 +54,32 @@ export default function Theory() {
           </div>
         </div>
 
-        {tab === "map" && activeGuide && (
+        {tab === "map" && visibleGuides.length > 0 && (
           <div className="theory-guide-content">
-            <div className="theory-guide-heading">
-              <div><div className="eyebrow">{activeGuide.title}</div><h2>{activeGuide.subtitle}</h2></div>
-              <Badge tone="info">{activeGuide.tree.length} nhánh kiến thức</Badge>
-            </div>
-            <div className="knowledge-tree">
-              {activeGuide.tree.map((branch, index) => (
-                <section className="knowledge-branch" key={branch.label}>
-                  <div className="knowledge-root"><span>{index + 1}</span>{branch.label}</div>
-                  <div className="knowledge-leaves">
-                    {branch.children.map((leaf) => <div className="knowledge-leaf" key={leaf}>{leaf}</div>)}
-                  </div>
-                </section>
-              ))}
-            </div>
-            <div className="exam-focus">
-              <h3><span>✦</span> Nội dung trọng tâm thường xuất hiện trong câu hỏi</h3>
-              <ul>{activeGuide.focus.map((item) => <li key={item}>{item}</li>)}</ul>
-              <p className="muted-note">Đây là danh sách định hướng ôn tập theo cấu trúc kiến thức và ngân hàng câu hỏi hiện có, không phải cam kết về đề thi.</p>
-            </div>
+            {chapter === "all" && <div className="theory-guide-heading"><div><div className="eyebrow">Tổng quan</div><h2>Sơ đồ kiến thức toàn môn</h2></div><Badge tone="info">6 chương</Badge></div>}
+            {visibleGuides.map((chapterGuide) => (
+              <section className="chapter-map-section" key={chapterGuide.id}>
+                <div className="theory-guide-heading">
+                  <div><div className="eyebrow">{chapterGuide.title}</div><h2>{chapterGuide.subtitle}</h2></div>
+                  <Badge tone="info">{chapterGuide.tree.length} nhánh kiến thức</Badge>
+                </div>
+                <div className="knowledge-tree">
+                  {chapterGuide.tree.map((branch, index) => (
+                    <section className="knowledge-branch" key={branch.label}>
+                      <div className="knowledge-root"><span>{index + 1}</span>{branch.label}</div>
+                      <div className="knowledge-leaves">
+                        {branch.children.map((leaf) => <div className="knowledge-leaf" key={leaf}>{leaf}</div>)}
+                      </div>
+                    </section>
+                  ))}
+                </div>
+                <div className="exam-focus">
+                  <h3><span>✦</span> Nội dung trọng tâm thường xuất hiện trong câu hỏi</h3>
+                  <ul>{chapterGuide.focus.map((item) => <li key={item}>{item}</li>)}</ul>
+                  <p className="muted-note">Đây là định hướng ôn tập theo cấu trúc kiến thức và ngân hàng câu hỏi hiện có, không phải cam kết về đề thi.</p>
+                </div>
+              </section>
+            ))}
           </div>
         )}
 
