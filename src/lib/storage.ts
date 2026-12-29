@@ -2,6 +2,23 @@ import type { AppState, Attempt, CardState, QuestionHistory } from "../types";
 import { reviewCard } from "./spaced";
 
 const KEY = "qsp.state.v1";
+const BACKUP_KEY = `${KEY}.backup`;
+
+function normalizeState(parsed: unknown): AppState | null {
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return null;
+  const value = parsed as Partial<AppState>;
+  if (!Array.isArray(value.attempts)) return null;
+  const base = emptyState();
+  return {
+    ...base,
+    ...value,
+    attempts: value.attempts,
+    cards: value.cards && typeof value.cards === "object" && !Array.isArray(value.cards) ? value.cards : {},
+    mastered: Array.isArray(value.mastered) ? value.mastered : [],
+    performance: normalizePerformance(value.performance, value.attempts),
+    settings: { ...base.settings, ...(value.settings ?? {}) },
+  };
+}
 
 export function emptyState(): AppState {
   return { attempts: [], cards: {}, mastered: [], performance: {}, settings: { dark: false, immediateFeedback: true } };
@@ -69,21 +86,35 @@ function normalizePerformance(
 export function loadState(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
-    if (!raw) return emptyState();
-    const parsed = JSON.parse(raw) as AppState;
-    return {
-      ...emptyState(),
-      ...parsed,
-      performance: normalizePerformance(parsed.performance, parsed.attempts ?? []),
-      settings: { ...emptyState().settings, ...parsed.settings },
-    };
+    if (raw) {
+      const recovered = normalizeState(JSON.parse(raw));
+      if (recovered) return recovered;
+    }
   } catch {
-    return emptyState();
+    // Primary storage is malformed or temporarily unavailable; try the last good snapshot.
   }
+  try {
+    const backup = localStorage.getItem(BACKUP_KEY);
+    if (backup) {
+      const recovered = normalizeState(JSON.parse(backup));
+      if (recovered) return recovered;
+    }
+  } catch {
+    // Keep the app usable even when both stored copies are unreadable.
+  }
+  return emptyState();
 }
 
 export function saveState(state: AppState): void {
   try {
+    const current = localStorage.getItem(KEY);
+    if (current) {
+      try {
+        if (normalizeState(JSON.parse(current))) localStorage.setItem(BACKUP_KEY, current);
+      } catch {
+        // Never replace a known-good backup with malformed primary data.
+      }
+    }
     localStorage.setItem(KEY, JSON.stringify(state));
   } catch {
     // Trình duyệt có thể chặn localStorage (chế độ riêng tư); app vẫn chạy trong RAM.
