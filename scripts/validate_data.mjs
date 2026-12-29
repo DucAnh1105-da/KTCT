@@ -56,6 +56,8 @@ for (const t of theory) {
 
 const withOptions = questions.filter((q) => q.options.length >= 2).length;
 const withAnswer = questions.filter((q) => q.answer !== null).length;
+const missingExplanations = questions.filter((q) => q.answer !== null && !String(q.explanation ?? "").trim()).length;
+if (missingExplanations > 0) warnings.push(`${missingExplanations} câu đã có đáp án nhưng chưa có giải thích; không tự sinh giải thích khi chưa đối chiếu nguồn.`);
 const byChapter = questions.reduce((acc, q) => (acc[q.chapter] = (acc[q.chapter] || 0) + 1, acc), {});
 const byType = questions.reduce((acc, q) => (acc[q.type] = (acc[q.type] || 0) + 1, acc), {});
 
@@ -65,6 +67,7 @@ const lines = [
   `- Tổng câu: **${questions.length}**`,
   `- Câu trắc nghiệm có phương án: **${withOptions}**`,
   `- Câu có đáp án: **${withAnswer}**`,
+  `- Câu có đáp án nhưng thiếu giải thích: **${missingExplanations}**`,
   `- Cần kiểm tra: **${questions.filter((q) => q.requiresReview).length}**`,
   `- Theo chương: \`${JSON.stringify(byChapter)}\``,
   `- Theo dạng: \`${JSON.stringify(byType)}\``,
