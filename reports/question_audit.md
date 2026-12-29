@@ -10,6 +10,7 @@
 - Đáp án tự suy luận/đã biên tập theo lý thuyết: **324**.
 - Câu chưa thể chốt đáp án: **1** (`PDF-CH2-080`).
 - Câu còn gắn cờ cần rà soát thêm: **62** (bao gồm câu chưa có đáp án).
+- Câu đã có đáp án nhưng chưa có giải thích: **632**; cần bổ sung giải thích có dẫn nguồn, không tự động suy diễn.
 - Số phương án: **955 câu có 4 phương án; 2 câu có 3 phương án**.
 - ID trùng: **0**.
 - Nội dung câu hỏi trùng nguyên văn trong ngân hàng hiện tại: **0**.
