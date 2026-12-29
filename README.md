@@ -4,11 +4,11 @@
 
 > Nếu link chưa hoạt động sau lần triển khai đầu tiên, vào **Settings → Pages** và chọn **GitHub Actions** tại mục Build and deployment. Sau đó kiểm tra tab **Actions** để xem trạng thái deploy.
 
-Website ôn tập cá nhân cho môn **Kinh tế chính trị Mác – Lênin**, dùng ngân hàng 985 câu trích từ 11 PDF `CK KTCT 1–11` và 5 bộ quiz online (Wayground/Quizizz). Không cần backend: dữ liệu nằm trong JSON, tiến độ lưu trong `localStorage`.
+Website ôn tập cá nhân cho môn **Kinh tế chính trị Mác – Lênin**, dùng ngân hàng 957 câu trích từ 11 PDF `CK KTCT 1–11` và 5 bộ quiz online (Wayground/Quizizz). Không cần backend: dữ liệu nằm trong JSON, tiến độ lưu trong `localStorage`.
 
 ## Tính năng
 
-- **Dashboard**: 985 câu, 5 chuyên đề, tiến độ theo chương, câu cần ôn, câu sai.
+- **Dashboard**: 957 câu, 5 chuyên đề, tiến độ theo chương, câu cần ôn, câu sai.
 - **Lý thuyết**: 5 chuyên đề từ PDF 3, tìm kiếm, câu hỏi liên quan.
 - **Ngân hàng câu hỏi**: tìm theo ID/nội dung/mã nguồn, lọc chương/dạng/mức độ/trạng thái đáp án, xem đáp án và giải thích.
 - **Luyện tập**: chọn chương/dạng/mức độ/số lượng, trộn câu và phương án, phản hồi ngay hoặc cuối bài.
@@ -105,7 +105,7 @@ reports/            báo cáo nguồn, kết toán, kiểm thử, dự án
 - React 18 + TypeScript + Vite, hash routing tự viết (không cần react-router), `base: "./"` để chạy static.
 - `node:test` + `tsx` cho unit test, không cần jsdom/vitest.
 - Dữ liệu JSON build sẵn; app không gọi API.
-- 663 câu trắc nghiệm có đáp án nguồn và 5 câu tự luận có lời giải; 316 câu trắc nghiệm thiếu đáp án đã được tự giải, gắn `answerStatus: suy_luyen` và chưa xác minh bằng đáp án gốc. PDF 4 (log Google Forms) không đưa vào ngân hàng vì không có đáp án và trùng nội dung.
+- Báo cáo kiểm toán hiện tại ghi nhận 957 câu: 632 đáp án lấy từ quiz nguồn, 324 đáp án tự suy luận/biên tập và 1 câu chưa thể chốt đáp án. Có 62 câu còn gắn cờ cần rà soát; đáp án từ quiz nguồn không mặc nhiên là đáp án chính thức của giảng viên. PDF 4 (log Google Forms) không đưa vào ngân hàng vì không có đáp án và trùng nội dung.
 - 979/980 câu trắc nghiệm hiện có đáp án để luyện tập (663 đáp án nguồn + 316 đáp án suy luận); 1 câu còn thiếu đáp án được đánh dấu cần rà soát. 5 câu tự luận có lời giải tham khảo.
 - 149 câu "Chưa phân loại" do tiêu đề chương bị thiếu khi trích xuất; vẫn lọc/filter được.
 - 20 trùng lặp được loại tự động; các cặp gần giống nhưng khác yêu cầu vẫn được giữ.
@@ -119,7 +119,7 @@ reports/            báo cáo nguồn, kết toán, kiểm thử, dự án
 
 ## Ghi chú về dữ liệu
 
-- Tổng: 985 câu; 980 trắc nghiệm, 5 tự luận; 977 câu trắc nghiệm có đáp án (663 từ nguồn + 314 tự giải), 5 tự luận có lời giải; 3 câu trắc nghiệm chưa thể kết luận.
-- Theo chương: 1:71, 2:162, 3:191, 4:132, 5:145, 6:135, Chưa phân loại:149.
+- Tổng theo báo cáo kiểm toán hiện tại: 957 câu; 956 câu có đáp án (632 từ quiz nguồn + 324 tự suy luận/biên tập), 1 câu chưa thể chốt; 62 câu cần rà soát thêm.
+- Theo chương (báo cáo kiểm toán): 1:70, 2:161, 3:173, 4:131, 5:145, 6:134, Chưa phân loại:143.
 - Build đã loại 20 trùng lặp; ngân hàng cuối không còn trùng theo nội dung.
 - PDF 4 không đưa vào ngân hàng: là log phản hồi Google Forms, không có đáp án, nội dung trùng.
