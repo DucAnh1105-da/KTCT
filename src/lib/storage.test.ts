@@ -1,7 +1,7 @@
 import { describe, it } from "node:test";
 import { strict as assert } from "node:assert";
 import type { AppState, Attempt } from "../types";
-import { emptyState, recordAttempt, parseImport } from "./storage";
+import { emptyState, recordAttempt, parseImport, loadState, saveState } from "./storage";
 import { questionPerformance, overallStats } from "./stats";
 
 function attempt(id: string, correct: boolean): Attempt {
@@ -43,5 +43,31 @@ describe("persistent question history", () => {
     const imported = parseImport(JSON.stringify({ state: oldState }));
     assert.equal(imported?.performance?.Q1.lastAnswerCorrect, true);
     assert.equal(overallStats(imported!).accuracy, 100);
+  });
+});
+
+
+describe("storage recovery", () => {
+  it("recovers the last known good progress snapshot when primary storage is corrupted", () => {
+    const memory = new Map<string, string>();
+    const original = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+    Object.defineProperty(globalThis, "localStorage", {
+      configurable: true,
+      value: {
+        getItem: (key: string) => memory.get(key) ?? null,
+        setItem: (key: string, value: string) => memory.set(key, String(value)),
+      },
+    });
+    try {
+      const saved: AppState = { ...emptyState(), attempts: [attempt("RECOVER-ME", true)] };
+      saveState(saved);
+      saveState({ ...saved, settings: { ...saved.settings, dark: true } });
+      memory.set("qsp.state.v1", "{corrupted-json");
+      const recovered = loadState();
+      assert.equal(recovered.attempts[0]?.id, "RECOVER-ME");
+    } finally {
+      if (original) Object.defineProperty(globalThis, "localStorage", original);
+      else Reflect.deleteProperty(globalThis, "localStorage");
+    }
   });
 });
