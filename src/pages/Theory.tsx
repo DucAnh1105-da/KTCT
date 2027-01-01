@@ -36,7 +36,7 @@ export default function Theory() {
     });
   }, [theory, query, chapter]);
   const selected = filtered.find((t) => t.id === selectedId) ?? filtered[0] ?? null;
-    const relatedVideos = selected
+  const relatedVideos = selected
       ? videos.filter((video) => video.chapter === selected.chapter && video.availability === "public").slice(0, 5)
       : [];
 
@@ -45,29 +45,29 @@ export default function Theory() {
     };
 
     const requestVideo = (videoId: string) => {
-        setTab("videos");
-        setVideoRequest({ id: videoId, nonce: Date.now() });
-      };
+      setTab("videos");
+      setVideoRequest({ id: videoId, nonce: Date.now() });
+    };
 
-      const openPractice = (chapter: string) => {
-        window.location.hash = `/bank?chapter=${encodeURIComponent(chapter)}`;
-      };
+    const openPractice = (chapter: string) => {
+      window.location.hash = `/bank?chapter=${encodeURIComponent(chapter)}`;
+    };
 
     const openChapterNotes = (targetChapter: string) => {
-        setPendingNotesChapter(targetChapter);
-      };
+      setPendingNotesChapter(targetChapter);
+    };
 
-      useEffect(() => {
-        if (!pendingNotesChapter) return;
-        setChapter(pendingNotesChapter);
-        setSelectedId("");
-        setTab("map");
-        const timer = window.setTimeout(() => {
-              document.getElementById("theory-notes")?.scrollIntoView({ behavior: "smooth", block: "start" });
-              setPendingNotesChapter(null);
-            }, 400);
-        return () => window.clearTimeout(timer);
-      }, [pendingNotesChapter]);
+    useEffect(() => {
+      if (!pendingNotesChapter) return;
+      setChapter(pendingNotesChapter);
+      setSelectedId("");
+      setTab("map");
+      const timer = window.setTimeout(() => {
+        document.getElementById("theory-notes")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        setPendingNotesChapter(null);
+      }, 400);
+      return () => window.clearTimeout(timer);
+    }, [pendingNotesChapter]);
 
     const visibleGuides = chapter === "all" ? guide.chapters : activeGuide ? [activeGuide] : [];
   const exercises = guide.exercises.filter((item) => chapter === "all" || item.chapter === chapter);
@@ -205,13 +205,24 @@ export default function Theory() {
           {selected ? <>
             <div className="reader-head"><div><div className="eyebrow">Chương {selected.chapter}</div><h2>{selected.title}</h2></div><Badge tone="info">{selected.source.name}</Badge></div>
             <div className="reader-meta"><span>Nguồn: {selected.source.name}</span><span>Nội dung: {selected.content.join(" ").length.toLocaleString("vi-VN")} ký tự</span></div>
-            <div className="reader-content">{selected.content.flatMap((block, i) => renderBlocks(block).map((line, j) => {
-                          const isBullet = /^([-•▪●❑]|\+\s)/.test(line.trim());
-                          return <div key={`${i}-${j}`} className={isBullet ? "reader-bullet" : "reader-p"}>{line.trim()}</div>;
-                        }))}</div>
+            <div className="reader-content">
+                          {selected.content.flatMap((block, i) =>
+                            renderBlocks(block).map((line, j) => {
+                              const isBullet = /^([-•▪●❑]|\+\s)/.test(line.trim());
+                              return (
+                                <div key={`${i}-${j}`} className={isBullet ? "reader-bullet" : "reader-p"}>
+                                  {line.trim()}
+                                </div>
+                              );
+                            }),
+                          )}
+                        </div>
 
                         <div className="reader-related">
-                          <div className="card-head"><h2>Video liên quan</h2><Badge>{relatedVideos.length} video</Badge></div>
+                          <div className="card-head">
+                            <h2>Video liên quan</h2>
+                            <Badge>{relatedVideos.length} video</Badge>
+                          </div>
                           {relatedVideos.length > 0 ? (
                             <div className="related-list">
                               {relatedVideos.map((video) => {
