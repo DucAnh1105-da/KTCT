@@ -1,5 +1,6 @@
 import type { AppState, Attempt, CardState, QuestionHistory } from "../types";
 import { reviewCard } from "./spaced";
+import { createEmptyVideoProgress, normalizeVideoProgress } from "./videoProgress";
 
 const KEY = "qsp.state.v1";
 const BACKUP_KEY = `${KEY}.backup`;
@@ -9,19 +10,27 @@ function normalizeState(parsed: unknown): AppState | null {
   const value = parsed as Partial<AppState>;
   if (!Array.isArray(value.attempts)) return null;
   const base = emptyState();
-  return {
-    ...base,
-    ...value,
-    attempts: value.attempts,
-    cards: value.cards && typeof value.cards === "object" && !Array.isArray(value.cards) ? value.cards : {},
-    mastered: Array.isArray(value.mastered) ? value.mastered : [],
-    performance: normalizePerformance(value.performance, value.attempts),
-    settings: { ...base.settings, ...(value.settings ?? {}) },
-  };
-}
+    return {
+      ...base,
+      ...value,
+      attempts: value.attempts,
+      cards: value.cards && typeof value.cards === "object" && !Array.isArray(value.cards) ? value.cards : {},
+      mastered: Array.isArray(value.mastered) ? value.mastered : [],
+      performance: normalizePerformance(value.performance, value.attempts),
+      settings: { ...base.settings, ...(value.settings ?? {}) },
+      videoProgress: normalizeVideoProgress(value.videoProgress),
+    };
+  }
 
 export function emptyState(): AppState {
-  return { attempts: [], cards: {}, mastered: [], performance: {}, settings: { dark: false, immediateFeedback: true } };
+  return {
+    attempts: [],
+    cards: {},
+    mastered: [],
+    performance: {},
+    settings: { dark: false, immediateFeedback: true },
+    videoProgress: createEmptyVideoProgress(),
+  };
 }
 
 function buildQuestionHistory(attempts: Attempt[]): Record<string, QuestionHistory> {
@@ -162,7 +171,7 @@ export function updateCard(state: AppState, questionId: string, correct: boolean
 }
 
 export function clearProgress(state: AppState): AppState {
-  return { ...state, attempts: [], cards: {}, mastered: [], performance: {} };
+  return { ...state, attempts: [], cards: {}, mastered: [], performance: {}, videoProgress: createEmptyVideoProgress() };
 }
 
 export function exportState(state: AppState): string {
@@ -175,11 +184,12 @@ export function parseImport(raw: string): AppState | null {
     const state = ("state" in obj ? obj.state : obj) as AppState;
     if (!state || !Array.isArray(state.attempts)) return null;
     return {
-      ...emptyState(),
-      ...state,
-      performance: normalizePerformance(state.performance, state.attempts ?? []),
-      settings: { ...emptyState().settings, ...state.settings },
-    };
+          ...emptyState(),
+          ...state,
+          performance: normalizePerformance(state.performance, state.attempts ?? []),
+          settings: { ...emptyState().settings, ...state.settings },
+          videoProgress: normalizeVideoProgress(state.videoProgress),
+        };
   } catch {
     return null;
   }

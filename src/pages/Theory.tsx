@@ -1,22 +1,29 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Card, PageHeader, Badge, EmptyState } from "../components/ui";
+import VideoLibrary from "../components/VideoLibrary";
 import { useStore } from "../context";
+import { getChapterInfo } from "../content/video-types";
+import { formatShortDuration } from "../lib/format";
+import { createEmptyVideoProgress, isWatched, markPlayed, toggleSaved, toggleWatched } from "../lib/videoProgress";
+import type { VideoProgressState } from "../types";
 import guide from "../data/theory-guide.json";
+import { videos } from "../content/videos";
 
 type Tab = "map" | "videos" | "calc";
-const playlistEmbed = "https://www.youtube-nocookie.com/embed/videoseries?list=PLIxiL2T0TdXFXjyTGv6KfYRNaGIgXpdWZ";
-const featuredEmbed = "https://www.youtube-nocookie.com/embed/z8dEtOLY-uY";
 
 function renderBlocks(text: string) {
   return text.split(/\n+/).filter((b) => b.trim().length > 0);
 }
 
 export default function Theory() {
-  const { theory } = useStore();
+  const { theory, state, setState } = useStore();
   const [query, setQuery] = useState("");
   const [chapter, setChapter] = useState("1");
   const [selectedId, setSelectedId] = useState<string>(theory[0]?.id ?? "");
   const [tab, setTab] = useState<Tab>("map");
+  const [videoRequest, setVideoRequest] = useState<{ id: string; nonce: number } | null>(null);
+    const [pendingNotesChapter, setPendingNotesChapter] = useState<string | null>(null);
+    const progress = state.videoProgress ?? createEmptyVideoProgress();
   const [expandedBranches, setExpandedBranches] = useState<string[]>([]);
   const [selectedConcept, setSelectedConcept] = useState<{ chapter: string; branch: string; concept: string } | null>(null);
   const activeGuide = guide.chapters.find((item) => item.id === chapter) ?? guide.chapters[0];
@@ -29,7 +36,40 @@ export default function Theory() {
     });
   }, [theory, query, chapter]);
   const selected = filtered.find((t) => t.id === selectedId) ?? filtered[0] ?? null;
-  const visibleGuides = chapter === "all" ? guide.chapters : activeGuide ? [activeGuide] : [];
+  const relatedVideos = selected
+      ? videos.filter((video) => video.chapter === selected.chapter && video.availability === "public").slice(0, 5)
+      : [];
+
+    const updateVideoProgress = (updater: (current: VideoProgressState) => VideoProgressState) => {
+      setState((prev) => ({ ...prev, videoProgress: updater(prev.videoProgress ?? createEmptyVideoProgress()) }));
+    };
+
+    const requestVideo = (videoId: string) => {
+      setTab("videos");
+      setVideoRequest({ id: videoId, nonce: Date.now() });
+    };
+
+    const openPractice = (chapter: string) => {
+      window.location.hash = `/bank?chapter=${encodeURIComponent(chapter)}`;
+    };
+
+    const openChapterNotes = (targetChapter: string) => {
+      setPendingNotesChapter(targetChapter);
+    };
+
+    useEffect(() => {
+      if (!pendingNotesChapter) return;
+      setChapter(pendingNotesChapter);
+      setSelectedId("");
+      setTab("map");
+      const timer = window.setTimeout(() => {
+        document.getElementById("theory-notes")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        setPendingNotesChapter(null);
+      }, 400);
+      return () => window.clearTimeout(timer);
+    }, [pendingNotesChapter]);
+
+    const visibleGuides = chapter === "all" ? guide.chapters : activeGuide ? [activeGuide] : [];
   const exercises = guide.exercises.filter((item) => chapter === "all" || item.chapter === chapter);
   const toggleBranch = (key: string) => setExpandedBranches((current) => current.includes(key) ? current.filter((item) => item !== key) : [...current, key]);
   const allBranchKeys = visibleGuides.flatMap((item) => item.tree.map((_, index) => `${item.id}-${index}`));
@@ -107,23 +147,19 @@ export default function Theory() {
         )}
 
         {tab === "videos" && (
-          <div className="theory-video-content">
-            <div className="theory-guide-heading">
-              <div><div className="eyebrow">{chapter === "all" ? "Học liệu video" : activeGuide.title}</div><h2>Video bài giảng</h2></div>
-              <Badge tone="good">Nguồn do bạn cung cấp</Badge>
-            </div>
-            <p className="muted-note">Playlist mới bạn cung cấp được nhúng trực tiếp. Hiện website chưa có danh sách metadata từng video, vì vậy bộ lọc chương chưa thể tự phân loại từng video một cách đáng tin cậy. Khi có tiêu đề và liên kết video, từng chương sẽ có danh sách phát riêng.</p>
-            <div className="video-frame-wrap"><iframe src={playlistEmbed} title="Playlist bài giảng Kinh tế chính trị" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
-            <div className="video-resource-links">
-              <a href={guide.playlistUrl} target="_blank" rel="noreferrer">Mở playlist bài giảng mới trên YouTube ↗</a>
-              <a href={guide.featuredVideoUrl} target="_blank" rel="noreferrer">Mở video bổ sung bạn gửi ↗</a>
-            </div>
-            <div className="featured-video">
-              <h3>Video bổ sung</h3>
-              <div className="video-frame-wrap"><iframe src={featuredEmbed} title="Video bài giảng bổ sung" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
-            </div>
-          </div>
-        )}
+                  <VideoLibrary
+                    videos={videos}
+                    progress={progress}
+                    focusChapter={selected?.chapter}
+                    onToggleWatched={(videoId) => updateVideoProgress((current) => toggleWatched(current, videoId))}
+                    onToggleSaved={(videoId) => updateVideoProgress((current) => toggleSaved(current, videoId))}
+                    onMarkPlayed={(videoId) => updateVideoProgress((current) => markPlayed(current, videoId))}
+                                onPracticeChapter={openPractice}
+                                requestVideoId={videoRequest?.id ?? null}
+                    requestNonce={videoRequest?.nonce ?? 0}
+                    onOpenChapterNotes={openChapterNotes}
+                  />
+                )}
 
         {tab === "calc" && (
           <div className="theory-calc-content">
@@ -151,7 +187,7 @@ export default function Theory() {
         )}
       </Card>
 
-      <div className="theory-original-heading"><div><div className="eyebrow">Tài liệu hiện có</div><h2>Ghi chú lý thuyết chi tiết</h2></div><Badge>{filtered.length} chuyên đề</Badge></div>
+      <div className="theory-original-heading" id="theory-notes"><div><div className="eyebrow">Tài liệu hiện có</div><h2>Ghi chú lý thuyết chi tiết</h2></div><Badge>{filtered.length} chuyên đề</Badge></div>
       <div className="theory-layout">
         <Card className="theory-list-card">
           <div className="card-head"><h2>Danh sách chuyên đề</h2><Badge>{theory.length} mục</Badge></div>
@@ -169,11 +205,44 @@ export default function Theory() {
           {selected ? <>
             <div className="reader-head"><div><div className="eyebrow">Chương {selected.chapter}</div><h2>{selected.title}</h2></div><Badge tone="info">{selected.source.name}</Badge></div>
             <div className="reader-meta"><span>Nguồn: {selected.source.name}</span><span>Nội dung: {selected.content.join(" ").length.toLocaleString("vi-VN")} ký tự</span></div>
-            <div className="reader-content">{selected.content.flatMap((block, i) => renderBlocks(block).map((line, j) => {
-              const isBullet = /^([-•▪●❑]|\+\s)/.test(line.trim());
-              return <div key={`${i}-${j}`} className={isBullet ? "reader-bullet" : "reader-p"}>{line.trim()}</div>;
-            }))}</div>
-          </> : <EmptyState title="Chưa có ghi chú" hint="Chưa có tài liệu lý thuyết chi tiết cho chương này." />}
+            <div className="reader-content">
+                          {selected.content.flatMap((block, i) =>
+                            renderBlocks(block).map((line, j) => {
+                              const isBullet = /^([-•▪●❑]|\+\s)/.test(line.trim());
+                              return (
+                                <div key={`${i}-${j}`} className={isBullet ? "reader-bullet" : "reader-p"}>
+                                  {line.trim()}
+                                </div>
+                              );
+                            }),
+                          )}
+                        </div>
+
+                        <div className="reader-related">
+                          <div className="card-head">
+                            <h2>Video liên quan</h2>
+                            <Badge>{relatedVideos.length} video</Badge>
+                          </div>
+                          {relatedVideos.length > 0 ? (
+                            <div className="related-list">
+                              {relatedVideos.map((video) => {
+                                const watched = isWatched(progress, video.id);
+                                return (
+                                  <button key={video.id} type="button" className="related-item" onClick={() => requestVideo(video.id)}>
+                                    <span>
+                                      <strong>{video.title}</strong>
+                                      <span>#{video.playlistPosition ?? "Bổ sung"} · {getChapterInfo(video.chapter).short} · {formatShortDuration(video.duration)}</span>
+                                    </span>
+                                    <Badge tone={watched ? "good" : "neutral"}>{watched ? "Đã xem" : "Chưa xem"}</Badge>
+                                  </button>
+                                );
+                              })}
+                            </div>
+                          ) : (
+                            <EmptyState title="Chưa có video cho chương này" hint="Chương này chưa có video trong playlist; hãy xem mục chưa phân loại hoặc bổ sung video sau." />
+                          )}
+                        </div>
+                      </> : <EmptyState title="Chưa có ghi chú" hint="Chưa có tài liệu lý thuyết chi tiết cho chương này." />}
         </Card>
       </div>
     </div>

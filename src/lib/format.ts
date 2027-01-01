@@ -12,6 +12,15 @@ export function formatDuration(sec: number): string {
   return `${Math.floor(m / 60)} giờ ${m % 60} phút`;
 }
 
+export function formatShortDuration(sec: number): string {
+  const total = Math.max(0, Math.round(sec));
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = total % 60;
+  if (hours > 0) return `${hours}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  return `${minutes}:${String(seconds).padStart(2, "0")}`;
+}
+
 export function percent(value: number | null): string {
   return value === null ? "—" : `${value.toFixed(1).replace(".", ",")}%`;
 }
