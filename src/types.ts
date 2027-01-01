@@ -100,6 +100,18 @@ export interface QuestionHistory {
   lastAnswerCorrect: boolean | null;
 }
 
+export interface VideoProgressEntry {
+  watched: boolean;
+  saved: boolean;
+  lastPlayedAt: number | null;
+  updatedAt: number;
+}
+
+export interface VideoProgressState {
+  version: 1;
+  entries: Record<string, VideoProgressEntry>;
+}
+
 export interface AppState {
   attempts: Attempt[];
   performance?: Record<string, QuestionHistory>;
@@ -109,4 +121,5 @@ export interface AppState {
     dark: boolean;
     immediateFeedback: boolean;
   };
+  videoProgress?: VideoProgressState;
 }

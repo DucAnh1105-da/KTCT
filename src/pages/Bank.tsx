@@ -20,7 +20,10 @@ function readDeepLink(): string {
 export default function Bank() {
   const { questions } = useStore();
   const [query, setQuery] = useState(readDeepLink);
-  const [chapter, setChapter] = useState("all");
+  const [chapter, setChapter] = useState(() => {
+    const query = window.location.hash.split("?")[1] ?? "";
+    return new URLSearchParams(query).get("chapter") ?? "all";
+  });
   const [difficulty, setDifficulty] = useState("all");
   const [status, setStatus] = useState("all");
   const [onlyAnswered, setOnlyAnswered] = useState(false);
