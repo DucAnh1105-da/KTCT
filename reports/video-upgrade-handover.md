@@ -4,9 +4,10 @@
 
 - Branch: `feature/video-library`
 - Commit chức năng: `fa3ca22` — "Add KTCT lecture video library with progress and theory links"
-- Chưa merge vào `main`, chưa deploy production. `main` vẫn ở `39c84b7`.
-- Cần người dùng review/merge/deploy bằng ý kiến riêng.
-- Có một thay đổi không liên quan còn sót trong working tree: `reports/question_audit.md` (không được đưa vào commit này). Nên xử lý/restore riêng trước khi merge.
+- Đã merge vào `main` bằng merge commit `a58fe11` — "Merge video lecture library into main" và đã push lên `origin/main`.
+- CI `Verify KTCT` và `Deploy to GitHub Pages` đều thành công cho push này.
+- Trạng thái hiện tại: `main` và `origin/main` cùng `a58fe11` (trừ file working tree không liên quan bên dưới).
+- Còn một thay đổi không liên quan trong working tree: `reports/question_audit.md` (modified, chưa commit). Không được đưa vào merge này.
 
 ## 2. Tóm tắt việc làm
 
@@ -102,10 +103,12 @@ Deploy GitHub Pages bằng quy trình hiện có. Service worker: network-first 
 - Giao diện chưa có test component/DOM trong repo; đã kiểm tra thủ công bằng trình duyệt tại 1440/390px, dark/light. Nếu cần CI UI, thêm Playwright/Testing Library riêng.
 - `reports/question_audit.md` có thay đổi working tree không liên quan; cần xử lý riêng.
 
-## 9. Checklist trước khi merge/deploy
+## 9. Checklist sau merge/deploy
 
-- [ ] Review `feature/video-library`, đặc biệt `VideoLibrary.tsx` và `Theory.tsx`.
-- [ ] Chạy `npm run check` trên branch sạch.
-- [ ] Xác nhận `reports/question_audit.md` được restore/loại khỏi diff.
-- [ ] Quyết định merge `main` và deploy (chưa làm).
-- [ ] Sau deploy, mở site, kiểm tra tab Video, chọn video, tải lại, dark mode, mobile.
+- [x] Review `feature/video-library`, đặc biệt `VideoLibrary.tsx` và `Theory.tsx`.
+- [x] Chạy `npm run check` trên branch sạch: 36/36 test, typecheck, validate, build xanh.
+- [x] Merge `feature/video-library` vào `main` bằng merge commit `a58fe11`.
+- [x] Push `main` lên `origin/main`.
+- [x] Chạy CI `Verify KTCT` và `Deploy to GitHub Pages`; cả hai thành công.
+- [ ] Xử lý file working tree không liên quan `reports/question_audit.md` (restore hoặc commit riêng).
+- [ ] Sau deploy, mở site và kiểm tra tab Video, chọn video, tải lại, dark mode, mobile.
